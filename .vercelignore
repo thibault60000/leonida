@@ -1,0 +1,4 @@
+# Seuls site/ et data/gta6.json sont servis
+data/raw
+data/*.md
+scripts
