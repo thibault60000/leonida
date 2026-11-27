@@ -1,0 +1,280 @@
+[
+  {
+    "chapter": 1,
+    "title": "Just Like Paradise",
+    "main_missions": [
+      "Prologue",
+      "Gone Fishing",
+      "Gear Up",
+      "Just a Scratch",
+      "Lab Fees",
+      "Unwanted Attention",
+      "Pipework",
+      "Hey Arnold!",
+      "Island Dreams",
+      "Feng Shui",
+      "Coming Home",
+      "Buck Me",
+      "Clean Up After Donnie",
+      "Down to Earth",
+      "Clear Skies",
+      "Day Release",
+      "Swamped",
+      "Don Gone",
+      "Recalibration",
+      "Tourist Trap",
+      "Home Sweet Home",
+      "Discharge Time"
+    ],
+    "points_of_no_return": [
+      {
+        "mission": "Swamped",
+        "consequences": [
+          "Mort de Donnie : son point de dépôt/recel (meilleurs prix pour les stupéfiants) n'est plus disponible ; seul celui de Brian reste."
+        ],
+        "sources": [
+          "https://game8.co/games/GTA-6/archives/638531",
+          "https://beebom.com/gta-6-chapter-1-missable-items-activities/"
+        ]
+      },
+      {
+        "mission": "Tourist Trap",
+        "consequences": [
+          "Lancer Tourist Trap enchaîne obligatoirement Tourist Trap → Home Sweet Home → Discharge Time, sans free roam jusqu'à la fin du chapitre.",
+          "Perte de la planque du chapitre 1 (maison de Jason à Key Lento).",
+          "Perte de l'argent du portefeuille et du compte BuckMe ; seul Family Savings est conservé (max 5 000 $ selon Game8), avec le niveau de relation et les armes uniques.",
+          "Perte des véhicules personnels de Jason, y compris ceux de l'Ultimate Edition.",
+          "Baisse temporaire de la condition physique de Jason (alité plusieurs jours) au début du chapitre 2.",
+          "Plusieurs heures du chapitre 2 sans pouvoir parcourir le monde librement avec les deux personnages ; retour possible à Key Lento plus tard.",
+          "Perte des manquables du chapitre 1 : faveurs de Shirley, magazines de la maison, méditation avec Lucia, collier, Find the Lost Drugs, etc."
+        ],
+        "sources": [
+          "https://game8.co/games/GTA-6/archives/638531",
+          "https://www.videogameschronicle.com/guide/gta-6-chapter-1-warning-read-this-before-finishing-chapter-1-of-gta-6/",
+          "https://beebom.com/gta-6-chapter-1-missable-items-activities/",
+          "https://gamerant.com/all-missable-content-chapter-1-gta-6/",
+          "https://timesaver.gg/blog/gta-6-missions",
+          "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
+        ]
+      }
+    ],
+    "notes": "22 missions (ordre du Story Recap selon Timesaver/Polygon/PC Gamer ; Game8 donne le même ordre). GTABase place certaines missions du début dans un autre ordre (ex. Unwanted Attention avant Lab Fees). Beebom évoque 'Discharge Time' comme mission qui verrouille le contenu, mais toutes les sources s'accordent sur Tourist Trap comme point de non-retour (Timesaver le note aussi). Contradiction : Game8 dit qu'on peut revenir récupérer l'argent de la planque au sol plus tard, GameRant dit qu'il est perdu définitivement. ComicBook situe la fin du dépôt de Donnie après Clear Skies plutôt qu'après Swamped."
+  },
+  {
+    "chapter": 2,
+    "title": "Paradise Lost",
+    "main_missions": [
+      "What's in the Bag?",
+      "Ambulance Chaser",
+      "Just Moved In",
+      "Girl's Trip",
+      "Moses",
+      "Daily Driver",
+      "Slam Dunk",
+      "Breakfast Run",
+      "Coffee Break",
+      "Afternoon Delight",
+      "Checking Out"
+    ],
+    "points_of_no_return": [
+      {
+        "mission": "Girl's Trip",
+        "consequences": [
+          "La danse de Vicki au Delights Cabaret n'est visible que juste après cette mission (événement à durée limitée ; Vicki quitte le club plus tard dans l'histoire)."
+        ],
+        "sources": [
+          "https://game8.co/games/GTA-6/archives/638531",
+          "https://game8.co/games/GTA-6/archives/639433"
+        ]
+      },
+      {
+        "mission": "Checking Out",
+        "consequences": [
+          "Perte définitive de la chambre du Starlet Motel comme planque (lit, garde-robe, point de sauvegarde, intérieurs).",
+          "Perte des collectibles du motel (cartes Victor Maravilla, Bryson Powers, Vicki ; magazines Help Me Help You Help Me et Wizard Wang) et de la rencontre avec Wyman.",
+          "Port Gellhorn reste accessible ensuite ; l'argent n'est pas perdu cette fois.",
+          "Prérequis : 15 000 $ pour l'étape Prepare for Vice City."
+        ],
+        "sources": [
+          "https://www.videogameschronicle.com/guide/gta-6-chapter-2-mission-list/",
+          "https://beebom.com/gta-6-chapter-2-missables-items/",
+          "https://playday.one/2026/11/25/gta-6-chapter-2-things-not-to-miss/",
+          "https://timesaver.gg/blog/gta-6-missions"
+        ]
+      }
+    ],
+    "notes": "11 missions principales selon Timesaver/PC Gamer ; VGC et Polygon en listent 13 en ajoutant les missions de Billy 'Thrillbillies' et 'Twist Wrist, Smash, Grab' (classées optionnelles par GamesRadar via Timesaver ; la quête de Billy continue au chapitre 3). Orthographe : 'Girl's Trip' (Game8, VGC) vs 'Girls' Trip' (Timesaver). Le libre basculement Jason/Lucia se débloque à Coffee Break. Contradiction sur la partie de billard du Delights Cabaret : manquable selon Beebom, pas définitivement selon ComicBook."
+  },
+  {
+    "chapter": 3,
+    "title": "Tits Ass Drug Money",
+    "main_missions": [
+      "Welcome to Vice City",
+      "Dealer's Choice",
+      "Meet the Heders",
+      "Dubious Provenance",
+      "Mami Knows Best",
+      "South Leonida Real Estate",
+      "Tyrone",
+      "Here, Kitty Kitty",
+      "Car Service",
+      "Top Billing",
+      "Boobie Time",
+      "First Impressions",
+      "Caught Slipping",
+      "Crosstown Traffic",
+      "Credit Check",
+      "Steal the Zorrusso for Randy",
+      "Sinfrontera National Bank",
+      "Security Expert",
+      "Ride or Die",
+      "Company Property",
+      "The Missing Link",
+      "Safe Word",
+      "Cooties",
+      "Bricked Up",
+      "Hidden Charges",
+      "The Cartel Heist"
+    ],
+    "points_of_no_return": [
+      {
+        "mission": "The Cartel Heist",
+        "consequences": [
+          "Fin du chapitre 3 : perte (selon ComicBook/Beebom/Playday) de l'appartement de Boobie à Bayside, donc de l'énigme du portable (Del Rio Boulevard Garage + Growler de Vanessa) et des deux magazines.",
+          "Les parties 2 et 3 de Dubious Provenance deviennent indisponibles si elles ne sont pas débloquées.",
+          "Race Against Yago doit être faite avant (et de toute façon avant expiration du sablier).",
+          "Le chapitre 4 impose un changement temporaire important à Jason et Lucia qui rend certaines missions impossibles pendant plusieurs heures (VGC)."
+        ],
+        "sources": [
+          "https://www.videogameschronicle.com/guide/gta-6-chapter-3-mission-list/",
+          "https://beebom.com/gta-6-chapter-3-missables-items/",
+          "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+          "https://playday.one/2026/11/26/gta-6-chapter-3-things-not-to-miss/"
+        ]
+      }
+    ],
+    "notes": "26 missions selon Timesaver/PC Gamer (ordre du Story Recap). VGC en liste 28 en ajoutant 'Kitty Litter Labs' et 'Spin on This' ; Polygon remplace 'Caught Slipping' par 'Kitty Litter Labs' ; GamesRadar marque Kitty Litter Labs comme optionnelle. Game8 donne un ordre différent (Tyrone, South Leonida Real Estate et Top Billing en fin de chapitre). Beebom affirme qu'il n'y a 'pas de point de non-retour exact' au chapitre 3, The Cartel Heist servant de finale. Game8 situe la perte de l'appartement de Boobie à Ocean Beach (chapitre 4) plutôt qu'à The Cartel Heist."
+  },
+  {
+    "chapter": 4,
+    "title": "Vice City, Baby",
+    "main_missions": [
+      "Ocean Beach",
+      "Another Life",
+      "Company Cars",
+      "Lawyer Up",
+      "Party Hard",
+      "Heavy Lifting",
+      "Photo/Shoot",
+      "Making Gainz",
+      "Watch It",
+      "Cash Injections",
+      "Amateur Hour",
+      "Dirty Work",
+      "Too Much Baggage",
+      "Adventures in Babysitting",
+      "Fresh Evidence",
+      "Power Play",
+      "Child's Play",
+      "Headliners",
+      "Close Surveillance",
+      "Delivery Method",
+      "Team Building",
+      "Fully Catered",
+      "VCIA Takedown",
+      "Sunset",
+      "Starting From Zero"
+    ],
+    "points_of_no_return": [
+      {
+        "mission": "Ocean Beach",
+        "consequences": [
+          "Choisir de quitter l'appartement de Boobie fait perdre définitivement l'appartement (planque du chapitre 3) et l'énigme du portable (garage gratuit Del Rio Boulevard + Growler de Vanessa) ; la nouvelle planque est le Y Hotel à Vice Beach."
+        ],
+        "sources": [
+          "https://game8.co/games/GTA-6/archives/638531"
+        ]
+      },
+      {
+        "mission": "Power Play",
+        "consequences": [
+          "La mission optionnelle Bad Driver! (Felipe : 20 000 $ ou sa voiture) disparaît définitivement si elle n'est pas faite avant."
+        ],
+        "sources": [
+          "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+          "https://playday.one/2026/11/26/gta-6-chapter-4-things-not-to-miss/",
+          "https://www.vice.com/en/article/gta-6-chapter-4-length-missions-missables/"
+        ]
+      },
+      {
+        "mission": "VCIA Takedown",
+        "consequences": [
+          "Perte de l'accès à l'espace de Kordell (Three Plate Club) à l'Ajax Gym.",
+          "Le LMG-6 de Francisco n'est récupérable que pendant la fusillade finale de cette mission."
+        ],
+        "sources": [
+          "https://game8.co/games/GTA-6/archives/638531",
+          "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+          "https://www.vice.com/en/article/gta-6-chapter-4-length-missions-missables/"
+        ]
+      },
+      {
+        "mission": "Sunset",
+        "consequences": [
+          "Déclenché en récupérant le message à la réception du Y Hotel ('Stop by the Front Desk') ; Starting From Zero suit automatiquement.",
+          "Passage au chapitre 5 : plus de free roam jusqu'à Operation Savage Glory (5 missions), avec un niveau de recherche fixé à 5 étoiles.",
+          "Perte de la planque du chapitre 4 (Y Hotel).",
+          "This Is a Free Call From... (Shayna) doit être terminée avant (mission chronométrée)."
+        ],
+        "sources": [
+          "https://game8.co/games/GTA-6/archives/638531",
+          "https://www.videogameschronicle.com/guide/gta-6-chapter-4-mission-list-every-mission-in-order-point-of-no-return/",
+          "https://www.vice.com/en/article/gta-6-chapter-4-length-missions-missables/",
+          "https://playday.one/2026/11/26/gta-6-chapter-4-things-not-to-miss/",
+          "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
+        ]
+      }
+    ],
+    "notes": "25 missions principales selon Timesaver et la liste de VGC (VGC annonce 26 mais en liste 25) ; Game8 n'en liste que 20 (sans Cash Injections, Amateur Hour, Dirty Work, Team Building, Fully Catered) et place Power Play avant Fresh Evidence. Vice compte 39 missions et tâches en incluant optionnelles et étapes (Pool Day, Pay Abe's Fee - 75 000 $ à envoyer à Abe via BuckMe après Party Hard, etc.). VCIA Takedown n'est pas le point de non-retour final : on garde du free roam après le casse. Eddie Acosta (Strangers & Freaks, rencontré au Y Hotel) et It's a Date! ne sont pas signalés comme définitivement manquables. That's Where the Money Is... (8 coffres de banque) reste faisable après l'histoire."
+  },
+  {
+    "chapter": 5,
+    "title": "Top of the World, Ma",
+    "main_missions": [
+      "Bird in the Hand",
+      "Taking Liberties",
+      "VC Baby",
+      "Doggie Bag",
+      "Operation Savage Glory",
+      "Protective Custody",
+      "The End of the Road"
+    ],
+    "points_of_no_return": [
+      {
+        "mission": "Protective Custody",
+        "consequences": [
+          "Déclenché par l'objectif 'Meet Abe' : point de non-retour final, enchaîne obligatoirement Protective Custody puis The End of the Road jusqu'à l'une des fins.",
+          "Le niveau de relation Jason/Lucia est verrouillé à sa valeur lors du premier Meet Abe.",
+          "Après les crédits, le post-game reprend juste avant Meet Abe (cheats débloqués, liste de complétion disponible).",
+          "Conditions de fin : niveau de relation, Criminal Profiles des deux personnages, Family Savings (2 000 000 $ requis pour une fin selon ComicBook/Playday), 150 000 $ d'honoraires pour Abe (Playday) ; l'argent hors Family Savings peut être perdu pendant la séquence finale (Playday)."
+        ],
+        "sources": [
+          "https://game8.co/games/GTA-6/archives/638531",
+          "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+          "https://playday.one/2026/11/27/gta-6-chapter-5-things-not-to-miss/",
+          "https://www.powerpyx.com/gta-6-protective-custody-walkthrough/"
+        ]
+      },
+      {
+        "mission": "The End of the Road",
+        "consequences": [
+          "Mission finale ; VGC la présente comme le principal point de non-retour du chapitre 5, avec des choix décisifs pour la fin : faire une sauvegarde manuelle avant."
+        ],
+        "sources": [
+          "https://www.videogameschronicle.com/guide/gta-6-chapter-5-mission-list-every-mission-in-order-point-of-no-return/"
+        ]
+      }
+    ],
+    "notes": "7 missions (consensus Timesaver, VGC, Game8). Le free roam revient après Operation Savage Glory (Game8). Aucun contenu optionnel définitivement manquable propre au chapitre 5 n'est confirmé (ComicBook, Playday). Divergence : Game8 et PowerPyx placent le point de non-retour final au début de Protective Custody (Meet Abe), VGC à The End of the Road (en recommandant aussi une sauvegarde avant Protective Custody). GTABase (cité par Timesaver) compte 8 fins."
+  }
+]

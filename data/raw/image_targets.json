@@ -1,0 +1,4671 @@
+[
+ {
+  "id": "cheat-250000-money",
+  "name": "$250,000",
+  "category": "activity",
+  "subcategory": "cheat",
+  "area": "Téléphone (n'importe où)",
+  "region": "Leonida",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gta6heists.com/money/cheat-codes",
+   "https://www.gta6heists.com/money",
+   "https://leonidaverse.com/en/codex/gta-6-money",
+   "https://www.g2a.com/news/gta-6-news/gta-6-money-making-guide/"
+  ]
+ },
+ {
+  "id": "demolition-derby-ambrosia-raceway",
+  "name": "Ambrosia Raceway Demolition Races",
+  "category": "activity",
+  "subcategory": "race",
+  "area": "Ambrosia Raceway",
+  "region": "Ambrosia",
+  "images_ok": 1,
+  "sources": [
+   "https://techwiser.com/gta-6-racing-locations/",
+   "https://www.g2a.com/news/gta-6-news/gta-6-money-making-guide/",
+   "https://leonidaverse.com/en/codex/gta-6-money"
+  ]
+ },
+ {
+  "id": "races-animal-crackers",
+  "name": "Animal Crackers",
+  "category": "activity",
+  "subcategory": "race",
+  "area": "Big Pine, Grayson, Ranchers, Redshaw's",
+  "region": "Mount Kalaga",
+  "images_ok": 1,
+  "sources": [
+   "https://techwiser.com/gta-6-racing-locations/"
+  ]
+ },
+ {
+  "id": "apollo-aggregates-loot-loop",
+  "name": "Apollo Aggregates loot loop (Red Barn / Hamlet drug warehouse)",
+  "category": "activity",
+  "subcategory": "glitch",
+  "area": "Apollo Aggregates, est de Hamlet (gta6heists : Peacock Estates, à côté de Hamlet)",
+  "region": "South Vice-Dale County",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gta6heists.com/money/fast-money",
+   "https://www.gta6heists.com/money/hamlet-drug-warehouse",
+   "https://meowdb.com/gta6/glitches",
+   "https://www.dexerto.com/wikis/gta-6/infinite-money-exploit/"
+  ]
+ },
+ {
+  "id": "armored-truck-robbery",
+  "name": "Armored Trucks (Gruppe 6)",
+  "category": "activity",
+  "subcategory": "street-robbery",
+  "area": "Rues de Vice City",
+  "region": "Vice City",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gta6heists.com/money",
+   "https://www.gta6heists.com/money/armored-truck-robbery",
+   "https://www.g2a.com/news/gta-6-news/gta-6-money-making-guide/",
+   "https://leonidaverse.com/en/codex/gta-6-money"
+  ]
+ },
+ {
+  "id": "recover-lucias-necklace",
+  "name": "Behind on Payments (Recover Lucia's Necklace)",
+  "category": "activity",
+  "subcategory": "motel-task",
+  "area": "Starlet Motel, réception (Linda)",
+  "region": "Port Gellhorn",
+  "images_ok": 0,
+  "sources": [
+   "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+   "https://playday.one/2026/11/25/gta-6-chapter-2-things-not-to-miss/",
+   "https://beebom.com/gta-6-chapter-2-missables-items/"
+  ]
+ },
+ {
+  "id": "club-vip-conversation",
+  "name": "Boobie VIP Booth Conversation",
+  "category": "activity",
+  "subcategory": "in-mission interaction",
+  "area": "Club, box VIP du rez-de-chaussée",
+  "region": "Vice City",
+  "images_ok": 0,
+  "sources": [
+   "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+   "https://beebom.com/gta-6-chapter-3-missables-items/"
+  ]
+ },
+ {
+  "id": "races-boone-speedway",
+  "name": "Boone Speedway",
+  "category": "activity",
+  "subcategory": "race",
+  "area": "Boone Speedway, Hamlet",
+  "region": "South Vice-Dale County",
+  "images_ok": 1,
+  "sources": [
+   "https://techwiser.com/gta-6-racing-locations/",
+   "https://www.instagram.com/reel/DgGoGbekYZc/"
+  ]
+ },
+ {
+  "id": "delights-cabaret-pool-game",
+  "name": "Delights Cabaret Pool Game",
+  "category": "activity",
+  "subcategory": "minigame / side-mission",
+  "area": "Delights Cabaret",
+  "region": "Port Gellhorn",
+  "images_ok": 0,
+  "sources": [
+   "https://beebom.com/gta-6-chapter-2-missables-items/",
+   "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
+  ]
+ },
+ {
+  "id": "club-dwnfly-performance",
+  "name": "Dwnfly Club Performance",
+  "category": "activity",
+  "subcategory": "in-mission interaction",
+  "area": "Club (séquence avant la rencontre avec Dimez)",
+  "region": "Vice City",
+  "images_ok": 0,
+  "sources": [
+   "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+   "https://beebom.com/gta-6-chapter-3-missables-items/"
+  ]
+ },
+ {
+  "id": "buckme-family-savings-interest",
+  "name": "Family Savings (BuckMe)",
+  "category": "activity",
+  "subcategory": "savings",
+  "area": "Application BuckMe (téléphone) / distributeurs",
+  "region": "Leonida",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gta6heists.com/money",
+   "https://meowdb.com/gta6/money",
+   "https://meowdb.com/gta6/buckme",
+   "https://www.g2a.com/news/gta-6-news/gta-6-money-making-guide/"
+  ]
+ },
+ {
+  "id": "races-gellhorn-raceway",
+  "name": "Gellhorn Raceway",
+  "category": "activity",
+  "subcategory": "race",
+  "area": "Gellhorn Raceway",
+  "region": "Port Gellhorn",
+  "images_ok": 1,
+  "sources": [
+   "https://techwiser.com/gta-6-racing-locations/",
+   "https://www.g2a.com/news/gta-6-news/gta-6-money-making-guide/"
+  ]
+ },
+ {
+  "id": "wyman-dominator",
+  "name": "Help Wyman With His Dominator",
+  "category": "activity",
+  "subcategory": "encounter",
+  "area": "Starlet Motel, parking",
+  "region": "Port Gellhorn",
+  "images_ok": 0,
+  "sources": [
+   "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+   "https://playday.one/2026/11/25/gta-6-chapter-2-things-not-to-miss/",
+   "https://beebom.com/gta-6-chapter-2-missables-items/",
+   "https://www.gamespot.com/articles/all-missable-missions-in-gta-6-and-how-to-start-them/"
+  ]
+ },
+ {
+  "id": "street-races-hit-n-run-vc",
+  "name": "Hit 'N' Run VC Street Races",
+  "category": "activity",
+  "subcategory": "race",
+  "area": "Salton (organisateur Santiago), Ocean Beach, Little Cuba, Gloriana Key",
+  "region": "Vice City",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gta6heists.com/money/street-races",
+   "https://www.gta6heists.com/money",
+   "https://techwiser.com/gta-6-racing-locations/",
+   "https://www.youtube.com/shorts/jJfDVqO3o3g"
+  ]
+ },
+ {
+  "id": "hunting-bret-vogel",
+  "name": "Hunting (Killtelligence Provisions)",
+  "category": "activity",
+  "subcategory": "hunting",
+  "area": "Killtelligence Provisions (Hunter Drop Off)",
+  "region": "Mount Kalaga",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gta6heists.com/money/hunting",
+   "https://www.gta6heists.com/money",
+   "https://www.g2a.com/news/gta-6-news/gta-6-money-making-guide/",
+   "https://leonidaverse.com/en/codex/gta-6-money"
+  ]
+ },
+ {
+  "id": "kenton-dive-tours-treasure",
+  "name": "Kenton's Dive Tours / Search the Dive Sites",
+  "category": "activity",
+  "subcategory": "treasure",
+  "area": "Boutique Island Dreams de Kenton, quais de Key Lento",
+  "region": "Leonida Keys",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gta6heists.com/money/scuba-diving-treasure",
+   "https://www.gtabase.com/gta-6/map/?feature=treasure",
+   "https://www.gta6heists.com/money",
+   "https://leonidaverse.com/en/codex/gta-6-money"
+  ]
+ },
+ {
+  "id": "lucia-homecoming-errands",
+  "name": "Lucia's Homecoming Errands",
+  "category": "activity",
+  "subcategory": "hourglass-activities",
+  "area": "Key Lento",
+  "region": "Leonida Keys",
+  "images_ok": 0,
+  "sources": [
+   "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
+  ]
+ },
+ {
+  "id": "meditate-with-lucia",
+  "name": "Meditate with Lucia",
+  "category": "activity",
+  "subcategory": "meditation-spot",
+  "area": "Maison de Jason, balcon",
+  "region": "Leonida Keys",
+  "images_ok": 0,
+  "sources": [
+   "https://timesaver.gg/blog/gta-6-missions",
+   "https://beebom.com/gta-6-chapter-1-missable-items-activities/",
+   "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+   "https://gamerant.com/all-missable-content-chapter-1-gta-6/"
+  ]
+ },
+ {
+  "id": "sell-stolen-cars-moses",
+  "name": "Moses - Watkins Auto Parts",
+  "category": "activity",
+  "subcategory": "car-selling",
+  "area": "Watkins Auto Parts",
+  "region": "Port Gellhorn",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gta6heists.com/money/sell-stolen-cars",
+   "https://www.gta6heists.com/money",
+   "https://meowdb.com/gta6/money",
+   "https://leonidaverse.com/en/codex/gta-6-money"
+  ]
+ },
+ {
+  "id": "mugging-pedestrians",
+  "name": "Muggings",
+  "category": "activity",
+  "subcategory": "mugging",
+  "area": "Partout",
+  "region": "Leonida",
+  "images_ok": 0,
+  "sources": [
+   "https://www.g2a.com/news/gta-6-news/gta-6-money-making-guide/",
+   "https://www.gta6heists.com/money/fast-money",
+   "https://leonidaverse.com/en/codex/gta-6-money",
+   "https://www.gta6heists.com/money"
+  ]
+ },
+ {
+  "id": "sell-tracked-cars-pay-n-spray",
+  "name": "Pay 'n' Spray (standard tracker)",
+  "category": "activity",
+  "subcategory": "car-selling",
+  "area": "Pay 'n' Spray (Waxman Island, Stockyard, La Perle, Downtown, Waning Sands...)",
+  "region": "Leonida",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gta6heists.com/money/sell-stolen-cars",
+   "https://www.g2a.com/news/gta-6-news/gta-6-money-making-guide/",
+   "https://leonidaverse.com/en/codex/gta-6-money",
+   "https://meowdb.com/gta6/money"
+  ]
+ },
+ {
+  "id": "randys-wish-list",
+  "name": "Randy's Wish List",
+  "category": "activity",
+  "subcategory": "car-selling",
+  "area": "Leonida Auto World, Balsero",
+  "region": "Vice City",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gta6heists.com/money/randys-wish-list",
+   "https://www.gta6heists.com/money/sell-stolen-cars",
+   "https://www.g2a.com/news/gta-6-news/gta-6-money-making-guide/",
+   "https://leonidaverse.com/en/codex/gta-6-money"
+  ]
+ },
+ {
+  "id": "starlet-motel-optional-tasks",
+  "name": "Starlet Motel Optional Tasks (Pick Up a Gun / New Look / How Do I Look?)",
+  "category": "activity",
+  "subcategory": "motel-task",
+  "area": "Starlet Motel",
+  "region": "Port Gellhorn",
+  "images_ok": 0,
+  "sources": [
+   "https://beebom.com/gta-6-chapter-2-missables-items/"
+  ]
+ },
+ {
+  "id": "type-stunts",
+  "name": "Stunts",
+  "category": "activity",
+  "subcategory": "collectible-type",
+  "area": null,
+  "region": "Leonida (toute la carte)",
+  "images_ok": 0,
+  "sources": [
+   "https://www.powerpyx.com/gta-6-collectible-guide-progress-database/",
+   "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+  ]
+ },
+ {
+  "id": "races-thrillbilly-mud-club",
+  "name": "Thrillbilly Mud Club",
+  "category": "activity",
+  "subcategory": "race",
+  "area": "Thrillbilly Mud Club",
+  "region": "",
+  "images_ok": 1,
+  "sources": [
+   "https://techwiser.com/gta-6-racing-locations/",
+   "https://space4games.com/en/games-en/gta-6-thrillbilly-mud-club-races-prize-money-guide/"
+  ]
+ },
+ {
+  "id": "towable-atm-robbery",
+  "name": "Towable ATMs",
+  "category": "activity",
+  "subcategory": "atm",
+  "area": "25 ATM extérieurs (14 à Vice City)",
+  "region": "Leonida",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gta6heists.com/money/towable-atm",
+   "https://www.gta6heists.com/money",
+   "https://meowdb.com/gta6/money",
+   "https://leonidaverse.com/en/codex/gta-6-money"
+  ]
+ },
+ {
+  "id": "rob-vickis-boss-afternoon-delight",
+  "name": "Afternoon Delight",
+  "category": "heist",
+  "subcategory": "story-heist",
+  "area": "Delights (strip-club), bureau du gérant ; rendez-vous final à l'ancienne fête foraine en face de Mo's",
+  "region": "Port Gellhorn",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gta6heists.com/heists/rob-vickis-boss",
+   "https://www.powerpyx.com/gta-6-afternoon-delight-rob-vickis-boss-walkthrough/",
+   "https://www.videogameschronicle.com/guide/gta-6-afternoon-delight-walkthrough-safe-code-jasons-dance-choice-and-rewards/",
+   "https://www.gtaboom.com/gta-6-afternoon-delight-walkthrough-25b8"
+  ]
+ },
+ {
+  "id": "backroom-weed-front",
+  "name": "Backroom Weed Front",
+  "category": "heist",
+  "subcategory": "gang-robbery",
+  "area": "Pearl House Hair Salon",
+  "region": "Port Gellhorn",
+  "images_ok": 1,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/638612",
+   "https://tracker.gg/gta6/robberies",
+   "https://www.gta6heists.com/robberies/backroom-weed-front",
+   "https://www.gta6heists.com/robberies/opportunities"
+  ]
+ },
+ {
+  "id": "bank-job-druthers-state-bank",
+  "name": "Bank Job – Druthers State Bank",
+  "category": "heist",
+  "subcategory": "bank-job",
+  "area": "",
+  "region": null,
+  "images_ok": 1,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/640035",
+   "https://www.gta6heists.com/robberies",
+   "https://timesaver.gg/blog/gta-6-heists"
+  ]
+ },
+ {
+  "id": "bank-job-fleeca-key-lento",
+  "name": "Bank Job – Fleeca - Key Lento",
+  "category": "heist",
+  "subcategory": "bank-job",
+  "area": "Key Lento",
+  "region": null,
+  "images_ok": 1,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/640035",
+   "https://www.gta6heists.com/robberies",
+   "https://timesaver.gg/blog/gta-6-heists"
+  ]
+ },
+ {
+  "id": "bank-job-fleeca-ocean-beach",
+  "name": "Bank Job – Fleeca - Ocean Beach",
+  "category": "heist",
+  "subcategory": "bank-job",
+  "area": "Ocean Beach",
+  "region": "Vice City",
+  "images_ok": 1,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/640035",
+   "https://www.gta6heists.com/robberies",
+   "https://timesaver.gg/blog/gta-6-heists"
+  ]
+ },
+ {
+  "id": "bank-job-fleeca-peacock-bay",
+  "name": "Bank Job – Fleeca - Peacock Bay",
+  "category": "heist",
+  "subcategory": "bank-job",
+  "area": "Peacock Bay",
+  "region": null,
+  "images_ok": 1,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/640035",
+   "https://www.gta6heists.com/robberies",
+   "https://timesaver.gg/blog/gta-6-heists"
+  ]
+ },
+ {
+  "id": "bank-job-fleeca-washington-beach",
+  "name": "Bank Job – Fleeca - Washington Beach",
+  "category": "heist",
+  "subcategory": "bank-job",
+  "area": "Washington Beach",
+  "region": null,
+  "images_ok": 1,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/640035",
+   "https://www.gta6heists.com/robberies",
+   "https://timesaver.gg/blog/gta-6-heists"
+  ]
+ },
+ {
+  "id": "bank-job-gibson-brothers-bank",
+  "name": "Bank Job – Gibson Brothers Bank",
+  "category": "heist",
+  "subcategory": "bank-job",
+  "area": "",
+  "region": null,
+  "images_ok": 1,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/640035",
+   "https://www.gta6heists.com/robberies",
+   "https://timesaver.gg/blog/gta-6-heists"
+  ]
+ },
+ {
+  "id": "bank-job-lombank-bayside",
+  "name": "Bank Job – Lombank - Bayside",
+  "category": "heist",
+  "subcategory": "bank-job",
+  "area": "Bayside",
+  "region": null,
+  "images_ok": 1,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/640035",
+   "https://www.gta6heists.com/robberies",
+   "https://timesaver.gg/blog/gta-6-heists",
+   "https://www.gta6heists.com/robberies/lombank-bayside"
+  ]
+ },
+ {
+  "id": "bank-job-lombank-ocean-beach",
+  "name": "Bank Job – Lombank - Ocean Beach",
+  "category": "heist",
+  "subcategory": "bank-job",
+  "area": "Ocean Beach",
+  "region": "Vice City",
+  "images_ok": 1,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/640035",
+   "https://www.gta6heists.com/robberies",
+   "https://timesaver.gg/blog/gta-6-heists"
+  ]
+ },
+ {
+  "id": "bank-job-lombank-peacock-bay",
+  "name": "Bank Job – Lombank - Peacock Bay",
+  "category": "heist",
+  "subcategory": "bank-job",
+  "area": "Peacock Bay",
+  "region": null,
+  "images_ok": 1,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/640035",
+   "https://www.gta6heists.com/robberies",
+   "https://timesaver.gg/blog/gta-6-heists"
+  ]
+ },
+ {
+  "id": "bank-job-shorefront-ambrosia",
+  "name": "Bank Job – ShoreFront - Ambrosia",
+  "category": "heist",
+  "subcategory": "bank-job",
+  "area": "Ambrosia",
+  "region": "Ambrosia",
+  "images_ok": 1,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/640035",
+   "https://www.gta6heists.com/robberies",
+   "https://timesaver.gg/blog/gta-6-heists",
+   "https://www.gta6heists.com/robberies/shorefront-ambrosia"
+  ]
+ },
+ {
+  "id": "bank-job-shorefront-downtown",
+  "name": "Bank Job – ShoreFront - Downtown",
+  "category": "heist",
+  "subcategory": "bank-job",
+  "area": "Downtown",
+  "region": "Vice City",
+  "images_ok": 1,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/640035",
+   "https://www.gta6heists.com/robberies",
+   "https://timesaver.gg/blog/gta-6-heists",
+   "https://www.gta6heists.com/robberies/shorefront-downtown"
+  ]
+ },
+ {
+  "id": "bank-job-shorefront-ocean-beach",
+  "name": "Bank Job – ShoreFront - Ocean Beach",
+  "category": "heist",
+  "subcategory": "bank-job",
+  "area": "Ocean Beach",
+  "region": "Vice City",
+  "images_ok": 1,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/640035",
+   "https://www.gta6heists.com/robberies",
+   "https://timesaver.gg/blog/gta-6-heists",
+   "https://www.gta6heists.com/robberies/shorefront-ocean-beach"
+  ]
+ },
+ {
+  "id": "bank-job-shorefront-rockridge",
+  "name": "Bank Job – ShoreFront - Rockridge",
+  "category": "heist",
+  "subcategory": "bank-job",
+  "area": "Rockridge",
+  "region": null,
+  "images_ok": 1,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/640035",
+   "https://www.gta6heists.com/robberies",
+   "https://timesaver.gg/blog/gta-6-heists",
+   "https://www.gta6heists.com/robberies/shorefront-rockridge"
+  ]
+ },
+ {
+  "id": "bank-job-shorefront-watson-bay",
+  "name": "Bank Job – ShoreFront - Watson Bay",
+  "category": "heist",
+  "subcategory": "bank-job",
+  "area": "Watson Bay",
+  "region": null,
+  "images_ok": 1,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/640035",
+   "https://www.gta6heists.com/robberies",
+   "https://timesaver.gg/blog/gta-6-heists",
+   "https://www.gta6heists.com/robberies/shorefront-watson-bay"
+  ]
+ },
+ {
+  "id": "big-bank-job-fleeca-downtown",
+  "name": "Big Bank Job (vault) – Fleeca - Downtown",
+  "category": "heist",
+  "subcategory": "bank-vault",
+  "area": "Downtown",
+  "region": "Vice City",
+  "images_ok": 1,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/640035",
+   "https://www.gta6heists.com/robberies",
+   "https://timesaver.gg/blog/gta-6-heists",
+   "https://www.gtabase.com/gta-6/articles/how-to-make-money-fast-in-gta-6"
+  ]
+ },
+ {
+  "id": "big-bank-job-fleeca-ocean-beach",
+  "name": "Big Bank Job (vault) – Fleeca - Ocean Beach",
+  "category": "heist",
+  "subcategory": "bank-vault",
+  "area": "Ocean Beach",
+  "region": "Vice City",
+  "images_ok": 1,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/640035",
+   "https://www.gta6heists.com/robberies",
+   "https://timesaver.gg/blog/gta-6-heists",
+   "https://www.gtabase.com/gta-6/articles/how-to-make-money-fast-in-gta-6"
+  ]
+ },
+ {
+  "id": "big-bank-job-fleeca-tequesta",
+  "name": "Big Bank Job (vault) – Fleeca - Tequesta",
+  "category": "heist",
+  "subcategory": "bank-vault",
+  "area": "Tequesta",
+  "region": "Vice City",
+  "images_ok": 1,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/640035",
+   "https://www.gta6heists.com/robberies",
+   "https://timesaver.gg/blog/gta-6-heists",
+   "https://www.gtabase.com/gta-6/articles/how-to-make-money-fast-in-gta-6"
+  ]
+ },
+ {
+  "id": "big-bank-job-fleeca-vcia",
+  "name": "Big Bank Job (vault) – Fleeca - VCIA",
+  "category": "heist",
+  "subcategory": "bank-vault",
+  "area": "Vice City International Airport (VCIA)",
+  "region": "Vice City",
+  "images_ok": 1,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/640035",
+   "https://www.gta6heists.com/robberies",
+   "https://timesaver.gg/blog/gta-6-heists",
+   "https://www.gtabase.com/gta-6/articles/how-to-make-money-fast-in-gta-6"
+  ]
+ },
+ {
+  "id": "big-bank-job-lombank-downtown",
+  "name": "Big Bank Job (vault) – Lombank - Downtown",
+  "category": "heist",
+  "subcategory": "bank-vault",
+  "area": "Downtown",
+  "region": "Vice City",
+  "images_ok": 1,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/640035",
+   "https://www.gta6heists.com/robberies",
+   "https://timesaver.gg/blog/gta-6-heists",
+   "https://www.gtabase.com/gta-6/articles/how-to-make-money-fast-in-gta-6"
+  ]
+ },
+ {
+  "id": "big-bank-job-lombank-ocean-beach-1",
+  "name": "Big Bank Job (vault) – Lombank - Ocean Beach",
+  "category": "heist",
+  "subcategory": "bank-vault",
+  "area": "Ocean Beach",
+  "region": "Vice City",
+  "images_ok": 1,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/640035",
+   "https://www.gta6heists.com/robberies",
+   "https://timesaver.gg/blog/gta-6-heists",
+   "https://www.gtabase.com/gta-6/articles/how-to-make-money-fast-in-gta-6"
+  ]
+ },
+ {
+  "id": "big-bank-job-lombank-ocean-beach-2",
+  "name": "Big Bank Job (vault) – Lombank - Ocean Beach",
+  "category": "heist",
+  "subcategory": "bank-vault",
+  "area": "Ocean Beach",
+  "region": "Vice City",
+  "images_ok": 1,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/640035",
+   "https://www.gta6heists.com/robberies",
+   "https://timesaver.gg/blog/gta-6-heists",
+   "https://www.gtabase.com/gta-6/articles/how-to-make-money-fast-in-gta-6"
+  ]
+ },
+ {
+  "id": "big-bank-job-shorefront-ocean-beach",
+  "name": "Big Bank Job (vault) – ShoreFront - Ocean Beach",
+  "category": "heist",
+  "subcategory": "bank-vault",
+  "area": "Ocean Beach",
+  "region": "Vice City",
+  "images_ok": 1,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/640035",
+   "https://www.gta6heists.com/robberies",
+   "https://timesaver.gg/blog/gta-6-heists",
+   "https://www.gtabase.com/gta-6/articles/how-to-make-money-fast-in-gta-6"
+  ]
+ },
+ {
+  "id": "biker-hideout",
+  "name": "Biker Hideout",
+  "category": "heist",
+  "subcategory": "gang-robbery",
+  "area": "Nord-ouest de Belville",
+  "region": "Leonard County",
+  "images_ok": 0,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/638612",
+   "https://game8.co/games/GTA-6/archives/638784",
+   "https://game8.co/games/GTA-6/archives/640372",
+   "https://tracker.gg/gta6/robberies"
+  ]
+ },
+ {
+  "id": "chatfield-storage-logistics",
+  "name": "Chatfield Storage & Logistics",
+  "category": "heist",
+  "subcategory": "gang-robbery",
+  "area": "Waxman Island",
+  "region": "Vice City",
+  "images_ok": 1,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/638612",
+   "https://game8.co/games/GTA-6/archives/638784",
+   "https://game8.co/games/GTA-6/archives/640165",
+   "https://tracker.gg/gta6/robberies"
+  ]
+ },
+ {
+  "id": "cigar-import-front",
+  "name": "Cigar Import Front",
+  "category": "heist",
+  "subcategory": "gang-robbery",
+  "area": null,
+  "region": null,
+  "images_ok": 0,
+  "sources": [
+   "https://tracker.gg/gta6/robberies",
+   "https://tracker.gg/gta6/robberies/cigar-import-front"
+  ]
+ },
+ {
+  "id": "fleeca-heist-credit-check",
+  "name": "Credit Check",
+  "category": "heist",
+  "subcategory": "story-heist",
+  "area": "Fleeca Washington Beach (SW 4th / Vickery), Fleeca Huevo St à Ocean Beach (entre Thompson et Atlantic), Fleeca Thompson (entre Jasmine et Seaview)",
+  "region": "Vice City",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gta6heists.com/heists/fleeca-heist",
+   "https://www.videogameschronicle.com/guide/gta-6-credit-check-walkthrough/",
+   "https://www.ign.com/wikis/gta-6/Credit_Check_Walkthrough",
+   "https://outputlag.com/guides/gta-6-credit-check-mission/"
+  ]
+ },
+ {
+  "id": "exotic-animals-front",
+  "name": "Exotic Animals Front",
+  "category": "heist",
+  "subcategory": "gang-robbery",
+  "area": "Key Lento, derrière Three Sheets Liquor",
+  "region": "Leonida Keys",
+  "images_ok": 1,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/638612",
+   "https://tracker.gg/gta6/robberies",
+   "https://www.gta6heists.com/robberies/exotic-animals-front",
+   "https://www.gta6heists.com/robberies/opportunities"
+  ]
+ },
+ {
+  "id": "fishing-shacks",
+  "name": "Fishing Shacks",
+  "category": "heist",
+  "subcategory": "gang-robbery",
+  "area": "Wetman Bay",
+  "region": "Grassrivers",
+  "images_ok": 1,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/638612",
+   "https://tracker.gg/gta6/robberies",
+   "https://www.gta6heists.com/robberies/fishing-shacks",
+   "https://www.gta6heists.com/robberies/opportunities"
+  ]
+ },
+ {
+  "id": "fresh-evidence",
+  "name": "Fresh Evidence",
+  "category": "heist",
+  "subcategory": "story-heist",
+  "area": "Manoir de Dante, Starfish Island ; départ au Jack of Hearts (Crosstown) ; remise des cassettes dans un café d'Ocean Drive",
+  "region": "Vice City",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gta6heists.com/heists/fresh-evidence",
+   "https://www.vicecitytracker.com/missions/fresh-evidence",
+   "https://gtadb.gg/missions/fresh-evidence/"
+  ]
+ },
+ {
+  "id": "gas-station-meth-front",
+  "name": "Gas Station Meth Front",
+  "category": "heist",
+  "subcategory": "gang-robbery",
+  "area": "247 Gas Station",
+  "region": "Kelly County",
+  "images_ok": 0,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/638612",
+   "https://tracker.gg/gta6/robberies",
+   "https://www.gta6heists.com/robberies/247-gas-station",
+   "https://www.gta6heists.com/robberies/opportunities"
+  ]
+ },
+ {
+  "id": "hog-stars-garage",
+  "name": "Hog Stars Garage",
+  "category": "heist",
+  "subcategory": "gang-robbery",
+  "area": "Leonard County, à côté de Terada Tires (Acacia St)",
+  "region": "Ambrosia",
+  "images_ok": 0,
+  "sources": [
+   "https://tracker.gg/gta6/robberies",
+   "https://www.gta6heists.com/robberies/final-chapter-clubhouse",
+   "https://www.gta6heists.com/robberies"
+  ]
+ },
+ {
+  "id": "house-robbery",
+  "name": "House Burglary",
+  "category": "heist",
+  "subcategory": "burglary",
+  "area": "Maisons et villas de Leonida",
+  "region": null,
+  "images_ok": 0,
+  "sources": [
+   "https://www.gta6heists.com/robberies",
+   "https://www.gta6heists.com/robberies/house-robbery",
+   "https://www.gtabase.com/gta-6/articles/how-to-make-money-fast-in-gta-6"
+  ]
+ },
+ {
+  "id": "illegal-goods-store",
+  "name": "Illegal Goods Store",
+  "category": "heist",
+  "subcategory": "gang-robbery",
+  "area": "Southside",
+  "region": "Vice City",
+  "images_ok": 0,
+  "sources": [
+   "https://tracker.gg/gta6/robberies",
+   "https://tracker.gg/gta6/robberies/illegal-goods-store",
+   "https://www.gta6heists.com/robberies/illegal-goods-store",
+   "https://www.gta6heists.com/robberies/compound-raid"
+  ]
+ },
+ {
+  "id": "illegal-sneaker-trade",
+  "name": "Illegal Sneaker Trade",
+  "category": "heist",
+  "subcategory": "gang-robbery",
+  "area": null,
+  "region": null,
+  "images_ok": 0,
+  "sources": [
+   "https://tracker.gg/gta6/robberies",
+   "https://www.gta6heists.com/robberies/safe-codes"
+  ]
+ },
+ {
+  "id": "industrial-weed-grow",
+  "name": "Industrial Weed Grow",
+  "category": "heist",
+  "subcategory": "gang-robbery",
+  "area": "Nord de Mariana County",
+  "region": "Mariana County",
+  "images_ok": 0,
+  "sources": [
+   "https://tracker.gg/gta6/robberies",
+   "https://tracker.gg/gta6/robberies/industrial-weed-grow",
+   "https://www.gta6heists.com/robberies"
+  ]
+ },
+ {
+  "id": "irons-building-supply",
+  "name": "Irons Building Supply",
+  "category": "heist",
+  "subcategory": "gang-robbery",
+  "area": "Près de la raffinerie",
+  "region": "Ambrosia",
+  "images_ok": 0,
+  "sources": [
+   "https://tracker.gg/gta6/robberies",
+   "https://www.gta6heists.com/robberies/irons-building-supply",
+   "https://www.gta6heists.com/robberies/opportunities"
+  ]
+ },
+ {
+  "id": "janjaks-garage",
+  "name": "Janjak's Garage",
+  "category": "heist",
+  "subcategory": "gang-robbery",
+  "area": "La Perle",
+  "region": "Vice City",
+  "images_ok": 1,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/638612",
+   "https://game8.co/games/GTA-6/archives/638784",
+   "https://game8.co/games/GTA-6/archives/639479",
+   "https://tracker.gg/gta6/robberies"
+  ]
+ },
+ {
+  "id": "jewelry-store-robbery",
+  "name": "Jewelry Store Robbery",
+  "category": "heist",
+  "subcategory": "store-robbery",
+  "area": "Bijouteries de Vice City (Richardson Jewelry & Diamonds, Casa de Empeño à Vice Beach, Donovan Banks & Co.)",
+  "region": "Vice City",
+  "images_ok": 1,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/638321",
+   "https://www.gta6heists.com/robberies",
+   "https://timesaver.gg/blog/gta-6-heists",
+   "https://www.gta6heists.com/robberies/jewelry-store"
+  ]
+ },
+ {
+  "id": "june-warehouse",
+  "name": "June Warehouse",
+  "category": "heist",
+  "subcategory": "gang-robbery",
+  "area": "Près de la voie ferrée",
+  "region": "Port Gellhorn",
+  "images_ok": 1,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/638612",
+   "https://tracker.gg/gta6/robberies",
+   "https://www.gta6heists.com/robberies/opportunities"
+  ]
+ },
+ {
+  "id": "kamar-devon-community-center",
+  "name": "Kamar Devon Community Center",
+  "category": "heist",
+  "subcategory": "gang-robbery",
+  "area": "Southside (bord nord)",
+  "region": "Vice City",
+  "images_ok": 1,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/638612",
+   "https://tracker.gg/gta6/robberies",
+   "https://www.gta6heists.com/robberies/kamar-devon-community-center",
+   "https://www.gta6heists.com/robberies/opportunities"
+  ]
+ },
+ {
+  "id": "la-perle-trap-house",
+  "name": "La Perle Trap House",
+  "category": "heist",
+  "subcategory": "gang-robbery",
+  "area": "La Perle",
+  "region": "Vice City",
+  "images_ok": 0,
+  "sources": [
+   "https://tracker.gg/gta6/robberies",
+   "https://www.gta6heists.com/robberies/opportunities",
+   "https://www.gta6heists.com/robberies/la-perle-trap-house"
+  ]
+ },
+ {
+  "id": "leonida-carrier-warehouse",
+  "name": "Leonida Carrier Warehouse",
+  "category": "heist",
+  "subcategory": "gang-robbery",
+  "area": "Balsero",
+  "region": "Vice City",
+  "images_ok": 1,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/638612",
+   "https://game8.co/games/GTA-6/archives/638784",
+   "https://game8.co/games/GTA-6/archives/640480",
+   "https://tracker.gg/gta6/robberies"
+  ]
+ },
+ {
+  "id": "lost-vista",
+  "name": "Lost Vista",
+  "category": "heist",
+  "subcategory": "gang-robbery",
+  "area": "Lost Vista (parc de caravanes)",
+  "region": "Port Gellhorn",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gta6heists.com/robberies/lost-vista",
+   "https://www.gta6heists.com/robberies/opportunities"
+  ]
+ },
+ {
+  "id": "mall-jewelry-heist-mall-rats",
+  "name": "Mall Rats",
+  "category": "heist",
+  "subcategory": "story-heist",
+  "area": "Legendary Custom Jewelry, étage du centre commercial d'Ocean Beach ; rendez-vous derrière le Malibu",
+  "region": "Vice City",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gta6heists.com/heists/mall-jewelry-heist",
+   "https://metaforge.app/gta-6/gta-6-mall-rats-walkthrough",
+   "https://www.gta6heists.com/missions/mall-rats"
+  ]
+ },
+ {
+  "id": "manatee-motel",
+  "name": "Manatee Motel",
+  "category": "heist",
+  "subcategory": "gang-robbery",
+  "area": "Au sud de Hamlet (marécages)",
+  "region": "Grassrivers (à confirmer)",
+  "images_ok": 1,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/638612",
+   "https://tracker.gg/gta6/robberies",
+   "https://www.gta6heists.com/robberies/manatee-motel",
+   "https://www.gta6heists.com/robberies/compound-raid"
+  ]
+ },
+ {
+  "id": "mill-station-radar-base",
+  "name": "Mill Station Radar Base",
+  "category": "heist",
+  "subcategory": "gang-robbery",
+  "area": null,
+  "region": null,
+  "images_ok": 0,
+  "sources": [
+   "https://tracker.gg/gta6/robberies",
+   "https://tracker.gg/gta6/robberies/mill-station-radar-base"
+  ]
+ },
+ {
+  "id": "nova-auto-junkyard",
+  "name": "Nova Auto Junkyard",
+  "category": "heist",
+  "subcategory": "gang-robbery",
+  "area": "Nord-est de Hamlet",
+  "region": "Mariana County (à confirmer)",
+  "images_ok": 1,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/638612",
+   "https://game8.co/games/GTA-6/archives/638784",
+   "https://game8.co/games/GTA-6/archives/640526",
+   "https://tracker.gg/gta6/robberies"
+  ]
+ },
+ {
+  "id": "ocean-beach-lab",
+  "name": "Ocean Beach Lab",
+  "category": "heist",
+  "subcategory": "gang-robbery",
+  "area": "Ocean Beach",
+  "region": "Vice City",
+  "images_ok": 0,
+  "sources": [
+   "https://tracker.gg/gta6/robberies",
+   "https://tracker.gg/gta6/robberies/ocean-beach-lab"
+  ]
+ },
+ {
+  "id": "coast-guard-heist",
+  "name": "Operation Savage Glory",
+  "category": "heist",
+  "subcategory": "story-heist",
+  "area": "Base et bureaux de la National Coast Guard, pont-levis, porte-conteneurs ; départ au penthouse de Giorgio (Tequesta Retreat selon PowerPyx)",
+  "region": "Vice City",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gta6heists.com/heists/coast-guard-heist",
+   "https://www.powerpyx.com/gta-6-operation-savage-glory-walkthrough/",
+   "https://www.gtabase.com/gta-6/missions/operation-savage-glory"
+  ]
+ },
+ {
+  "id": "palmer-fishing-warehouse",
+  "name": "Palmer Fishing Warehouse",
+  "category": "heist",
+  "subcategory": "gang-robbery",
+  "area": "Watson Bay / Bobcat Key",
+  "region": "Grassrivers / Leonida Keys (à confirmer)",
+  "images_ok": 1,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/638612",
+   "https://game8.co/games/GTA-6/archives/638784",
+   "https://game8.co/games/GTA-6/archives/640026",
+   "https://tracker.gg/gta6/robberies"
+  ]
+ },
+ {
+  "id": "parlor-apartments",
+  "name": "Parlor Apartments",
+  "category": "heist",
+  "subcategory": "gang-robbery",
+  "area": null,
+  "region": null,
+  "images_ok": 0,
+  "sources": [
+   "https://tracker.gg/gta6/robberies",
+   "https://tracker.gg/gta6/robberies/parlor-apartments"
+  ]
+ },
+ {
+  "id": "pawn-shop-robbery",
+  "name": "Pawn Shop Robbery",
+  "category": "heist",
+  "subcategory": "store-robbery",
+  "area": "Avery Pawn, Crossroad Park Mall",
+  "region": "Port Gellhorn",
+  "images_ok": 0,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/638321",
+   "https://www.gta6heists.com/robberies",
+   "https://www.gta6heists.com/robberies/pawn-shop-robbery",
+   "https://game8.co/games/GTA-6/archives/639318"
+  ]
+ },
+ {
+  "id": "payday-loans-robbery",
+  "name": "Payday Loans Robbery",
+  "category": "heist",
+  "subcategory": "store-robbery",
+  "area": "7 boutiques Payday Loans / MoneyShift (ex. Southside, Rockridge)",
+  "region": "Vice City",
+  "images_ok": 0,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/638321",
+   "https://www.gta6heists.com/robberies",
+   "https://www.gta6heists.com/robberies/payday-loan-robbery",
+   "https://timesaver.gg/blog/gta-6-heists"
+  ]
+ },
+ {
+  "id": "saber-shipping-yard",
+  "name": "Saber Shipping Yard",
+  "category": "heist",
+  "subcategory": "gang-robbery",
+  "area": "Port de Vice City, près de Little Cuba",
+  "region": "Vice City",
+  "images_ok": 1,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/638612",
+   "https://game8.co/games/GTA-6/archives/638784",
+   "https://game8.co/games/GTA-6/archives/639770",
+   "https://tracker.gg/gta6/robberies"
+  ]
+ },
+ {
+  "id": "scattered-pines",
+  "name": "Scattered Pines",
+  "category": "heist",
+  "subcategory": "gang-robbery",
+  "area": "Scattered Pines (trailer court), derrière Dirt Merchants, Orchard Ave",
+  "region": "Kelly County",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gta6heists.com/robberies/opportunities"
+  ]
+ },
+ {
+  "id": "slator-towing-inc",
+  "name": "Slator Towing Inc",
+  "category": "heist",
+  "subcategory": "gang-robbery",
+  "area": "Salton, près de l'autoroute à l'ouest de Tequesta",
+  "region": "Vice City",
+  "images_ok": 0,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/638612",
+   "https://tracker.gg/gta6/robberies",
+   "https://www.gta6heists.com/robberies/slator-towing-inc",
+   "https://www.gta6heists.com/robberies/opportunities"
+  ]
+ },
+ {
+  "id": "sound4sound-studio",
+  "name": "Sound4Sound Studio",
+  "category": "heist",
+  "subcategory": "gang-robbery",
+  "area": "Stockyard (North Vice City)",
+  "region": "Vice City",
+  "images_ok": 0,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/638612",
+   "https://tracker.gg/gta6/robberies",
+   "https://tracker.gg/gta6/robberies/sound4sound-studio",
+   "https://www.gta6heists.com/robberies/sound4sound-studio"
+  ]
+ },
+ {
+  "id": "southside-trap-house",
+  "name": "Southside Trap House",
+  "category": "heist",
+  "subcategory": "gang-robbery",
+  "area": "Southside",
+  "region": "Vice City",
+  "images_ok": 0,
+  "sources": [
+   "https://tracker.gg/gta6/robberies"
+  ]
+ },
+ {
+  "id": "starlet-motel",
+  "name": "Starlet Motel",
+  "category": "heist",
+  "subcategory": "gang-robbery",
+  "area": "Starlet Motel",
+  "region": null,
+  "images_ok": 0,
+  "sources": [
+   "https://www.gta6heists.com/robberies/opportunities"
+  ]
+ },
+ {
+  "id": "stash-house",
+  "name": "Stash House",
+  "category": "heist",
+  "subcategory": "gang-robbery",
+  "area": "Nord de Port Gellhorn",
+  "region": "Port Gellhorn",
+  "images_ok": 1,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/638612",
+   "https://tracker.gg/gta6/robberies",
+   "https://www.gta6heists.com/robberies/kolt-stash-house",
+   "https://www.gta6heists.com/robberies/opportunities"
+  ]
+ },
+ {
+  "id": "store-stickup",
+  "name": "Store Robbery (Stick-up)",
+  "category": "heist",
+  "subcategory": "store-robbery",
+  "area": "Partout dans Leonida",
+  "region": null,
+  "images_ok": 0,
+  "sources": [
+   "https://www.gta6heists.com/robberies",
+   "https://game8.co/games/GTA-6/archives/638321",
+   "https://www.gta6heists.com/robberies/local-store",
+   "https://www.gtabase.com/gta-6/articles/how-to-make-money-fast-in-gta-6"
+  ]
+ },
+ {
+  "id": "sunrise-rv-park",
+  "name": "Sunrise RV Park",
+  "category": "heist",
+  "subcategory": "gang-robbery",
+  "area": "Mariana County",
+  "region": "Grassrivers",
+  "images_ok": 1,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/638612",
+   "https://game8.co/games/GTA-6/archives/638784",
+   "https://game8.co/games/GTA-6/archives/638745",
+   "https://tracker.gg/gta6/robberies"
+  ]
+ },
+ {
+  "id": "tie-up-loose-ends-thats-where-the-money-is",
+  "name": "That's Where the Money Is…",
+  "category": "heist",
+  "subcategory": "story-heist",
+  "area": "Cafe Orquidea (Ocean Beach), puis une Lombank d'Ocean Beach",
+  "region": "Vice City",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gta6heists.com/heists/tie-up-loose-ends",
+   "https://www.gtabase.com/gta-6/strangers/thats-where-the-money-is",
+   "https://www.powerpyx.com/gta-6-thats-where-the-money-is-wait-at-the-cafe-walkthrough/"
+  ]
+ },
+ {
+  "id": "twist-wrist-smash-grab",
+  "name": "Twist Wrist, Smash, Grab",
+  "category": "heist",
+  "subcategory": "story-heist",
+  "area": "Rendez-vous près du parking fermé de Cash Flow (banc au marqueur), embuscade sur une route de campagne, partage au belvédère de la falaise",
+  "region": "Port Gellhorn",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gta6heists.com/heists/twist-wrist-smash-grab",
+   "https://www.pushsquare.com/guides/gta-6-twist-wrist-smash-grab-billy-walkthrough",
+   "https://www.gtabase.com/gta-6/strangers/twist-wrist-smash-grab",
+   "https://www.videogameschronicle.com/guide/gta-6-twist-wrist-smash-grab-walkthrough/"
+  ]
+ },
+ {
+  "id": "van-robbery",
+  "name": "Van Robbery",
+  "category": "heist",
+  "subcategory": "street-robbery",
+  "area": "Sur la route",
+  "region": null,
+  "images_ok": 0,
+  "sources": [
+   "https://www.gta6heists.com/robberies",
+   "https://www.gta6heists.com/robberies/van"
+  ]
+ },
+ {
+  "id": "walker-farm",
+  "name": "Walker Farm",
+  "category": "heist",
+  "subcategory": "gang-robbery",
+  "area": null,
+  "region": null,
+  "images_ok": 0,
+  "sources": [
+   "https://tracker.gg/gta6/robberies",
+   "https://tracker.gg/gta6/robberies/walker-farm"
+  ]
+ },
+ {
+  "id": "watson-bay-safehouse",
+  "name": "Watson Bay Safehouse",
+  "category": "heist",
+  "subcategory": "gang-robbery",
+  "area": "Watson Bay (marécages au sud des Grassrivers)",
+  "region": "Grassrivers",
+  "images_ok": 0,
+  "sources": [
+   "https://tracker.gg/gta6/robberies",
+   "https://www.gta6heists.com/robberies/watson-bay-safehouse",
+   "https://www.gta6heists.com/robberies/safe-codes"
+  ]
+ },
+ {
+  "id": "weed-grow",
+  "name": "Weed Grow",
+  "category": "heist",
+  "subcategory": "gang-robbery",
+  "area": null,
+  "region": null,
+  "images_ok": 0,
+  "sources": [
+   "https://tracker.gg/gta6/robberies",
+   "https://tracker.gg/gta6/robberies/weed-grow"
+  ]
+ },
+ {
+  "id": "yasmanis-jewelry-jobs",
+  "name": "Yasmani's Jewelry Jobs",
+  "category": "heist",
+  "subcategory": "story-heist",
+  "area": "Richardson Jewelry and Diamonds (Downtown), Casa de Empeño (Vice Beach), Donovan Banks & Co. ; vente au Vape & Smoke Shop de Yasmani (Little Cuba)",
+  "region": "Vice City",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gta6heists.com/heists/yasmanis-jewelry-jobs",
+   "https://gtadb.gg/missions/yasmanis-jewelry-jobs/",
+   "https://gtavicodex.com/en/wiki/characters/yasmani"
+  ]
+ },
+ {
+  "id": "arthur-morgan-chihuahua",
+  "name": "Arthur Morgan Chihuahua (Frontier Adventure Golf)",
+  "category": "mystery",
+  "subcategory": "reference",
+  "area": "Frontier Adventure Golf, près de Waning Sands",
+  "region": null,
+  "images_ok": 1,
+  "sources": [
+   "https://www.iggm.com/news/gta-6-easter-eggs-mysteries"
+  ]
+ },
+ {
+  "id": "bud-alien-believer",
+  "name": "Bud, the alien believer",
+  "category": "mystery",
+  "subcategory": "ufo",
+  "area": "Est de Port Gellhorn",
+  "region": "Kelly County",
+  "images_ok": 1,
+  "sources": [
+   "https://space4games.com/en/games-en/gta-6-easter-eggs-secrets-guide/"
+  ]
+ },
+ {
+  "id": "collateral-passenger",
+  "name": "Collateral hitman passenger",
+  "category": "mystery",
+  "subcategory": "reference",
+  "area": null,
+  "region": null,
+  "images_ok": 0,
+  "sources": [
+   "https://www.gamespot.com/articles/gta-6-easter-eggs-list-and-locations/"
+  ]
+ },
+ {
+  "id": "fast-furious-dom-chevelle",
+  "name": "Dom's Red Chevelle ('74 Declasse Vamos)",
+  "category": "mystery",
+  "subcategory": "easter-egg",
+  "area": "Capri",
+  "region": "Leonida",
+  "images_ok": 1,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/638651"
+  ]
+ },
+ {
+  "id": "fabien-larouche-magazine",
+  "name": "Fabien LaRouche from GTA 5",
+  "category": "mystery",
+  "subcategory": "reference",
+  "area": "Maison de Jason – coin musculation",
+  "region": "Leonida",
+  "images_ok": 1,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/638651"
+  ]
+ },
+ {
+  "id": "gta5-michael-references",
+  "name": "GTA 5 references (Michael De Santa, Mount Chiliad)",
+  "category": "mystery",
+  "subcategory": "reference",
+  "area": "Jardin de Jason ; réglages du téléphone ; magazine Body Copy ; devant un bar (mission avec Donny et Brian)",
+  "region": null,
+  "images_ok": 0,
+  "sources": [
+   "https://www.redbull.com/int-en/gta-6-easter-eggs",
+   "https://www.gamingbible.com/news/gta-6-gta-5-mount-chiliad-mystery-easter-egg-802897-20261120"
+  ]
+ },
+ {
+  "id": "abandoned-funfair-crystal",
+  "name": "Hidden Crystal at the Abandoned Funfair",
+  "category": "mystery",
+  "subcategory": "easter-egg",
+  "area": "Port Gellhorn – fête foraine abandonnée",
+  "region": "Kelly County",
+  "images_ok": 0,
+  "sources": [
+   "https://playday.one/2026/11/25/gta-6-chapter-2-things-not-to-miss/"
+  ]
+ },
+ {
+  "id": "kalaga-cave-blood-trail",
+  "name": "Kalaga National Park cave blood trail",
+  "category": "mystery",
+  "subcategory": "puzzle",
+  "area": "Tunnels et grottes artificiels près des mines d'or",
+  "region": "Mount Kalaga / Kalaga National Park",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gamingbible.com/news/gta-6-first-mount-chilliad-mystery-483915-20261118"
+  ]
+ },
+ {
+  "id": "kodak-black-npc-cameo",
+  "name": "Kodak Black NPC Cameo",
+  "category": "mystery",
+  "subcategory": "reference",
+  "area": "Crosstown – Jack of Hearts",
+  "region": "Vice City",
+  "images_ok": 1,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/639190",
+   "https://game8.co/games/GTA-6/archives/638651"
+  ]
+ },
+ {
+  "id": "kolt-associates-safe-codes",
+  "name": "Kolt & Associates Safe Codes (Brooks Boatworks map)",
+  "category": "mystery",
+  "subcategory": "puzzle",
+  "area": "Port Gellhorn – Brooks Boatworks (nord-est), La Cascara Motel, Kingpin Bowling",
+  "region": "Kelly County",
+  "images_ok": 0,
+  "sources": [
+   "https://playday.one/2026/11/25/gta-6-chapter-2-things-not-to-miss/"
+  ]
+ },
+ {
+  "id": "liberty-city-mafia-memoir",
+  "name": "Liberty City mafioso memoir",
+  "category": "mystery",
+  "subcategory": "reference",
+  "area": "Maison de Jason, Key Lento",
+  "region": "Leonida Keys",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gamespot.com/articles/gta-6-easter-eggs-list-and-locations/",
+   "https://www.redbull.com/int-en/gta-6-easter-eggs"
+  ]
+ },
+ {
+  "id": "michaels-boat-gta5",
+  "name": "Michael's Boat from GTA 5",
+  "category": "mystery",
+  "subcategory": "reference",
+  "area": "Maison de Jason",
+  "region": "Leonida",
+  "images_ok": 1,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/638651"
+  ]
+ },
+ {
+  "id": "horse-monument-leonidan-supremacy",
+  "name": "Monument of Leonidan Supremacy (horse monument)",
+  "category": "mystery",
+  "subcategory": "puzzle",
+  "area": "Manifest Canyon ; cercles de pierres au sommet du Mount Kalaga",
+  "region": "Kelly County",
+  "images_ok": 1,
+  "sources": [
+   "https://www.redbull.com/int-en/gta-6-easter-eggs",
+   "https://space4games.com/en/games-en/gta-6-easter-eggs-secrets-guide/",
+   "https://www.gamingbible.com/news/gta-6-gta-5-mount-chiliad-mystery-easter-egg-802897-20261120"
+  ]
+ },
+ {
+  "id": "mount-chiliad-mural",
+  "name": "Mount Chiliad Mural",
+  "category": "mystery",
+  "subcategory": "reference",
+  "area": "Mount Chiliad – station du téléphérique au sommet",
+  "region": "Inconnue",
+  "images_ok": 0,
+  "sources": [
+   "https://everyeasteregg.com/guides/secret-missions",
+   "https://www.gtabase.com/gta-6/strangers/president-russos-bunkers",
+   "https://www.pcgames.de/GTA-6-Spiel-55239/Tipps/GTA-6-A-dead-president-an-absurd-conspiracy-and-a-tank-as-a-reward-1561097/"
+  ]
+ },
+ {
+  "id": "mount-chiliad-npc-conversation",
+  "name": "Mount Chiliad NPC conversation",
+  "category": "mystery",
+  "subcategory": "reference",
+  "area": "Devant le bar où Donnie emmène Jason",
+  "region": null,
+  "images_ok": 1,
+  "sources": [
+   "https://www.gamingbible.com/news/gta-6-gta-5-mount-chiliad-mystery-easter-egg-802897-20261120",
+   "https://www.redbull.com/int-en/gta-6-easter-eggs"
+  ]
+ },
+ {
+  "id": "no-flusher-tags-truffade-thrax",
+  "name": "No Flusher tags — Andrew Node's Truffade Thrax",
+  "category": "mystery",
+  "subcategory": "puzzle",
+  "area": "Vice Beach (Ocean Beach, Washington Beach) puis Starfish Island",
+  "region": "Vice City",
+  "images_ok": 1,
+  "sources": [
+   "https://www.iggm.com/news/gta-6-chapter-3-missable-rewards",
+   "https://www.iggm.com/news/gta-6-easter-eggs-mysteries"
+  ]
+ },
+ {
+  "id": "pennywise-elevator-clown",
+  "name": "Pennywise / IT clown elevator",
+  "category": "mystery",
+  "subcategory": "easter-egg",
+  "area": "Haymarket Building, West Ocean Beach (Vice Beach)",
+  "region": "Vice City",
+  "images_ok": 1,
+  "sources": [
+   "https://www.iggm.com/news/gta-6-pennywise-it-easter-egg-location",
+   "https://www.iggm.com/news/gta-6-easter-eggs-mysteries"
+  ]
+ },
+ {
+  "id": "pop-culture-misc-references",
+  "name": "Pop culture references (ASS MAN plate, Petty Forever, RX-Men)",
+  "category": "mystery",
+  "subcategory": "reference",
+  "area": "Fourrière de Hamlet ; boutiques ; télévisions",
+  "region": null,
+  "images_ok": 0,
+  "sources": [
+   "https://www.redbull.com/int-en/gta-6-easter-eggs"
+  ]
+ },
+ {
+  "id": "red-hulk-easter-egg",
+  "name": "Red Hulk (spare Kyle in Buddy...?)",
+  "category": "mystery",
+  "subcategory": "easter-egg",
+  "area": "McKittrick Farm",
+  "region": "Kelly County",
+  "images_ok": 1,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/638531",
+   "https://playday.one/2026/11/26/gta-6-chapter-3-things-not-to-miss/",
+   "https://beebom.com/gta-6-chapter-2-missables-items/"
+  ]
+ },
+ {
+  "id": "returning-cast-niko-bellic",
+  "name": "Returning Cast – Niko Bellic (The Hitman)",
+  "category": "mystery",
+  "subcategory": "reference",
+  "area": "Histoire principale – chapitre final",
+  "region": "Leonida",
+  "images_ok": 1,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/638651"
+  ]
+ },
+ {
+  "id": "righteous-slaughter-overkill-poster",
+  "name": "Righteous Slaughter Overkill poster (Michael & Jimmy De Santa)",
+  "category": "mystery",
+  "subcategory": "reference",
+  "area": "Affiches de film à travers Vice City ; club Jack of Hearts (Jimmy)",
+  "region": "Vice City",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gamingbible.com/news/gta-6-gta-5-mount-chiliad-mystery-easter-egg-802897-20261120"
+  ]
+ },
+ {
+  "id": "sos-island-lost",
+  "name": "SOS island (Lost reference)",
+  "category": "mystery",
+  "subcategory": "easter-egg",
+  "area": "Île isolée près de Mariana County",
+  "region": "Mariana County (mer)",
+  "images_ok": 1,
+  "sources": [
+   "https://www.iggm.com/news/gta-6-easter-eggs-mysteries"
+  ]
+ },
+ {
+  "id": "safe-word-filipino-joke",
+  "name": "Safe Word — Filipino viewers line",
+  "category": "mystery",
+  "subcategory": "reference",
+  "area": null,
+  "region": null,
+  "images_ok": 0,
+  "sources": [
+   "https://www.gamespot.com/articles/gta-6-easter-eggs-list-and-locations/"
+  ]
+ },
+ {
+  "id": "super-mario-bong",
+  "name": "Super Mario Bros. bong",
+  "category": "mystery",
+  "subcategory": "reference",
+  "area": null,
+  "region": "Lummox County",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gamespot.com/articles/gta-6-easter-eggs-list-and-locations/"
+  ]
+ },
+ {
+  "id": "the-vault-secret-radio",
+  "name": "The Vault (secret radio station)",
+  "category": "mystery",
+  "subcategory": "easter-egg",
+  "area": "Downtown Vice City — boîte de nuit The Vault",
+  "region": "Vice City",
+  "images_ok": 1,
+  "sources": [
+   "https://www.redbull.com/int-en/gta-6-easter-eggs"
+  ]
+ },
+ {
+  "id": "white-lady-ghost-road",
+  "name": "The White Lady",
+  "category": "mystery",
+  "subcategory": "easter-egg",
+  "area": "Est de Lummox County",
+  "region": "Lummox County",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gamespot.com/articles/gta-6-easter-eggs-list-and-locations/"
+  ]
+ },
+ {
+  "id": "talking-parrot-three-sheets",
+  "name": "The talking parrot (Three Sheets Liquor)",
+  "category": "mystery",
+  "subcategory": "puzzle",
+  "area": "Key Lento — derrière Three Sheets Liquor",
+  "region": "Leonida Keys",
+  "images_ok": 0,
+  "sources": [
+   "https://space4games.com/en/games-en/gta-6-easter-eggs-secrets-guide/",
+   "https://www.gamingbible.com/news/gta-6-gta-5-mount-chiliad-mystery-easter-egg-802897-20261120"
+  ]
+ },
+ {
+  "id": "vice-city-2002-nostalgia",
+  "name": "Vice City (2002) nostalgia references",
+  "category": "mystery",
+  "subcategory": "reference",
+  "area": "Starlet Motel ; Ocean Beach",
+  "region": "Vice City / Kelly County",
+  "images_ok": 0,
+  "sources": [
+   "https://www.redbull.com/int-en/gta-6-easter-eggs"
+  ]
+ },
+ {
+  "id": "vice-noveltease-robot-dolls",
+  "name": "Vice Noveltease warehouse (malfunctioning robot dolls)",
+  "category": "mystery",
+  "subcategory": "easter-egg",
+  "area": "Decor District, NE 17th Street",
+  "region": "Vice City",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gamespot.com/articles/gta-6-easter-eggs-list-and-locations/"
+  ]
+ },
+ {
+  "id": "weird-al-vice-city-fm",
+  "name": "Weird Al Radio Appearance (DJ Al on Vice City FM)",
+  "category": "mystery",
+  "subcategory": "reference",
+  "area": "Radio – Vice City FM",
+  "region": "Leonida",
+  "images_ok": 1,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/638651"
+  ]
+ },
+ {
+  "id": "store-barrage-gun-supply",
+  "name": "Barrage Gun Supply",
+  "category": "other",
+  "subcategory": "weapon-store",
+  "area": "Watson Bay (zone de carte gtabase)",
+  "region": "Mariana County",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+   "https://game8.co/games/GTA-6/archives/640132",
+   "https://www.g2a.com/news/gta-6-news/gta-6-full-weapons-guide/"
+  ]
+ },
+ {
+  "id": "store-biffs-gun-supply",
+  "name": "Biff’s Gun Supply",
+  "category": "other",
+  "subcategory": "weapon-store",
+  "area": "Ambrosia (zone de carte gtabase)",
+  "region": "Kelly County",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+   "https://game8.co/games/GTA-6/archives/640132",
+   "https://www.g2a.com/news/gta-6-news/gta-6-full-weapons-guide/"
+  ]
+ },
+ {
+  "id": "store-big-shots",
+  "name": "Big Shots",
+  "category": "other",
+  "subcategory": "weapon-store",
+  "area": "Hamlet (zone de carte gtabase)",
+  "region": "Hamlet / Vice-Dale County",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+   "https://game8.co/games/GTA-6/archives/640132",
+   "https://www.g2a.com/news/gta-6-news/gta-6-full-weapons-guide/"
+  ]
+ },
+ {
+  "id": "store-black-eagle",
+  "name": "Black Eagle",
+  "category": "other",
+  "subcategory": "weapon-store",
+  "area": "Belville (zone de carte gtabase)",
+  "region": "Vice-Dale County",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+   "https://game8.co/games/GTA-6/archives/640132",
+   "https://www.g2a.com/news/gta-6-news/gta-6-full-weapons-guide/"
+  ]
+ },
+ {
+  "id": "boobies-bricks",
+  "name": "Boobie's Bricks",
+  "category": "other",
+  "subcategory": "bonus de mission",
+  "area": "Première pièce de l'appartement (mission Bricked Up)",
+  "region": "Vice City",
+  "images_ok": 1,
+  "sources": [
+   "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+   "https://beebom.com/gta-6-chapter-3-missables-items/",
+   "https://playday.one/2026/11/26/gta-6-chapter-3-things-not-to-miss/"
+  ]
+ },
+ {
+  "id": "store-chucks-tackle-shot",
+  "name": "Chuck’s Tackle & Shot",
+  "category": "other",
+  "subcategory": "weapon-store",
+  "area": "Key Lento (zone de carte gtabase)",
+  "region": "Mariana County",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+   "https://game8.co/games/GTA-6/archives/640132",
+   "https://www.g2a.com/news/gta-6-news/gta-6-full-weapons-guide/"
+  ]
+ },
+ {
+  "id": "donnies-drop-off",
+  "name": "Donnie's Drop-Off",
+  "category": "other",
+  "subcategory": "fence / point de vente de stupéfiants",
+  "area": "Trailer de Donnie",
+  "region": "Leonida Keys",
+  "images_ok": 0,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/638531",
+   "https://beebom.com/gta-6-chapter-1-missable-items-activities/",
+   "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
+  ]
+ },
+ {
+  "id": "ultimate-ganado-retro-build",
+  "name": "Ganado Retro Build (Ultimate Edition)",
+  "category": "other",
+  "subcategory": "kit de personnalisation (Ultimate Edition)",
+  "area": "Coastal Auto Care",
+  "region": "Leonida Keys",
+  "images_ok": 0,
+  "sources": [
+   "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+   "https://game8.co/games/GTA-6/archives/638531",
+   "https://www.videogameschronicle.com/guide/gta-6-chapter-1-warning-read-this-before-finishing-chapter-1-of-gta-6/"
+  ]
+ },
+ {
+  "id": "store-gellhorn-outfitters",
+  "name": "Gellhorn Outfitters",
+  "category": "other",
+  "subcategory": "weapon-store",
+  "area": "Port Gellhorn (zone de carte gtabase)",
+  "region": "Kelly County",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+   "https://game8.co/games/GTA-6/archives/640132",
+   "https://www.g2a.com/news/gta-6-news/gta-6-full-weapons-guide/"
+  ]
+ },
+ {
+  "id": "store-guns-aplenty",
+  "name": "Guns Aplenty!",
+  "category": "other",
+  "subcategory": "weapon-store",
+  "area": "Watson Bay (zone de carte gtabase)",
+  "region": "Mariana County",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+   "https://game8.co/games/GTA-6/archives/640132",
+   "https://www.g2a.com/news/gta-6-news/gta-6-full-weapons-guide/"
+  ]
+ },
+ {
+  "id": "store-hamlet-traders",
+  "name": "Hamlet Traders",
+  "category": "other",
+  "subcategory": "weapon-store",
+  "area": "Hamlet (zone de carte gtabase)",
+  "region": "Hamlet / Vice-Dale County",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+   "https://game8.co/games/GTA-6/archives/640132",
+   "https://www.g2a.com/news/gta-6-news/gta-6-full-weapons-guide/"
+  ]
+ },
+ {
+  "id": "store-iron-oak",
+  "name": "Iron & Oak",
+  "category": "other",
+  "subcategory": "weapon-store",
+  "area": "Vice City (zone de carte gtabase)",
+  "region": "Vice City",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+   "https://game8.co/games/GTA-6/archives/640132",
+   "https://www.g2a.com/news/gta-6-news/gta-6-full-weapons-guide/"
+  ]
+ },
+ {
+  "id": "store-jackson-firearms",
+  "name": "Jackson Firearms",
+  "category": "other",
+  "subcategory": "weapon-store",
+  "area": "Vice City (zone de carte gtabase)",
+  "region": "Vice City",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+   "https://game8.co/games/GTA-6/archives/640132",
+   "https://www.g2a.com/news/gta-6-news/gta-6-full-weapons-guide/"
+  ]
+ },
+ {
+  "id": "macizo-cigars",
+  "name": "Macizo Cigars",
+  "category": "other",
+  "subcategory": "consommable",
+  "area": "Jardin de Mandy",
+  "region": "Leonida Keys",
+  "images_ok": 0,
+  "sources": [
+   "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+   "https://beebom.com/gta-6-chapter-1-missable-items-activities/"
+  ]
+ },
+ {
+  "id": "store-martez-empenos",
+  "name": "Martez Empenos",
+  "category": "other",
+  "subcategory": "weapon-store",
+  "area": "Vice City (zone de carte gtabase)",
+  "region": "Vice City",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+   "https://game8.co/games/GTA-6/archives/640132",
+   "https://www.g2a.com/news/gta-6-news/gta-6-full-weapons-guide/"
+  ]
+ },
+ {
+  "id": "store-pawn-gun-crosstown",
+  "name": "Pawn & Gun - Crosstown",
+  "category": "other",
+  "subcategory": "weapon-store",
+  "area": "Vice City (zone de carte gtabase)",
+  "region": "Vice City",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+   "https://game8.co/games/GTA-6/archives/640132",
+   "https://www.g2a.com/news/gta-6-news/gta-6-full-weapons-guide/"
+  ]
+ },
+ {
+  "id": "store-pawn-gun-port-gellhorn",
+  "name": "Pawn & Gun - Port Gellhorn",
+  "category": "other",
+  "subcategory": "weapon-store",
+  "area": "Port Gellhorn (zone de carte gtabase)",
+  "region": "Kelly County",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+   "https://game8.co/games/GTA-6/archives/640132",
+   "https://www.g2a.com/news/gta-6-news/gta-6-full-weapons-guide/"
+  ]
+ },
+ {
+  "id": "store-phils-ammu-nation",
+  "name": "Phil's Ammu-Nation",
+  "category": "other",
+  "subcategory": "weapon-store",
+  "area": "Hamlet (zone de carte gtabase)",
+  "region": "Vice-Dale County",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+   "https://game8.co/games/GTA-6/archives/640132",
+   "https://www.g2a.com/news/gta-6-news/gta-6-full-weapons-guide/"
+  ]
+ },
+ {
+  "id": "store-prestige-firearms",
+  "name": "Prestige Firearms",
+  "category": "other",
+  "subcategory": "weapon-store",
+  "area": "Vice Beach (zone de carte gtabase)",
+  "region": "Ocean Beach",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+   "https://game8.co/games/GTA-6/archives/640132",
+   "https://www.g2a.com/news/gta-6-news/gta-6-full-weapons-guide/"
+  ]
+ },
+ {
+  "id": "store-quickscope",
+  "name": "Quickscope",
+  "category": "other",
+  "subcategory": "weapon-store",
+  "area": "Vice City (zone de carte gtabase)",
+  "region": "Vice City",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+   "https://game8.co/games/GTA-6/archives/640132",
+   "https://www.g2a.com/news/gta-6-news/gta-6-full-weapons-guide/"
+  ]
+ },
+ {
+  "id": "relationship-and-ending-state",
+  "name": "Relationship Level & Ending Conditions",
+  "category": "other",
+  "subcategory": "ending",
+  "area": "Bureau d'Abe (objectif Meet Abe)",
+  "region": "Vice City",
+  "images_ok": 0,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/638531",
+   "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+   "https://playday.one/2026/11/27/gta-6-chapter-5-things-not-to-miss/",
+   "https://www.videogameschronicle.com/guide/gta-6-chapter-5-mission-list-every-mission-in-order-point-of-no-return/"
+  ]
+ },
+ {
+  "id": "store-richardson-hunting-supplies",
+  "name": "Richardson Hunting Supplies",
+  "category": "other",
+  "subcategory": "weapon-store",
+  "area": "Watson Bay (zone de carte gtabase)",
+  "region": "Mariana County",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+   "https://game8.co/games/GTA-6/archives/640132",
+   "https://www.g2a.com/news/gta-6-news/gta-6-full-weapons-guide/"
+  ]
+ },
+ {
+  "id": "store-rusty-willis-jr-hunting-supplies",
+  "name": "Rusty Willis Jr. Hunting Supplies",
+  "category": "other",
+  "subcategory": "weapon-store",
+  "area": "Ambrosia (zone de carte gtabase)",
+  "region": "Lummox County",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+   "https://game8.co/games/GTA-6/archives/640132",
+   "https://www.g2a.com/news/gta-6-news/gta-6-full-weapons-guide/"
+  ]
+ },
+ {
+  "id": "store-tactical-outlet-guns",
+  "name": "Tactical Outlet Guns",
+  "category": "other",
+  "subcategory": "weapon-store",
+  "area": "Belville (zone de carte gtabase)",
+  "region": "Leonard County",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+   "https://game8.co/games/GTA-6/archives/640132",
+   "https://www.g2a.com/news/gta-6-news/gta-6-full-weapons-guide/"
+  ]
+ },
+ {
+  "id": "store-tequesta-guns-ammo",
+  "name": "Tequesta Guns & Ammo",
+  "category": "other",
+  "subcategory": "weapon-store",
+  "area": "Gloriana Key (zone de carte gtabase)",
+  "region": "Vice-Dale County",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+   "https://game8.co/games/GTA-6/archives/640132",
+   "https://www.g2a.com/news/gta-6-news/gta-6-full-weapons-guide/"
+  ]
+ },
+ {
+  "id": "kordell-three-plate-club",
+  "name": "Three Plate Club (Kordell's gym area, Ajax Gym)",
+  "category": "other",
+  "subcategory": "gym-area",
+  "area": "Ajax Gym",
+  "region": "Vice City",
+  "images_ok": 0,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/638531"
+  ]
+ },
+ {
+  "id": "store-vice-city-firearms",
+  "name": "Vice City Firearms",
+  "category": "other",
+  "subcategory": "weapon-store",
+  "area": "Vice City (zone de carte gtabase)",
+  "region": "Vice City",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+   "https://game8.co/games/GTA-6/archives/640132",
+   "https://www.g2a.com/news/gta-6-news/gta-6-full-weapons-guide/"
+  ]
+ },
+ {
+  "id": "store-vice-city-gun-pawn",
+  "name": "Vice City Gun & Pawn",
+  "category": "other",
+  "subcategory": "weapon-store",
+  "area": "Vice City (zone de carte gtabase)",
+  "region": "Vice City",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+   "https://game8.co/games/GTA-6/archives/640132",
+   "https://www.g2a.com/news/gta-6-news/gta-6-full-weapons-guide/"
+  ]
+ },
+ {
+  "id": "chapter-1-wallet-and-buckme-money",
+  "name": "Wallet & BuckMe Money (Chapter 1)",
+  "category": "other",
+  "subcategory": "argent",
+  "area": null,
+  "region": "Leonida Keys",
+  "images_ok": 0,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/638531",
+   "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+   "https://playday.one/2026/11/25/gta-6-chapter-1-things-not-to-miss/",
+   "https://gamerant.com/all-missable-content-chapter-1-gta-6/"
+  ]
+ },
+ {
+  "id": "store-woodhatch",
+  "name": "Woodhatch",
+  "category": "other",
+  "subcategory": "weapon-store",
+  "area": "Capri (zone de carte gtabase)",
+  "region": "Capri / Mariana County",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+   "https://game8.co/games/GTA-6/archives/640132",
+   "https://www.g2a.com/news/gta-6-news/gta-6-full-weapons-guide/"
+  ]
+ },
+ {
+  "id": "store-zenons-pawn-shop",
+  "name": "Zenon’s Pawn Shop",
+  "category": "other",
+  "subcategory": "weapon-store",
+  "area": "Vice City (zone de carte gtabase)",
+  "region": "Vice City",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+   "https://game8.co/games/GTA-6/archives/640132",
+   "https://www.g2a.com/news/gta-6-news/gta-6-full-weapons-guide/"
+  ]
+ },
+ {
+  "id": "andys-jacket",
+  "name": "Andy's Jacket",
+  "category": "outfit",
+  "subcategory": "clothing (Lucia)",
+  "area": "Andy",
+  "region": "Leonida Keys",
+  "images_ok": 0,
+  "sources": [
+   "https://beebom.com/gta-6-chapter-1-missable-items-activities/",
+   "https://gamerant.com/all-missable-content-chapter-1-gta-6/"
+  ]
+ },
+ {
+  "id": "buy-lucia-a-necklace",
+  "name": "Buy Lucia a Necklace",
+  "category": "outfit",
+  "subcategory": "accessory (Tommy's necklace)",
+  "area": "The Siren's Chest (bijouterie)",
+  "region": "Leonida Keys",
+  "images_ok": 0,
+  "sources": [
+   "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+   "https://beebom.com/gta-6-chapter-1-missable-items-activities/",
+   "https://gamerant.com/all-missable-content-chapter-1-gta-6/",
+   "https://playday.one/2026/11/25/gta-6-chapter-2-things-not-to-miss/"
+  ]
+ },
+ {
+  "id": "type-discovered-styles",
+  "name": "Discovered Styles",
+  "category": "outfit",
+  "subcategory": "collectible-type",
+  "area": null,
+  "region": "Leonida (toute la carte)",
+  "images_ok": 0,
+  "sources": [
+   "https://www.powerpyx.com/gta-6-collectible-guide-progress-database/",
+   "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+   "https://www.notebookcheck.net/GTA-6-Waink-app-unlocks-new-hairstyles-and-makeup-for-Jason-and-Lucia.1458943.0.html",
+   "https://www.pushsquare.com/guides/gta-6-magazine-style-locations"
+  ]
+ },
+ {
+  "id": "donnies-aviator-sunglasses",
+  "name": "Donnie's Aviator Sunglasses",
+  "category": "outfit",
+  "subcategory": "accessory",
+  "area": "Mobil-home (trailer) de Donnie, salle de bain",
+  "region": "Leonida Keys",
+  "images_ok": 0,
+  "sources": [
+   "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+   "https://beebom.com/gta-6-chapter-1-missable-items-activities/",
+   "https://gamerant.com/all-missable-content-chapter-1-gta-6/"
+  ]
+ },
+ {
+  "id": "outfit-j-baseball-cap",
+  "name": "J Baseball Cap",
+  "category": "outfit",
+  "subcategory": "secret-cap",
+  "area": "Bâtiment en briques au sud de la mine d'or MacAlister",
+  "region": "Lummox County",
+  "images_ok": 0,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/637324"
+  ]
+ },
+ {
+  "id": "style-jason-magazines",
+  "name": "Jason's Magazine Styles",
+  "category": "outfit",
+  "subcategory": "style-magazine",
+  "area": null,
+  "region": "Leonida (toute la carte)",
+  "images_ok": 0,
+  "sources": [
+   "https://www.powerpyx.com/gta-6-collectible-guide-progress-database/",
+   "https://www.gtabase.com/gta-6/map/?feature=style-magazine",
+   "https://www.notebookcheck.net/GTA-6-Waink-app-unlocks-new-hairstyles-and-makeup-for-Jason-and-Lucia.1458943.0.html"
+  ]
+ },
+ {
+  "id": "outfit-l-baseball-cap",
+  "name": "L Baseball Cap",
+  "category": "outfit",
+  "subcategory": "secret-cap",
+  "area": "Bâtiment en briques au sud de la mine d'or MacAlister",
+  "region": "Lummox County",
+  "images_ok": 0,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/637324"
+  ]
+ },
+ {
+  "id": "style-lucia-magazines",
+  "name": "Lucia's Magazine Styles",
+  "category": "outfit",
+  "subcategory": "style-magazine",
+  "area": null,
+  "region": "Leonida (toute la carte)",
+  "images_ok": 0,
+  "sources": [
+   "https://www.powerpyx.com/gta-6-collectible-guide-progress-database/",
+   "https://www.gtabase.com/gta-6/map/?feature=style-magazine",
+   "https://www.notebookcheck.net/GTA-6-Waink-app-unlocks-new-hairstyles-and-makeup-for-Jason-and-Lucia.1458943.0.html"
+  ]
+ },
+ {
+  "id": "lucias-sunglasses-day-release",
+  "name": "Lucia's Sunglasses (Day Release)",
+  "category": "outfit",
+  "subcategory": "accessory",
+  "area": "Yacht de Mattia, pont du milieu",
+  "region": "Leonida Keys",
+  "images_ok": 0,
+  "sources": [
+   "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+   "https://beebom.com/gta-6-chapter-1-missable-items-activities/",
+   "https://gamerant.com/all-missable-content-chapter-1-gta-6/"
+  ]
+ },
+ {
+  "id": "style-luxury-watches",
+  "name": "Luxury Watches",
+  "category": "outfit",
+  "subcategory": "luxury-watch",
+  "area": null,
+  "region": "Leonida (toute la carte)",
+  "images_ok": 0,
+  "sources": [
+   "https://www.powerpyx.com/gta-6-collectible-guide-progress-database/",
+   "https://www.notebookcheck.net/GTA-6-Waink-app-unlocks-new-hairstyles-and-makeup-for-Jason-and-Lucia.1458943.0.html",
+   "https://www.gtabase.com/gta-6/map/",
+   "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+  ]
+ },
+ {
+  "id": "style-magazine-tattoos",
+  "name": "Magazine Tattoos",
+  "category": "outfit",
+  "subcategory": "style-magazine",
+  "area": null,
+  "region": "Leonida (toute la carte)",
+  "images_ok": 0,
+  "sources": [
+   "https://www.powerpyx.com/gta-6-collectible-guide-progress-database/",
+   "https://www.pushsquare.com/guides/gta-6-magazine-style-locations"
+  ]
+ },
+ {
+  "id": "property-7th-avenue-garage",
+  "name": "7th Avenue Garage",
+  "category": "property",
+  "subcategory": "garage",
+  "area": "Salton",
+  "region": "Vice City",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/properties/",
+   "https://timesaver.gg/blog/gta-6-safehouses",
+   "https://www.gtabites.com/properties",
+   "https://outputlag.com/guides/gta-6-businesses-property/"
+  ]
+ },
+ {
+  "id": "property-atlantic-court-garage",
+  "name": "Atlantic Court Garage",
+  "category": "property",
+  "subcategory": "garage",
+  "area": "Ocean Beach",
+  "region": "Vice Beach",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/properties/",
+   "https://timesaver.gg/blog/gta-6-safehouses",
+   "https://www.gtabites.com/properties",
+   "https://outputlag.com/guides/gta-6-businesses-property/"
+  ]
+ },
+ {
+  "id": "property-bayside-safehouse",
+  "name": "Bayside Safehouse",
+  "category": "property",
+  "subcategory": "safehouse",
+  "area": "Catalan Boulevard, Bayside",
+  "region": "Vice City",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gtabase.com/gta-6/properties/",
+   "https://timesaver.gg/blog/gta-6-safehouses",
+   "https://outputlag.com/guides/gta-6-businesses-property/"
+  ]
+ },
+ {
+  "id": "property-bonita-court-garage",
+  "name": "Bonita Court Garage",
+  "category": "property",
+  "subcategory": "garage",
+  "area": "Vice Beach",
+  "region": "Vice Beach",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/properties/",
+   "https://timesaver.gg/blog/gta-6-safehouses",
+   "https://www.gtabites.com/properties",
+   "https://outputlag.com/guides/gta-6-businesses-property/"
+  ]
+ },
+ {
+  "id": "boobie-bayside-apartment",
+  "name": "Boobie's Bayside Apartment (Chapter 3 Safehouse)",
+  "category": "property",
+  "subcategory": "safehouse",
+  "area": "Bayside",
+  "region": "Vice City",
+  "images_ok": 0,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/638531",
+   "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+   "https://beebom.com/gta-6-chapter-3-missables-items/"
+  ]
+ },
+ {
+  "id": "jason-key-lento-safehouse",
+  "name": "Jason's House (Key Lento Safehouse)",
+  "category": "property",
+  "subcategory": "safehouse",
+  "area": "Maison de Jason (maison sur pilotis)",
+  "region": "Leonida Keys",
+  "images_ok": 0,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/638531",
+   "https://beebom.com/gta-6-chapter-1-missable-items-activities/",
+   "https://www.videogameschronicle.com/guide/gta-6-chapter-1-warning-read-this-before-finishing-chapter-1-of-gta-6/",
+   "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
+  ]
+ },
+ {
+  "id": "property-leonida-keys-safehouse",
+  "name": "Leonida Keys Safehouse",
+  "category": "property",
+  "subcategory": "safehouse",
+  "area": "Key Lento",
+  "region": "Leonida Keys",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gtabase.com/gta-6/properties/",
+   "https://timesaver.gg/blog/gta-6-safehouses",
+   "https://outputlag.com/guides/gta-6-businesses-property/"
+  ]
+ },
+ {
+  "id": "property-mitchell-auto-center",
+  "name": "Mitchell Auto Center",
+  "category": "property",
+  "subcategory": "garage",
+  "area": "Historic Route 628",
+  "region": "Kelly County",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gtabase.com/gta-6/properties/",
+   "https://timesaver.gg/blog/gta-6-safehouses",
+   "https://www.gtabites.com/properties",
+   "https://outputlag.com/guides/gta-6-businesses-property/"
+  ]
+ },
+ {
+  "id": "property-pegassi-towers-residence",
+  "name": "Pegassi Towers Residence",
+  "category": "property",
+  "subcategory": "safehouse",
+  "area": "Tequesta Retreat",
+  "region": "Vice City",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gtabase.com/gta-6/properties/",
+   "https://timesaver.gg/blog/gta-6-safehouses",
+   "https://outputlag.com/guides/gta-6-businesses-property/"
+  ]
+ },
+ {
+  "id": "property-persistence-road-garage",
+  "name": "Persistence Road Garage",
+  "category": "property",
+  "subcategory": "garage",
+  "area": "Belville",
+  "region": "Leonard County",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/properties/",
+   "https://timesaver.gg/blog/gta-6-safehouses",
+   "https://www.gtabites.com/properties",
+   "https://outputlag.com/guides/gta-6-businesses-property/"
+  ]
+ },
+ {
+  "id": "starlet-motel-safehouse",
+  "name": "Starlet Motel (Chapter 2 Safehouse)",
+  "category": "property",
+  "subcategory": "safehouse",
+  "area": "Starlet Motel",
+  "region": "Port Gellhorn",
+  "images_ok": 0,
+  "sources": [
+   "https://www.videogameschronicle.com/guide/gta-6-chapter-2-mission-list/",
+   "https://beebom.com/gta-6-chapter-2-missables-items/",
+   "https://playday.one/2026/11/25/gta-6-chapter-2-things-not-to-miss/"
+  ]
+ },
+ {
+  "id": "property-starlet-motel-safehouse",
+  "name": "Starlet Motel Safehouse",
+  "category": "property",
+  "subcategory": "safehouse",
+  "area": "Port Gellhorn",
+  "region": "Port Gellhorn (Kelly County)",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gtabase.com/gta-6/properties/",
+   "https://timesaver.gg/blog/gta-6-safehouses",
+   "https://outputlag.com/guides/gta-6-businesses-property/"
+  ]
+ },
+ {
+  "id": "property-store-n-bolt",
+  "name": "Store n' Bolt",
+  "category": "property",
+  "subcategory": "garage",
+  "area": "Ambrosia",
+  "region": "Ambrosia (Kelly County)",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/properties/",
+   "https://timesaver.gg/blog/gta-6-safehouses",
+   "https://www.gtabites.com/properties",
+   "https://outputlag.com/guides/gta-6-businesses-property/"
+  ]
+ },
+ {
+  "id": "property-the-y-hotel-suite-701",
+  "name": "The Y Hotel (Suite 701)",
+  "category": "property",
+  "subcategory": "safehouse",
+  "area": "Ocean Beach",
+  "region": "Vice Beach",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gtabase.com/gta-6/properties/",
+   "https://timesaver.gg/blog/gta-6-safehouses",
+   "https://outputlag.com/guides/gta-6-businesses-property/"
+  ]
+ },
+ {
+  "id": "property-vela-rota-driver-garage",
+  "name": "Vela Rota Driver Garage",
+  "category": "property",
+  "subcategory": "garage",
+  "area": "Capri",
+  "region": "Mariana County",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gtabase.com/gta-6/properties/",
+   "https://timesaver.gg/blog/gta-6-safehouses",
+   "https://www.gtabites.com/properties",
+   "https://outputlag.com/guides/gta-6-businesses-property/"
+  ]
+ },
+ {
+  "id": "property-wyatt-motors",
+  "name": "Wyatt Motors",
+  "category": "property",
+  "subcategory": "garage",
+  "area": "Allied Crystal, Ambrosia",
+  "region": "Ambrosia (Kelly County)",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/properties/",
+   "https://timesaver.gg/blog/gta-6-safehouses",
+   "https://www.gtabites.com/properties",
+   "https://outputlag.com/guides/gta-6-businesses-property/"
+  ]
+ },
+ {
+  "id": "y-hotel-safehouse",
+  "name": "Y Hotel (Chapter 4 Safehouse)",
+  "category": "property",
+  "subcategory": "safehouse",
+  "area": "Y Hotel, Vice Beach",
+  "region": "Vice City",
+  "images_ok": 0,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/638531",
+   "https://playday.one/2026/11/26/gta-6-chapter-4-things-not-to-miss/",
+   "https://www.vice.com/en/article/gta-6-chapter-4-length-missions-missables/"
+  ]
+ },
+ {
+  "id": "bad-driver",
+  "name": "Bad Driver!",
+  "category": "side-mission",
+  "subcategory": "phone-call (Andrea)",
+  "area": "Bar de Millport",
+  "region": "Vice City",
+  "images_ok": 0,
+  "sources": [
+   "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+   "https://playday.one/2026/11/26/gta-6-chapter-4-things-not-to-miss/",
+   "https://www.vice.com/en/article/gta-6-chapter-4-length-missions-missables/",
+   "https://www.powerpyx.com/gta-6-bad-driver-find-felipe-walkthrough/"
+  ]
+ },
+ {
+  "id": "clock-out",
+  "name": "Clock Out",
+  "category": "side-mission",
+  "subcategory": "phone-call (Lucia)",
+  "area": "Key Lento Community Center",
+  "region": "Leonida Keys",
+  "images_ok": 0,
+  "sources": [
+   "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
+  ]
+ },
+ {
+  "id": "dubious-provenance-parts-2-3",
+  "name": "Dubious Provenance (Parts 2 & 3)",
+  "category": "side-mission",
+  "subcategory": "questline (Halifax)",
+  "area": "Evelyn Andrews Antiques, Capri",
+  "region": "Vice City",
+  "images_ok": 1,
+  "sources": [
+   "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+   "https://beebom.com/gta-6-chapter-3-missables-items/",
+   "https://playday.one/2026/11/26/gta-6-chapter-3-things-not-to-miss/"
+  ]
+ },
+ {
+  "id": "find-the-lost-drugs",
+  "name": "Find the Lost Drugs",
+  "category": "side-mission",
+  "subcategory": "phone-call",
+  "area": "Marais du comté de Mariana / secteur de Cottonmouth Lake",
+  "region": "Grassrivers",
+  "images_ok": 0,
+  "sources": [
+   "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+   "https://gamerant.com/all-missable-content-chapter-1-gta-6/",
+   "https://beebom.com/gta-6-chapter-1-missable-items-activities/",
+   "https://playday.one/2026/11/25/gta-6-chapter-1-things-not-to-miss/"
+  ]
+ },
+ {
+  "id": "get-shirleys-rum",
+  "name": "Get Shirley's Rum",
+  "category": "side-mission",
+  "subcategory": "stranger-mission (Shirley)",
+  "area": "Maison de Shirley, Key Lento",
+  "region": "Leonida Keys",
+  "images_ok": 0,
+  "sources": [
+   "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+   "https://www.gamespot.com/articles/all-missable-missions-in-gta-6-and-how-to-start-them/",
+   "https://timesaver.gg/blog/gta-6-missions",
+   "https://beebom.com/gta-6-chapter-1-missable-items-activities/"
+  ]
+ },
+ {
+  "id": "mckittrick-farm-questline",
+  "name": "McKittrick Farm Questline (Check Out McKittrick Farm)",
+  "category": "side-mission",
+  "subcategory": "stranger-mission (Kyle McKittrick)",
+  "area": "McKittrick Farm (Frogswater, nord du comté de Kelly, au sud du mont Kalaga)",
+  "region": "Kelly County",
+  "images_ok": 1,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/638531",
+   "https://beebom.com/gta-6-chapter-2-missables-items/",
+   "https://playday.one/2026/11/25/gta-6-chapter-2-things-not-to-miss/",
+   "https://www.gamespot.com/articles/all-missable-missions-in-gta-6-and-how-to-start-them/"
+  ]
+ },
+ {
+  "id": "race-against-yago",
+  "name": "Race Against Yago",
+  "category": "side-mission",
+  "subcategory": "stranger-mission (Yago)",
+  "area": "Marqueur sablier sur la carte de Vice City",
+  "region": "Vice City",
+  "images_ok": 1,
+  "sources": [
+   "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+   "https://timesaver.gg/blog/gta-6-missions",
+   "https://www.videogameschronicle.com/guide/gta-6-chapter-3-mission-list/",
+   "https://beebom.com/gta-6-chapter-3-missables-items/"
+  ]
+ },
+ {
+  "id": "ring-the-bell",
+  "name": "Ring the Bell!",
+  "category": "side-mission",
+  "subcategory": "phone-call (Cal)",
+  "area": "The Rusty Anchor (bar)",
+  "region": "Leonida Keys",
+  "images_ok": 0,
+  "sources": [
+   "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+   "https://timesaver.gg/blog/gta-6-missions",
+   "https://beebom.com/gta-6-chapter-1-missable-items-activities/",
+   "https://gamerant.com/all-missable-content-chapter-1-gta-6/"
+  ]
+ },
+ {
+  "id": "steal-the-scooter",
+  "name": "Steal the Scooter",
+  "category": "side-mission",
+  "subcategory": "stranger-mission (Shirley)",
+  "area": "Maison de Shirley, Key Lento",
+  "region": "Leonida Keys",
+  "images_ok": 0,
+  "sources": [
+   "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+   "https://www.gamespot.com/articles/all-missable-missions-in-gta-6-and-how-to-start-them/",
+   "https://timesaver.gg/blog/gta-6-missions",
+   "https://gamerant.com/all-missable-content-chapter-1-gta-6/"
+  ]
+ },
+ {
+  "id": "pilot-pete-last-mile-deliveries",
+  "name": "The Last Mile (Pilot Pete deliveries)",
+  "category": "side-mission",
+  "subcategory": "stranger-mission (Pilot Pete)",
+  "area": "Divers aérodromes et aéroports de Leonida",
+  "region": "Leonida",
+  "images_ok": 1,
+  "sources": [
+   "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+   "https://www.gamespot.com/articles/all-missable-missions-in-gta-6-and-how-to-start-them/",
+   "https://game8.co/games/GTA-6/archives/638531",
+   "https://www.indiatimes.com/game-guides/gta-6-pilot-pete-deliveries-guide-how-to-complete-all-four-the-last-mile-missions-and-earn-92000/articleshow/136216786.html"
+  ]
+ },
+ {
+  "id": "this-is-a-free-call-from",
+  "name": "This Is a Free Call From... (Pick Up Shayna)",
+  "category": "side-mission",
+  "subcategory": "phone-call (Shayna)",
+  "area": "Hamlet (déclenchement) → prison → maison de Raph à Southside",
+  "region": "Vice-Dale County",
+  "images_ok": 0,
+  "sources": [
+   "https://www.powerpyx.com/gta-6-this-is-a-free-call-from-pick-up-shayna-walkthrough/",
+   "https://www.vice.com/en/article/gta-6-chapter-4-length-missions-missables/",
+   "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+   "https://www.videogameschronicle.com/guide/gta-6-chapter-4-mission-list-every-mission-in-order-point-of-no-return/"
+  ]
+ },
+ {
+  "id": "andrew-nodes-thrax",
+  "name": "Andrew Node's Thrax",
+  "category": "vehicle",
+  "subcategory": "supercar (Ultra-Luxe)",
+  "area": "Manoir d'Andrew Node, Savile Circle, sud de Starfish Island",
+  "region": "Vice City",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gtabase.com/gta-6/vehicles/andrew-nodes-thrax",
+   "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle",
+   "https://thetab.com/2026/11/25/the-25-cheapest-and-25-most-expensive-cars-to-register-as-your-personal-vehicle-in-gta"
+  ]
+ },
+ {
+  "id": "atlantic-volatus",
+  "name": "Atlantic Volatus",
+  "category": "vehicle",
+  "subcategory": "helicopter (Ultra-Luxe)",
+  "area": "Hangar du VCIA (aéroport international)",
+  "region": "Vice City",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/vehicles/atlantic-volatus",
+   "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+  ]
+ },
+ {
+  "id": "wyman-axanthic-transgressor",
+  "name": "Axanthic Transgressor ('67 Transgressor)",
+  "category": "vehicle",
+  "subcategory": "unique (Wyman's Classic Cars)",
+  "area": "Wyman's Auto Salvage, en bordure de Capri",
+  "region": "Capri (casse de Wyman, Wyman's Auto Salvage)",
+  "images_ok": 1,
+  "sources": [
+   "https://www.pushsquare.com/guides/gta-6-wymans-classic-car-locations",
+   "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+  ]
+ },
+ {
+  "id": "berserker-sanchez",
+  "name": "Berserker Sanchez",
+  "category": "vehicle",
+  "subcategory": "motorcycle (Leonida Man)",
+  "area": "Point de récupération sur la carte gtabase",
+  "region": "Waning Sands",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gtabase.com/gta-6/vehicles/berserker-sanchez",
+   "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+  ]
+ },
+ {
+  "id": "big-cat-furia",
+  "name": "Big Cat Furia",
+  "category": "vehicle",
+  "subcategory": "supercar (Leonida Man)",
+  "area": "Résidence de luxe, Starfish Island",
+  "region": "Vice Beach",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/vehicles/big-cat-furia",
+   "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+  ]
+ },
+ {
+  "id": "black-dragon-mallard",
+  "name": "Black Dragon Mallard",
+  "category": "vehicle",
+  "subcategory": "aircraft (Leonida Man)",
+  "area": "Point de récupération sur la carte gtabase",
+  "region": "Waning Sands",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gtabase.com/gta-6/vehicles/black-dragon-mallard",
+   "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+  ]
+ },
+ {
+  "id": "blazin-phoenix",
+  "name": "Blazin' Phoenix",
+  "category": "vehicle",
+  "subcategory": "muscle (Ripped & Shredded)",
+  "area": "Key Lento",
+  "region": "Leonida Keys",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gtabase.com/gta-6/vehicles/blazin-phoenix",
+   "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+  ]
+ },
+ {
+  "id": "blazing-mallard",
+  "name": "Blazing Mallard",
+  "category": "vehicle",
+  "subcategory": "aircraft (Hot Rods)",
+  "area": "Aérodrome de Bobcat Key",
+  "region": "Grassrivers / Mariana County",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gtabase.com/gta-6/vehicles/blazing-mallard",
+   "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+  ]
+ },
+ {
+  "id": "bogskimmer-sea-sparrow",
+  "name": "Bogskimmer Sea Sparrow",
+  "category": "vehicle",
+  "subcategory": "helicopter (Swamp Style)",
+  "area": "Ponton de Buckskin Swamp",
+  "region": "Grassrivers",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gtabase.com/gta-6/vehicles/bogskimmer-sea-sparrow",
+   "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+  ]
+ },
+ {
+  "id": "wyman-born-free-deviant",
+  "name": "Born Free Deviant ('72 Deviant)",
+  "category": "vehicle",
+  "subcategory": "unique (Wyman's Classic Cars)",
+  "area": "Wyman's Auto Salvage, en bordure de Capri",
+  "region": "Capri (casse de Wyman, Wyman's Auto Salvage)",
+  "images_ok": 1,
+  "sources": [
+   "https://www.pushsquare.com/guides/gta-6-wymans-classic-car-locations",
+   "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+  ]
+ },
+ {
+  "id": "cellerica-shamal",
+  "name": "Cellerica Shamal",
+  "category": "vehicle",
+  "subcategory": "aircraft (jet privé, Ultra-Luxe)",
+  "area": "Voir carte gtabase",
+  "region": "Waning Sands (selon gtabase)",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gtabase.com/gta-6/vehicles/cellerica-shamal",
+   "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+  ]
+ },
+ {
+  "id": "cheetah-1010-murals",
+  "name": "Cheetah 1010",
+  "category": "vehicle",
+  "subcategory": "supercar (Ultra-Luxe)",
+  "area": "Garage où la voiture apparaît",
+  "region": "Gloriana Key (selon gtabase)",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gtabase.com/gta-6/vehicles/1010-cheetah",
+   "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+  ]
+ },
+ {
+  "id": "dantes-vitello",
+  "name": "Dante's Vitello",
+  "category": "vehicle",
+  "subcategory": "supercar (Ultra-Luxe)",
+  "area": "Manoir de Dante Fresh, Starfish Island",
+  "region": "Vice City",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/vehicles/dantes-vitello",
+   "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+  ]
+ },
+ {
+  "id": "ultimate-edition-enduro-kayak",
+  "name": "Dinka Enduro (Ultimate Edition)",
+  "category": "vehicle",
+  "subcategory": "motorcycle (Ultimate Edition)",
+  "area": "Devant la maison de Jason",
+  "region": "Leonida Keys",
+  "images_ok": 0,
+  "sources": [
+   "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+   "https://game8.co/games/GTA-6/archives/638531",
+   "https://www.videogameschronicle.com/guide/gta-6-chapter-1-warning-read-this-before-finishing-chapter-1-of-gta-6/",
+   "https://outputlag.com/guides/gta-6-missables/"
+  ]
+ },
+ {
+  "id": "dragonfly-volatus",
+  "name": "Dragonfly Volatus",
+  "category": "vehicle",
+  "subcategory": "helicopter (Ultra-Luxe)",
+  "area": "Toit de New Quay Plaza, Downtown",
+  "region": "Vice City",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/vehicles/dragonfly-volatus",
+   "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+  ]
+ },
+ {
+  "id": "emilios-lectro",
+  "name": "Emilio's Lectro",
+  "category": "vehicle",
+  "subcategory": "motorcycle (Race Bikes)",
+  "area": "Emilio's Auto Center, Rockridge",
+  "region": "Vice City",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/vehicles/emilios-lectro",
+   "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+  ]
+ },
+ {
+  "id": "wyman-endurance-mamba-gt",
+  "name": "Endurance Mamba GT ('64 Mamba GT)",
+  "category": "vehicle",
+  "subcategory": "unique (Wyman's Classic Cars)",
+  "area": "Wyman's Auto Salvage, en bordure de Capri",
+  "region": "Capri (casse de Wyman, Wyman's Auto Salvage)",
+  "images_ok": 1,
+  "sources": [
+   "https://www.pushsquare.com/guides/gta-6-wymans-classic-car-locations",
+   "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+  ]
+ },
+ {
+  "id": "felipes-80-impaler",
+  "name": "Felipe's '80 Impaler (Collect Felipe's Gift)",
+  "category": "vehicle",
+  "subcategory": "muscle car (Declasse)",
+  "area": "Près d'une chapelle à Millport",
+  "region": "Vice City",
+  "images_ok": 0,
+  "sources": [
+   "https://rarethief.com/gta-vi-bad-driver-walkthrough/",
+   "https://metaforge.app/gta-6/gta-6-bad-driver-find-felipe-walkthrough",
+   "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+   "https://playday.one/2026/11/26/gta-6-chapter-4-things-not-to-miss/"
+  ]
+ },
+ {
+  "id": "freddies-dubsta",
+  "name": "Freddie's Dubsta",
+  "category": "vehicle",
+  "subcategory": "SUV (Blinged Up)",
+  "area": "Bunker de Freddie",
+  "region": "Ambrosia",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gtabase.com/gta-6/vehicles/freddies-dubsta",
+   "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+  ]
+ },
+ {
+  "id": "gilded-dubsta",
+  "name": "Gilded Dubsta",
+  "category": "vehicle",
+  "subcategory": "SUV (Blinged Up)",
+  "area": "Résidence fortunée, Starfish Island",
+  "region": "Vice City",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/vehicles/gilded-dubsta",
+   "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+  ]
+ },
+ {
+  "id": "honeycomb-emerus",
+  "name": "Honeycomb Emerus",
+  "category": "vehicle",
+  "subcategory": "supercar (Ultra-Luxe)",
+  "area": "Dolos Exotic Car Rental",
+  "region": "Vice City",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/vehicles/honeycomb-emerus",
+   "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+  ]
+ },
+ {
+  "id": "jason-ganado-chapter-1",
+  "name": "Jason's Ganado (+ Ganado Retro Build Ultimate Edition)",
+  "category": "vehicle",
+  "subcategory": "personal vehicle",
+  "area": "Maison de Jason",
+  "region": "Leonida Keys",
+  "images_ok": 0,
+  "sources": [
+   "https://outputlag.com/guides/gta-6-missables/",
+   "https://game8.co/games/GTA-6/archives/638531"
+  ]
+ },
+ {
+  "id": "jason-personal-vehicles-ch1",
+  "name": "Jason's Personal Vehicles (Chapter 1)",
+  "category": "vehicle",
+  "subcategory": "véhicules personnels",
+  "area": null,
+  "region": "Leonida Keys",
+  "images_ok": 0,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/638531",
+   "https://www.videogameschronicle.com/guide/gta-6-chapter-1-warning-read-this-before-finishing-chapter-1-of-gta-6/"
+  ]
+ },
+ {
+  "id": "moses-sultan",
+  "name": "Moses' Sultan",
+  "category": "vehicle",
+  "subcategory": "sports car (Street Racer)",
+  "area": "Garage de Moses",
+  "region": "Port Gellhorn",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gtabase.com/gta-6/vehicles/moses-sultan",
+   "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle",
+   "https://thetab.com/2026/11/25/the-25-cheapest-and-25-most-expensive-cars-to-register-as-your-personal-vehicle-in-gta",
+   "https://game8.co/games/GTA-6/archives/639240"
+  ]
+ },
+ {
+  "id": "rauls-tempesta",
+  "name": "Raul's Tempesta",
+  "category": "vehicle",
+  "subcategory": "supercar (Ultra-Luxe)",
+  "area": "Garage à Balsero",
+  "region": "Vice City",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gtabase.com/gta-6/vehicles/rauls-tempesta",
+   "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+  ]
+ },
+ {
+  "id": "red-apple-orchard-rancher",
+  "name": "Red Apple Orchard Rancher",
+  "category": "vehicle",
+  "subcategory": "SUV (Topper)",
+  "area": "Garage du Red Apple Orchard (Manifest Canyon)",
+  "region": "Port Gellhorn",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gtabase.com/gta-6/vehicles/red-apple-orchard-rancher",
+   "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+  ]
+ },
+ {
+  "id": "wyman-revival-kit-car",
+  "name": "Revival Kit Car (Reynolds Kit Car)",
+  "category": "vehicle",
+  "subcategory": "unique (Wyman's Classic Cars)",
+  "area": "Wyman's Auto Salvage, en bordure de Capri",
+  "region": "Capri (casse de Wyman, Wyman's Auto Salvage)",
+  "images_ok": 1,
+  "sources": [
+   "https://www.pushsquare.com/guides/gta-6-wymans-classic-car-locations",
+   "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+  ]
+ },
+ {
+  "id": "sals-chino",
+  "name": "Sal's Chino",
+  "category": "vehicle",
+  "subcategory": "unique (Retro)",
+  "area": "Port Gellhorn",
+  "region": "Port Gellhorn",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gtabase.com/gta-6/vehicles/sals-chino",
+   "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+  ]
+ },
+ {
+  "id": "spiderweb-coquette",
+  "name": "Spiderweb Coquette",
+  "category": "vehicle",
+  "subcategory": "sports car (Retro)",
+  "area": "Maison après une fête, Key Lento",
+  "region": "Leonida Keys",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/vehicles/spiderweb-coquette",
+   "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+  ]
+ },
+ {
+  "id": "status-rsx",
+  "name": "Status RSX",
+  "category": "vehicle",
+  "subcategory": "supercar (Stock Car)",
+  "area": "Gellhorn International Raceway",
+  "region": "Port Gellhorn / Emerald Springs",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gtabase.com/gta-6/vehicles/status-rsx",
+   "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+  ]
+ },
+ {
+  "id": "wyman-survivor-riata",
+  "name": "Survivor Riata ('70 Riata)",
+  "category": "vehicle",
+  "subcategory": "unique (Wyman's Classic Cars)",
+  "area": "Wyman's Auto Salvage, en bordure de Capri",
+  "region": "Capri (casse de Wyman, Wyman's Auto Salvage)",
+  "images_ok": 1,
+  "sources": [
+   "https://www.pushsquare.com/guides/gta-6-wymans-classic-car-locations",
+   "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+  ]
+ },
+ {
+  "id": "vapid-32-hustler",
+  "name": "Vapid '32 Hustler",
+  "category": "vehicle",
+  "subcategory": "classic",
+  "area": "Conteneur de stockage (Dubious Provenance partie 3)",
+  "region": "Vice City",
+  "images_ok": 0,
+  "sources": [
+   "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+   "https://beebom.com/gta-6-chapter-3-missables-items/"
+  ]
+ },
+ {
+  "id": "wyman-67-dominator-buggy",
+  "name": "Wyman's '67 Dominator Buggy",
+  "category": "vehicle",
+  "subcategory": "unique (Mudder, off-road)",
+  "area": "Paradise garage, Watson Bay",
+  "region": "Grassrivers / Mariana County",
+  "images_ok": 1,
+  "sources": [
+   "https://outputlag.com/guides/gta-6-missables/",
+   "https://www.pushsquare.com/guides/gta-6-wymans-classic-car-locations",
+   "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+  ]
+ },
+ {
+  "id": "y-hotel-driveway-cars",
+  "name": "Y Hotel Driveway Cars",
+  "category": "vehicle",
+  "subcategory": "high-end loot",
+  "area": "Y Hotel, Vice Beach (allée d'entrée)",
+  "region": "Vice City",
+  "images_ok": 1,
+  "sources": [
+   "https://beebom.com/gta-6-chapter-3-missables-items/",
+   "https://playday.one/2026/11/26/gta-6-chapter-3-things-not-to-miss/"
+  ]
+ },
+ {
+  "id": "adb-m350",
+  "name": "ADB M350",
+  "category": "weapon",
+  "subcategory": "lmg · standard-notable",
+  "area": "Big Shots et Jackson Firearms uniquement",
+  "region": "Leonida",
+  "images_ok": 0,
+  "sources": [
+   "https://tracker.gg/gta6/articles/gta-6-guns-prices-stats-where-to-buy",
+   "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-weapons-list"
+  ]
+ },
+ {
+  "id": "backdoor-hobo",
+  "name": "Backdoor Hobo",
+  "category": "weapon",
+  "subcategory": "shotgun · store-exclusive",
+  "area": "Zenon's Pawn Shop",
+  "region": "Vice City (La Perle)",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations",
+   "https://game8.co/games/GTA-6/archives/638610"
+  ]
+ },
+ {
+  "id": "bae-luxes-bat",
+  "name": "Bae-Luxe's Bat",
+  "category": "weapon",
+  "subcategory": "melee · mission-reward",
+  "area": "Crosstown",
+  "region": "Vice City (Crosstown)",
+  "images_ok": 0,
+  "sources": [
+   "https://detonated.com/gta-6-weapon-variant-locations"
+  ]
+ },
+ {
+  "id": "basher-gorse-425",
+  "name": "Basher Gorse 425",
+  "category": "weapon",
+  "subcategory": "shotgun · store-exclusive",
+  "area": "Pawn & Gun (est du Cocaine Flamingo)",
+  "region": "Port Gellhorn",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://tracker.gg/gta6/articles/gta-6-guns-prices-stats-where-to-buy",
+   "https://beebom.com/gta-6-legendary-weapons/",
+   "https://game8.co/games/GTA-6/archives/638610"
+  ]
+ },
+ {
+  "id": "black-eagle-import-m306-tmr",
+  "name": "Black Eagle Import M306 TMR",
+  "category": "weapon",
+  "subcategory": "tactical-rifle · world-puzzle",
+  "area": "Entrepôt Black Eagle, Balsero",
+  "region": "Balsero",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations",
+   "https://game8.co/games/GTA-6/archives/638610"
+  ]
+ },
+ {
+  "id": "bruiser-super400",
+  "name": "Bruiser Super400",
+  "category": "weapon",
+  "subcategory": "shotgun · store-exclusive",
+  "area": "Vice City Gun & Pawn",
+  "region": "Vice City (Rockridge)",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations"
+  ]
+ },
+ {
+  "id": "buntosaurus-bat",
+  "name": "Buntosaurus Bat",
+  "category": "weapon",
+  "subcategory": "melee · world-find",
+  "area": "Cages de batting de Dino Golf, sur la SR-32",
+  "region": "Kelly County (Frogswater)",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://beebom.com/gta-6-legendary-weapons/",
+   "https://detonated.com/gta-6-weapon-variant-locations"
+  ]
+ },
+ {
+  "id": "cpd-moreland-850",
+  "name": "CPD Moreland 850",
+  "category": "weapon",
+  "subcategory": "unique-shotgun",
+  "area": "Coffre de la voiture de police",
+  "region": "Capri",
+  "images_ok": 1,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/638531",
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon"
+  ]
+ },
+ {
+  "id": "caminos-signature-k17",
+  "name": "Caminos Signature K17",
+  "category": "weapon",
+  "subcategory": "pistol · ultimate-edition",
+  "area": "Casier d'armes de n'importe quel Ammu-Nation (en tant que Lucia)",
+  "region": "Partout",
+  "images_ok": 0,
+  "sources": [
+   "https://detonated.com/gta-6-weapon-variant-locations"
+  ]
+ },
+ {
+  "id": "candy-suxxx-bat",
+  "name": "Candy Suxxx Bat",
+  "category": "weapon",
+  "subcategory": "melee · world-find",
+  "area": "Garage (derrière la voiture)",
+  "region": "Hamlet",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon"
+  ]
+ },
+ {
+  "id": "cargo-hl-38",
+  "name": "Cargo H&L .38",
+  "category": "weapon",
+  "subcategory": "revolver · world-find",
+  "area": "Conteneur jaune 'Scoop', zone cargo du port",
+  "region": "Vice City (Port Vice City)",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations",
+   "https://beebom.com/gta-6-legendary-weapons/"
+  ]
+ },
+ {
+  "id": "chronic-vatra",
+  "name": "Chronic Vatra",
+  "category": "weapon",
+  "subcategory": "smg · illegal-op",
+  "area": "Industrial Weed Grow",
+  "region": "North Mariana County",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations",
+   "https://beebom.com/gta-6-legendary-weapons/"
+  ]
+ },
+ {
+  "id": "clunker-556",
+  "name": "Clunker 556",
+  "category": "weapon",
+  "subcategory": "assault-rifle · illegal-op",
+  "area": "Caisse d'armes dans le petit bureau (au sud de Brooks Boatworks)",
+  "region": "Port Gellhorn",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations",
+   "https://beebom.com/gta-6-legendary-weapons/"
+  ]
+ },
+ {
+  "id": "cockroach-xtreme-556",
+  "name": "Cockroach Xtreme 556",
+  "category": "weapon",
+  "subcategory": "assault-rifle · world-find",
+  "area": "Garage de la cour du Sunrise Motel",
+  "region": "Tequesta",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations",
+   "https://beebom.com/gta-6-legendary-weapons/"
+  ]
+ },
+ {
+  "id": "convict-kalinga-50",
+  "name": "Convict Kalinga .50",
+  "category": "weapon",
+  "subcategory": "pistol · world-find",
+  "area": "Grange des prisonniers évadés, tunnel effondré",
+  "region": "Kelly County",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://beebom.com/gta-6-legendary-weapons/"
+  ]
+ },
+ {
+  "id": "copperheads-w-14",
+  "name": "Copperheads W-14",
+  "category": "weapon",
+  "subcategory": "tactical-rifle · world-find",
+  "area": "Conteneur jaune rempli d'articles de sport, port de Millport",
+  "region": "Millport",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations"
+  ]
+ },
+ {
+  "id": "couch-potato-mustang-357",
+  "name": "Couch Potato Mustang .357",
+  "category": "weapon",
+  "subcategory": "revolver · world-puzzle",
+  "area": "Mobil-home de Dunk, Tanglewood Lane",
+  "region": "Port Gellhorn",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations",
+   "https://beebom.com/gta-6-legendary-weapons/"
+  ]
+ },
+ {
+  "id": "crabshack-vf5",
+  "name": "Crabshack VF5",
+  "category": "weapon",
+  "subcategory": "smg · world-puzzle",
+  "area": "Avant-poste de recherche abandonné, marais de Pelican Valley",
+  "region": "Pelican Valley",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations",
+   "https://beebom.com/gta-6-legendary-weapons/"
+  ]
+ },
+ {
+  "id": "cruel-huntsmans-sm-69",
+  "name": "Cruel Huntsman's SM-69",
+  "category": "weapon",
+  "subcategory": "sniper-rifle · world-find",
+  "area": "Cabane de chasseur dans le marais au sud-ouest de Hamlet",
+  "region": "Pelican Valley",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations"
+  ]
+ },
+ {
+  "id": "darknite-drifter",
+  "name": "Darknite Drifter",
+  "category": "weapon",
+  "subcategory": "shotgun · store-exclusive",
+  "area": "Armurerie à l'entrée / périphérie nord-ouest de Port Gellhorn",
+  "region": "Port Gellhorn",
+  "images_ok": 0,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/640132",
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations",
+   "https://beebom.com/gta-6-legendary-weapons/"
+  ]
+ },
+ {
+  "id": "dazzler-dw-9",
+  "name": "Dazzler DW-9",
+  "category": "weapon",
+  "subcategory": "smg · store-exclusive",
+  "area": "Iron & Oak",
+  "region": "Vice City (Stockyard)",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations"
+  ]
+ },
+ {
+  "id": "deadringer-1922",
+  "name": "Deadringer 1922",
+  "category": "weapon",
+  "subcategory": "pistol · world-find",
+  "area": "Mobil-home sur la rive sud de la rivière Moreau",
+  "region": "Lummox County (East)",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations",
+   "https://beebom.com/gta-6-legendary-weapons/"
+  ]
+ },
+ {
+  "id": "deever-tech-glr40-unique",
+  "name": "Deever Tech GLR40",
+  "category": "weapon",
+  "subcategory": "launcher · world-find",
+  "area": "Garage de la cour du Sunrise Motel",
+  "region": "Tequesta",
+  "images_ok": 0,
+  "sources": [
+   "https://detonated.com/gta-6-weapon-variant-locations"
+  ]
+ },
+ {
+  "id": "dirty-drifter",
+  "name": "Dirty Drifter",
+  "category": "weapon",
+  "subcategory": "shotgun · world-find",
+  "area": "Coulée de boue près de la route côtière",
+  "region": "Lummox County (Bonanza)",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations",
+   "https://beebom.com/gta-6-legendary-weapons/"
+  ]
+ },
+ {
+  "id": "donnies-knife",
+  "name": "Donnie's Knife",
+  "category": "weapon",
+  "subcategory": "melee · world-find",
+  "area": "Au sud-ouest du spot de chasse de Big Pine",
+  "region": "Grassrivers",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://beebom.com/gta-6-legendary-weapons/"
+  ]
+ },
+ {
+  "id": "double-cross-vatra",
+  "name": "Double Cross Vatra",
+  "category": "weapon",
+  "subcategory": "smg · world-find",
+  "area": "Fond marin à l'ouest de Bobcat Key",
+  "region": "Golfe de Leonida",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations",
+   "https://beebom.com/gta-6-legendary-weapons/"
+  ]
+ },
+ {
+  "id": "drug-mule-kz-59",
+  "name": "Drug Mule KZ-59",
+  "category": "weapon",
+  "subcategory": "assault-rifle · world-find",
+  "area": "Sous un hors-bord coulé au large du nord des Riquezas Keys",
+  "region": "Leonida Keys (Riquezas Keys)",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations",
+   "https://beebom.com/gta-6-legendary-weapons/"
+  ]
+ },
+ {
+  "id": "duval-signature-es9",
+  "name": "Duval Signature ES9",
+  "category": "weapon",
+  "subcategory": "pistol · ultimate-edition",
+  "area": "Casier d'armes Ammu-Nation",
+  "region": "Partout",
+  "images_ok": 0,
+  "sources": [
+   "https://detonated.com/gta-6-weapon-variant-locations"
+  ]
+ },
+ {
+  "id": "eris-fresh-dsg",
+  "name": "Eris Fresh DSG",
+  "category": "weapon",
+  "subcategory": "smg · illegal-op",
+  "area": "Illegal Goods Store, sud-est de l'aéroport VCI",
+  "region": "Vice City (Southside)",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations",
+   "https://beebom.com/gta-6-legendary-weapons/"
+  ]
+ },
+ {
+  "id": "explorers-knife",
+  "name": "Explorer's Knife",
+  "category": "weapon",
+  "subcategory": "melee · world-find",
+  "area": "Rivière souterraine Emerald River via Selkie Hole (nord-ouest du spot de pêche Redfin Pickerel)",
+  "region": "Kelly County",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations",
+   "https://beebom.com/gta-6-legendary-weapons/"
+  ]
+ },
+ {
+  "id": "fib-sm-69",
+  "name": "FIB SM-69",
+  "category": "weapon",
+  "subcategory": "sniper-rifle · world-find",
+  "area": "Toit d'un gratte-ciel entre deux hôpitaux",
+  "region": "Vice Beach (Washington Beach)",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations",
+   "https://beebom.com/gta-6-legendary-weapons/"
+  ]
+ },
+ {
+  "id": "fairview-ff-50",
+  "name": "Fairview FF-50",
+  "category": "weapon",
+  "subcategory": "sniper-rifle · standard-notable",
+  "area": "Big Shots uniquement",
+  "region": "Leonida",
+  "images_ok": 0,
+  "sources": [
+   "https://tracker.gg/gta6/articles/gta-6-guns-prices-stats-where-to-buy",
+   "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-weapons-list"
+  ]
+ },
+ {
+  "id": "final-chapter-kvga-12",
+  "name": "Final Chapter KVGA-12",
+  "category": "weapon",
+  "subcategory": "shotgun · illegal-op",
+  "area": "Irons Building Supply (près du lac Leonida)",
+  "region": "Ambrosia",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations",
+   "https://beebom.com/gta-6-legendary-weapons/"
+  ]
+ },
+ {
+  "id": "final-chapter-shortstraw",
+  "name": "Final Chapter Shortstraw",
+  "category": "weapon",
+  "subcategory": "shotgun · illegal-op",
+  "area": "Hog Stars Garage (monter l'échelle, entrer par la trappe du toit)",
+  "region": "Ambrosia",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations",
+   "https://beebom.com/gta-6-legendary-weapons/"
+  ]
+ },
+ {
+  "id": "fincredible-laird-350",
+  "name": "Fincredible Laird 350",
+  "category": "weapon",
+  "subcategory": "sniper-rifle · store-exclusive",
+  "area": "Guns Aplenty!",
+  "region": "Watson Bay",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations"
+  ]
+ },
+ {
+  "id": "firebreak-sm-69",
+  "name": "Firebreak SM-69",
+  "category": "weapon",
+  "subcategory": "sniper-rifle · store-exclusive",
+  "area": "Rusty Willis Jr. Hunting Supplies",
+  "region": "Ambrosia / Lummox County",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations"
+  ]
+ },
+ {
+  "id": "franciscos-lmg-6",
+  "name": "Francisco's LMG-6",
+  "category": "weapon",
+  "subcategory": "unique-lmg",
+  "area": "Aéroport international de Vice City (VCIA), fusillade finale au sol",
+  "region": "Vice City",
+  "images_ok": 0,
+  "sources": [
+   "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+   "https://www.vice.com/en/article/gta-6-chapter-4-length-missions-missables/",
+   "https://detonated.com/gta-6-weapon-variant-locations"
+  ]
+ },
+ {
+  "id": "furry-dw-9",
+  "name": "Furry DW-9",
+  "category": "weapon",
+  "subcategory": "smg · random-event",
+  "area": "Mirimar Drive, en face de l'appartement du chapitre 3",
+  "region": "Vice City (Crosstown)",
+  "images_ok": 1,
+  "sources": [
+   "https://detonated.com/gta-6-weapon-variant-locations"
+  ]
+ },
+ {
+  "id": "grx-556",
+  "name": "GRX 556",
+  "category": "weapon",
+  "subcategory": "assault-rifle · illegal-op",
+  "area": "Leonida Carrier Warehouse",
+  "region": "Vice City (Balsero)",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations",
+   "https://beebom.com/gta-6-legendary-weapons/"
+  ]
+ },
+ {
+  "id": "gils-kalinga-50",
+  "name": "Gil's Kalinga .50",
+  "category": "weapon",
+  "subcategory": "unique-pistol",
+  "area": "Complexe de Raul (entraînement au perçage de coffre)",
+  "region": "Vice City",
+  "images_ok": 0,
+  "sources": [
+   "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+   "https://beebom.com/gta-6-chapter-3-missables-items/",
+   "https://playday.one/2026/11/26/gta-6-chapter-3-things-not-to-miss/",
+   "https://detonated.com/gta-6-weapon-variant-locations"
+  ]
+ },
+ {
+  "id": "goodwin-comshot-12",
+  "name": "Goodwin Comshot 12",
+  "category": "weapon",
+  "subcategory": "shotgun · standard-notable",
+  "area": "Big Shots / Jackson Firearms",
+  "region": "Leonida",
+  "images_ok": 0,
+  "sources": [
+   "https://tracker.gg/gta6/articles/gta-6-guns-prices-stats-where-to-buy",
+   "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-weapons-list"
+  ]
+ },
+ {
+  "id": "guardia-brothers-fra",
+  "name": "Guardia Brothers FRA",
+  "category": "weapon",
+  "subcategory": "assault-rifle · illegal-op",
+  "area": "Casa Guardia",
+  "region": "Vice City (Little Cuba)",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations",
+   "https://beebom.com/gta-6-legendary-weapons/"
+  ]
+ },
+ {
+  "id": "guardia-brothers-vf5",
+  "name": "Guardia Brothers VF5",
+  "category": "weapon",
+  "subcategory": "smg · illegal-op",
+  "area": "Entrepôt, table basse du 2e étage",
+  "region": "Vice City",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations",
+   "https://beebom.com/gta-6-legendary-weapons/"
+  ]
+ },
+ {
+  "id": "gun-nut-sms-01",
+  "name": "Gun Nut SMS-01",
+  "category": "weapon",
+  "subcategory": "sniper-rifle · world-find",
+  "area": "Maison de plage 'Gun Nut', sud-est de Key Lento, près de The Wonder Whale / en face d'un bar de piscine",
+  "region": "Key Lento",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations",
+   "https://beebom.com/gta-6-legendary-weapons/"
+  ]
+ },
+ {
+  "id": "gutterball-moreland-850",
+  "name": "Gutterball Moreland 850",
+  "category": "weapon",
+  "subcategory": "unique-shotgun",
+  "area": "Bowling abandonné (table de billard, coin nord-ouest)",
+  "region": "Port Gellhorn",
+  "images_ok": 1,
+  "sources": [
+   "https://beebom.com/gta-6-chapter-2-missables-items/",
+   "https://playday.one/2026/11/25/gta-6-chapter-2-things-not-to-miss/",
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations"
+  ]
+ },
+ {
+  "id": "hauners-h-at",
+  "name": "Hauners H-AT",
+  "category": "weapon",
+  "subcategory": "launcher · standard-notable",
+  "area": "Ammu-Nation à inventaire 'Expanded'",
+  "region": "Leonida",
+  "images_ok": 0,
+  "sources": [
+   "https://www.g2a.com/news/gta-6-news/gta-6-full-weapons-guide/",
+   "https://neonatlasguide.com/gameplay/gta-6-ammu-nation-weapons/"
+  ]
+ },
+ {
+  "id": "hillinger-boomer",
+  "name": "Hillinger Boomer",
+  "category": "weapon",
+  "subcategory": "launcher · standard-notable",
+  "area": "Big Shots et Jackson Firearms uniquement",
+  "region": "Leonida",
+  "images_ok": 0,
+  "sources": [
+   "https://tracker.gg/gta6/articles/gta-6-guns-prices-stats-where-to-buy",
+   "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-weapons-list"
+  ]
+ },
+ {
+  "id": "honky-tonk-mustang-357",
+  "name": "Honky Tonk Mustang .357",
+  "category": "weapon",
+  "subcategory": "revolver · store-exclusive",
+  "area": "Phil's Ammu-Nation",
+  "region": "Hamlet / Southside",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations"
+  ]
+ },
+ {
+  "id": "hostile-super400",
+  "name": "Hostile Super400",
+  "category": "weapon",
+  "subcategory": "shotgun · illegal-op",
+  "area": "Mill Station Radar Base, nord de Watson Bay",
+  "region": "Grassrivers",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations",
+   "https://beebom.com/gta-6-legendary-weapons/"
+  ]
+ },
+ {
+  "id": "hunters-laird-350",
+  "name": "Hunter's Laird 350",
+  "category": "weapon",
+  "subcategory": "sniper-rifle · random-event",
+  "area": "Route de Grassrivers, entre le sud de Hamlet et le premier aérodrome",
+  "region": "Grassrivers (près de Hamlet)",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations",
+   "https://beebom.com/gta-6-legendary-weapons/"
+  ]
+ },
+ {
+  "id": "iaa-sms-01",
+  "name": "IAA SMS-01",
+  "category": "weapon",
+  "subcategory": "sniper-rifle · world-find",
+  "area": "Sommet du toit des Aichi Condominiums, Northside Ave",
+  "region": "Vice Beach (Washington Beach)",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations",
+   "https://beebom.com/gta-6-legendary-weapons/"
+  ]
+ },
+ {
+  "id": "internal-affairs-ff-sr",
+  "name": "Internal Affairs FF-SR",
+  "category": "weapon",
+  "subcategory": "sniper-rifle · world-find",
+  "area": "Bord nord-ouest du toit du gratte-ciel à héliport, Northside Ave",
+  "region": "Vice Beach (Washington Beach)",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations",
+   "https://beebom.com/gta-6-legendary-weapons/"
+  ]
+ },
+ {
+  "id": "iron-oak-wcr-1",
+  "name": "Iron & Oak WCR-1",
+  "category": "weapon",
+  "subcategory": "revolver · store-exclusive",
+  "area": "Iron & Oak",
+  "region": "Vice City (Stockyard)",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations"
+  ]
+ },
+ {
+  "id": "island-poacher-ff-50",
+  "name": "Island Poacher FF-50",
+  "category": "weapon",
+  "subcategory": "sniper-rifle · random-event",
+  "area": "Hyde Island (côte)",
+  "region": "Hyde Island",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations"
+  ]
+ },
+ {
+  "id": "jack-sheepe-hl-38",
+  "name": "Jack Sheepe H&L .38",
+  "category": "weapon",
+  "subcategory": "revolver · store-exclusive",
+  "area": "Biff's Gun Supply",
+  "region": "Ambrosia",
+  "images_ok": 0,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/640132",
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations"
+  ]
+ },
+ {
+  "id": "killtelligence-sm-69",
+  "name": "Killtelligence SM-69",
+  "category": "weapon",
+  "subcategory": "sniper-rifle · side-mission",
+  "area": "Bret Vogel (activité chasse)",
+  "region": "Lummox County",
+  "images_ok": 0,
+  "sources": [
+   "https://beebom.com/gta-6-chapter-3-missables-items/",
+   "https://detonated.com/gta-6-weapon-variant-locations"
+  ]
+ },
+ {
+  "id": "kingfishers-akulus",
+  "name": "Kingfishers Akulus",
+  "category": "weapon",
+  "subcategory": "revolver · illegal-op",
+  "area": "Sunrise RV Park, nord de Cottonmouth Lake (dans un trailer)",
+  "region": "Mariana County (Cottonmouth Lake)",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations",
+   "https://beebom.com/gta-6-legendary-weapons/"
+  ]
+ },
+ {
+  "id": "kingpin-heathen",
+  "name": "Kingpin Heathen",
+  "category": "weapon",
+  "subcategory": "assault-rifle · illegal-op",
+  "area": "Pièce aux deux coffres (arme fixée au mur)",
+  "region": "Vice City (Vespucci Island)",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations",
+   "https://beebom.com/gta-6-legendary-weapons/"
+  ]
+ },
+ {
+  "id": "kolt-associates-556",
+  "name": "Kolt & Associates 556",
+  "category": "weapon",
+  "subcategory": "assault-rifle · illegal-op",
+  "area": "Caisse d'armes à côté du coffre, dortoir de droite",
+  "region": "Port Gellhorn",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations",
+   "https://beebom.com/gta-6-legendary-weapons/"
+  ]
+ },
+ {
+  "id": "kolt-associates-vatra",
+  "name": "Kolt & Associates Vatra",
+  "category": "weapon",
+  "subcategory": "smg · illegal-op",
+  "area": "Tout près de la porte",
+  "region": "Port Gellhorn",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations",
+   "https://beebom.com/gta-6-legendary-weapons/"
+  ]
+ },
+ {
+  "id": "little-cuba-hind",
+  "name": "Little Cuba Hind",
+  "category": "weapon",
+  "subcategory": "assault-rifle · store-exclusive",
+  "area": "Martez Empeños",
+  "region": "Vice City (Little Cuba)",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations"
+  ]
+ },
+ {
+  "id": "little-friend-w-10",
+  "name": "Little Friend W-10",
+  "category": "weapon",
+  "subcategory": "smg · world-puzzle",
+  "area": "Sunlite Motel, Shore Drive, chambre du 2e étage (escalier sous l'auvent rouge)",
+  "region": "Vice Beach (Ocean Beach)",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations",
+   "https://beebom.com/gta-6-legendary-weapons/"
+  ]
+ },
+ {
+  "id": "low-point-nipper-38",
+  "name": "Low Point Nipper .38",
+  "category": "weapon",
+  "subcategory": "pistol · world-find",
+  "area": "Toit en face de la boutique Payday Loans",
+  "region": "Vice City (Little Cuba)",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon"
+  ]
+ },
+ {
+  "id": "mahi-nipper-38",
+  "name": "Mahi Nipper .38",
+  "category": "weapon",
+  "subcategory": "pistol · store-exclusive",
+  "area": "Chuck's Tackle & Shot",
+  "region": "Key Lento",
+  "images_ok": 0,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/640132",
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations",
+   "https://tracker.gg/gta6/articles/gta-6-guns-prices-stats-where-to-buy"
+  ]
+ },
+ {
+  "id": "marabunta-grande-hobo",
+  "name": "Marabunta Grande Hobo",
+  "category": "weapon",
+  "subcategory": "shotgun · world-find",
+  "area": "Hamlet Storage, entrée arrière près de Hamlet Pawn (entrepôt derrière le prêteur sur gages)",
+  "region": "Hamlet",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations",
+   "https://beebom.com/gta-6-legendary-weapons/"
+  ]
+ },
+ {
+  "id": "marabunta-grande-kz-59",
+  "name": "Marabunta Grande KZ-59",
+  "category": "weapon",
+  "subcategory": "assault-rifle · illegal-op",
+  "area": "Nova Auto Junkyard",
+  "region": "Hamlet",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations",
+   "https://beebom.com/gta-6-legendary-weapons/"
+  ]
+ },
+ {
+  "id": "marabunta-grande-type-9",
+  "name": "Marabunta Grande Type 9",
+  "category": "weapon",
+  "subcategory": "smg · illegal-op",
+  "area": "Rive nord-est du lac Tallaloko",
+  "region": "Lummox County",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations"
+  ]
+ },
+ {
+  "id": "marthas-1922",
+  "name": "Martha's 1922",
+  "category": "weapon",
+  "subcategory": "pistol · world-find",
+  "area": "Cabane abandonnée (Outlaw's Cabin)",
+  "region": "Lummox County (Moreau)",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations",
+   "https://beebom.com/gta-6-legendary-weapons/"
+  ]
+ },
+ {
+  "id": "mercenary-lmg-6",
+  "name": "Mercenary LMG 6",
+  "category": "weapon",
+  "subcategory": "lmg · world-find",
+  "area": "Conteneur jaune 'Scoop', pointe nord de l'île cargo",
+  "region": "Vice City (Port Vice City)",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations",
+   "https://beebom.com/gta-6-legendary-weapons/"
+  ]
+ },
+ {
+  "id": "midlife-crisis-vf5",
+  "name": "Midlife Crisis VF5",
+  "category": "weapon",
+  "subcategory": "smg · world-find",
+  "area": "Arrière d'un van de passagers à double porte",
+  "region": "Ambrosia",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon"
+  ]
+ },
+ {
+  "id": "mister-mangrove-laird-350",
+  "name": "Mister Mangrove Laird 350",
+  "category": "weapon",
+  "subcategory": "sniper-rifle · side-mission",
+  "area": "Près de Cottonmouth Lake",
+  "region": "Mariana County (Cottonmouth Lake)",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations"
+  ]
+ },
+ {
+  "id": "money-bag-1922",
+  "name": "Money Bag 1922",
+  "category": "weapon",
+  "subcategory": "pistol · world-find",
+  "area": "Mobil-home sur la rive sud de la rivière Moreau",
+  "region": "Lummox County (East)",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations",
+   "https://beebom.com/gta-6-legendary-weapons/"
+  ]
+ },
+ {
+  "id": "moneymaker-w-10",
+  "name": "Moneymaker W-10",
+  "category": "weapon",
+  "subcategory": "smg · store-exclusive",
+  "area": "Tequesta Guns & Ammo",
+  "region": "Gloriana Key / Tequesta",
+  "images_ok": 0,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/640132",
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations"
+  ]
+ },
+ {
+  "id": "montys-1922",
+  "name": "Monty's 1992 Pistol",
+  "category": "weapon",
+  "subcategory": "unique-pistol",
+  "area": "Sloppy Molly's, Watson Bay (salle photo)",
+  "region": "Vice City",
+  "images_ok": 0,
+  "sources": [
+   "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+   "https://beebom.com/gta-6-chapter-3-missables-items/",
+   "https://playday.one/2026/11/26/gta-6-chapter-3-things-not-to-miss/",
+   "https://detonated.com/gta-6-weapon-variant-locations"
+  ]
+ },
+ {
+  "id": "mossy-mediator",
+  "name": "Mossy Mediator",
+  "category": "weapon",
+  "subcategory": "tactical-rifle · store-exclusive",
+  "area": "Barrage Gun Supply",
+  "region": "Watson Bay (Southwind)",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://tracker.gg/gta6/articles/gta-6-guns-prices-stats-where-to-buy",
+   "https://detonated.com/gta-6-weapon-variant-locations"
+  ]
+ },
+ {
+  "id": "neon-sunset-type-9",
+  "name": "Neon Sunset Type 9",
+  "category": "weapon",
+  "subcategory": "smg · store-exclusive",
+  "area": "Vice City Firearms",
+  "region": "Vice City (Salton)",
+  "images_ok": 0,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/640132",
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations"
+  ]
+ },
+ {
+  "id": "nightmare-kz-59",
+  "name": "Nightmare KZ-59",
+  "category": "weapon",
+  "subcategory": "assault-rifle · store-exclusive",
+  "area": "Rodgers Ranch & Shooting Range",
+  "region": "Port Gellhorn",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon"
+  ]
+ },
+ {
+  "id": "nite-raptor-k17",
+  "name": "Nite Raptor K17",
+  "category": "weapon",
+  "subcategory": "pistol · store-exclusive",
+  "area": "Black Eagle",
+  "region": "Balsero / Belville",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations"
+  ]
+ },
+ {
+  "id": "nitepower-az1200",
+  "name": "Nitepower AZ1200",
+  "category": "weapon",
+  "subcategory": "shotgun · store-exclusive",
+  "area": "Black Eagle",
+  "region": "Balsero / Belville",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations"
+  ]
+ },
+ {
+  "id": "ptt-youngins-k17",
+  "name": "PTT Youngin$ K17",
+  "category": "weapon",
+  "subcategory": "pistol · illegal-op",
+  "area": "Kamar Devon Community Center, sud-est de l'aéroport VCI",
+  "region": "Vice City (Southside)",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations",
+   "https://beebom.com/gta-6-legendary-weapons/"
+  ]
+ },
+ {
+  "id": "petes-kz-59",
+  "name": "Pilot Pete's KZ-59",
+  "category": "weapon",
+  "subcategory": "unique-rifle",
+  "area": "Sundown Private Airfield, arrière-salle du hangar",
+  "region": "Waning Sands",
+  "images_ok": 0,
+  "sources": [
+   "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+   "https://detonated.com/gta-6-weapon-variant-locations",
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon"
+  ]
+ },
+ {
+  "id": "pocketblast-dsg",
+  "name": "Pocketblast DSG",
+  "category": "weapon",
+  "subcategory": "smg · store-exclusive",
+  "area": "Griffin Shooting Range",
+  "region": "Vice City / Balsero",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon"
+  ]
+ },
+ {
+  "id": "quarter-mile-es9",
+  "name": "Quarter Mile ES9",
+  "category": "weapon",
+  "subcategory": "pistol · illegal-op",
+  "area": "Chatfield Storage & Logistics",
+  "region": "Vice City (Waxman Island)",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations",
+   "https://beebom.com/gta-6-legendary-weapons/"
+  ]
+ },
+ {
+  "id": "rauls-cqb-556",
+  "name": "Raul's CQB 556",
+  "category": "weapon",
+  "subcategory": "assault-rifle · mission-reward",
+  "area": "Yacht de Raul",
+  "region": "Vice City",
+  "images_ok": 0,
+  "sources": [
+   "https://detonated.com/gta-6-weapon-variant-locations"
+  ]
+ },
+ {
+  "id": "redneck-w-22",
+  "name": "Redneck W-22",
+  "category": "weapon",
+  "subcategory": "small-game-rifle · world-find",
+  "area": "Wagon jaune déraillé sur la berge nord de la rivière",
+  "region": "Lummox County (Moreau)",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations",
+   "https://beebom.com/gta-6-legendary-weapons/"
+  ]
+ },
+ {
+  "id": "ride-free-hl-38",
+  "name": "Ride Free H&L .38",
+  "category": "weapon",
+  "subcategory": "revolver · illegal-op",
+  "area": "Rive sud du lac Leonida",
+  "region": "Leonard County",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations",
+   "https://beebom.com/gta-6-legendary-weapons/"
+  ]
+ },
+ {
+  "id": "rogue-alpha-drx",
+  "name": "Rogue Alpha DRX",
+  "category": "weapon",
+  "subcategory": "pistol · store-exclusive",
+  "area": "Quickscope",
+  "region": "Vice City (Downtown)",
+  "images_ok": 0,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/640132",
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations"
+  ]
+ },
+ {
+  "id": "san4san-gorse-425",
+  "name": "San4San Gorse 425",
+  "category": "weapon",
+  "subcategory": "shotgun · illegal-op",
+  "area": "Parlor Apartments",
+  "region": "Vice City (Rockridge)",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations",
+   "https://beebom.com/gta-6-legendary-weapons/"
+  ]
+ },
+ {
+  "id": "san4san-k17",
+  "name": "San4San K17",
+  "category": "weapon",
+  "subcategory": "pistol · illegal-op",
+  "area": "Sound4Sound Studio",
+  "region": "Vice City (Stockyard)",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations",
+   "https://beebom.com/gta-6-legendary-weapons/"
+  ]
+ },
+ {
+  "id": "san4san-kz-59",
+  "name": "San4San KZ-59",
+  "category": "weapon",
+  "subcategory": "assault-rifle · illegal-op",
+  "area": "Janjak's Garage",
+  "region": "Vice City (La Perle)",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations",
+   "https://beebom.com/gta-6-legendary-weapons/"
+  ]
+ },
+ {
+  "id": "sand-storm-es9",
+  "name": "Sand Storm ES9",
+  "category": "weapon",
+  "subcategory": "pistol · store-exclusive",
+  "area": "Big Shots",
+  "region": "Hamlet",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations",
+   "https://tracker.gg/gta6/articles/gta-6-guns-prices-stats-where-to-buy",
+   "https://game8.co/games/GTA-6/archives/640132"
+  ]
+ },
+ {
+  "id": "shack-attack-w-14",
+  "name": "Shack Attack W-14",
+  "category": "weapon",
+  "subcategory": "tactical-rifle · store-exclusive",
+  "area": "Richardson Hunting Supplies / Barrage Gun Supply",
+  "region": "Watson Bay",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://game8.co/games/GTA-6/archives/640132"
+  ]
+ },
+ {
+  "id": "shark-knife",
+  "name": "Shark Knife",
+  "category": "weapon",
+  "subcategory": "melee · world-find",
+  "area": "Ravin sous-marin au nord des Saint Attaway Islands",
+  "region": "Saint Attaway Islands",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations",
+   "https://beebom.com/gta-6-legendary-weapons/"
+  ]
+ },
+ {
+  "id": "soldiers-combat-knife",
+  "name": "Soldier's Combat Knife",
+  "category": "weapon",
+  "subcategory": "melee · world-find",
+  "area": "Plage ouest entre Bobcat Bight et Bobcat Key",
+  "region": "Mariana County (Bobcat Bight)",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations",
+   "https://beebom.com/gta-6-legendary-weapons/"
+  ]
+ },
+ {
+  "id": "spangled-vatra",
+  "name": "Spangled Vatra",
+  "category": "weapon",
+  "subcategory": "smg · store-exclusive",
+  "area": "Jackson Firearms",
+  "region": "Vice City (Balsero)",
+  "images_ok": 0,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/640132",
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations",
+   "https://beebom.com/gta-6-legendary-weapons/"
+  ]
+ },
+ {
+  "id": "star-spangled-556",
+  "name": "Star Spangled 556",
+  "category": "weapon",
+  "subcategory": "assault-rifle · store-exclusive",
+  "area": "Phil's Ammu-Nation",
+  "region": "Hamlet / Southside",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations"
+  ]
+ },
+ {
+  "id": "stoner-k17-mcd",
+  "name": "Stoner K17 MCD",
+  "category": "weapon",
+  "subcategory": "pistol · world-find",
+  "area": "Big Day Motel, chambre 115, US-35 au nord d'Ambrosia",
+  "region": "Ambrosia",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations",
+   "https://beebom.com/gta-6-legendary-weapons/"
+  ]
+ },
+ {
+  "id": "tallaloko-knife",
+  "name": "Tallaloko Knife",
+  "category": "weapon",
+  "subcategory": "melee · world-find",
+  "area": "Cabane 'Evergreen', étage, derrière une porte verrouillée",
+  "region": "Lummox County (Lake Tallaloko)",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations",
+   "https://beebom.com/gta-6-legendary-weapons/"
+  ]
+ },
+ {
+  "id": "the-guardian-es18",
+  "name": "The Guardian ES18",
+  "category": "weapon",
+  "subcategory": "pistol · illegal-op",
+  "area": "Saber Shipping Yard",
+  "region": "Vice City (Little Cuba)",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations"
+  ]
+ },
+ {
+  "id": "the-patriarch-drx",
+  "name": "The Patriarch DRX",
+  "category": "weapon",
+  "subcategory": "pistol · world-find",
+  "area": "Sud-ouest du réservoir de Kalaga",
+  "region": "Lummox County (Kalaga Reservoir)",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations",
+   "https://beebom.com/gta-6-legendary-weapons/"
+  ]
+ },
+ {
+  "id": "the-silver-1922",
+  "name": "The Silver 1922",
+  "category": "weapon",
+  "subcategory": "pistol · store-exclusive",
+  "area": "Big Shots",
+  "region": "Hamlet",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations",
+   "https://tracker.gg/gta6/articles/gta-6-guns-prices-stats-where-to-buy"
+  ]
+ },
+ {
+  "id": "throttler-verro",
+  "name": "Throttler Verro",
+  "category": "weapon",
+  "subcategory": "shotgun · illegal-op",
+  "area": "Farm Fix Meth Lab (entrer par la trappe du toit)",
+  "region": "Leonard County (Belville)",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations",
+   "https://beebom.com/gta-6-legendary-weapons/"
+  ]
+ },
+ {
+  "id": "twins-laird-350",
+  "name": "Twin's Laird 350",
+  "category": "weapon",
+  "subcategory": "sniper-rifle · world-find",
+  "area": "Bois à l'est du réservoir de Kalaga",
+  "region": "Lummox County",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations",
+   "https://beebom.com/gta-6-legendary-weapons/"
+  ]
+ },
+ {
+  "id": "unpacked-comshot-12",
+  "name": "Unpacked Comshot 12",
+  "category": "weapon",
+  "subcategory": "shotgun · world-find",
+  "area": "Maison sur la côte nord-ouest de Key Lento",
+  "region": "Key Lento",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations",
+   "https://beebom.com/gta-6-legendary-weapons/"
+  ]
+ },
+ {
+  "id": "vice-city-heathen",
+  "name": "Vice City Heathen",
+  "category": "weapon",
+  "subcategory": "assault-rifle · store-exclusive",
+  "area": "Prestige Firearms",
+  "region": "Vice Beach (Ocean Beach)",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations",
+   "https://beebom.com/gta-6-legendary-weapons/"
+  ]
+ },
+ {
+  "id": "watcher-pro-moreland-850",
+  "name": "Watcher Pro Moreland 850",
+  "category": "weapon",
+  "subcategory": "shotgun · store-exclusive",
+  "area": "Tactical Outlet Guns",
+  "region": "Belville / Leonard County",
+  "images_ok": 1,
+  "sources": [
+   "https://game8.co/games/GTA-6/archives/640132",
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations"
+  ]
+ },
+ {
+  "id": "woodhatch-longshot",
+  "name": "Woodhatch Longshot",
+  "category": "weapon",
+  "subcategory": "shotgun · store-exclusive",
+  "area": "Woodhatch",
+  "region": "Capri",
+  "images_ok": 0,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations"
+  ]
+ },
+ {
+  "id": "zodiac-nipper-38",
+  "name": "Zodiac Nipper .38",
+  "category": "weapon",
+  "subcategory": "pistol · illegal-op",
+  "area": "Garage de l'opportunité de braquage",
+  "region": "Vice Beach (Ocean Beach)",
+  "images_ok": 1,
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+   "https://detonated.com/gta-6-weapon-variant-locations",
+   "https://beebom.com/gta-6-legendary-weapons/"
+  ]
+ }
+]

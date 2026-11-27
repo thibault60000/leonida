@@ -1,0 +1,2519 @@
+[
+  {
+    "id": "donnies-hl-38-revolver",
+    "name": "Donnie's H&L .38",
+    "name_fr": "Revolver H&L .38 de Donnie",
+    "category": "weapon",
+    "subcategory": "unique-revolver",
+    "character": "Jason",
+    "chapter_from": 1,
+    "missable": true,
+    "missable_after": "Don Gone",
+    "missable_chapter": 1,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Leonida Keys",
+      "area": "Coffre de la voiture de Donnie",
+      "description": "Pendant la mission Don Gone, dans le coffre de la voiture de Donnie avant de s'en débarrasser.",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [
+      "Mission Don Gone en cours"
+    ],
+    "steps": [
+      "Pendant Don Gone, après avoir réglé le sort des trois Aviators, ouvrir le coffre de la voiture de Donnie (pour y ranger le sac).",
+      "Ramasser le revolver H&L .38 de Donnie dans le coffre.",
+      "Ne pas détruire ni abandonner la voiture avant d'avoir pris l'arme."
+    ],
+    "rewards": [
+      "Arme unique Donnie's H&L .38 (revolver)"
+    ],
+    "images": [
+      {
+        "url": "https://img.game8.co/39s8wf15d5glrtxwxj0ztig7z9rb",
+        "caption": "Emplacement du revolver de Donnie (1/2)",
+        "source": "https://game8.co/games/GTA-6/archives/638531"
+      },
+      {
+        "url": "https://img.game8.co/5oqjlm82vt956r1uivmotug0ol56",
+        "caption": "Emplacement du revolver de Donnie (2/2)",
+        "source": "https://game8.co/games/GTA-6/archives/638531"
+      }
+    ],
+    "sources": [
+      "https://game8.co/games/GTA-6/archives/638531",
+      "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+      "https://beebom.com/gta-6-chapter-1-missable-items-activities/",
+      "https://gamerant.com/all-missable-content-chapter-1-gta-6/"
+    ],
+    "confidence": "high",
+    "notes": "Uniquement pendant la mission Don Gone. Game8 : on peut le rater si la voiture est détruite avant de prendre l'arme. Les armes uniques sont conservées après le point de non-retour du chapitre 1 (Game8)."
+  },
+  {
+    "id": "donnies-aviator-sunglasses",
+    "name": "Donnie's Aviator Sunglasses",
+    "name_fr": "Lunettes aviateur de Donnie",
+    "category": "outfit",
+    "subcategory": "accessory",
+    "character": "Jason",
+    "chapter_from": 1,
+    "missable": true,
+    "missable_after": "Don Gone",
+    "missable_chapter": 1,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Leonida Keys",
+      "area": "Mobil-home (trailer) de Donnie, salle de bain",
+      "description": "Pendant Don Gone, à l'intérieur du trailer de Donnie.",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [
+      "Mission Don Gone en cours"
+    ],
+    "steps": [
+      "Pendant Don Gone, une fois dans le trailer de Donnie, aller dans la salle de bain.",
+      "Ramasser les lunettes aviateur de Donnie."
+    ],
+    "rewards": [
+      "Lunettes de soleil aviateur de Donnie"
+    ],
+    "images": [],
+    "sources": [
+      "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+      "https://beebom.com/gta-6-chapter-1-missable-items-activities/",
+      "https://gamerant.com/all-missable-content-chapter-1-gta-6/"
+    ],
+    "confidence": "high",
+    "notes": "ComicBook et Beebom : dans la salle de bain ; GameRant : 'près de l'évier' dans la maison de Donnie. Récupérable seulement pendant la mission."
+  },
+  {
+    "id": "get-shirleys-rum",
+    "name": "Get Shirley's Rum",
+    "name_fr": "Le rhum de Shirley",
+    "category": "side-mission",
+    "subcategory": "stranger-mission (Shirley)",
+    "character": "Jason",
+    "chapter_from": 1,
+    "missable": true,
+    "missable_after": "Tourist Trap",
+    "missable_chapter": 1,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Leonida Keys",
+      "area": "Maison de Shirley, Key Lento",
+      "description": "Shirley est la voisine de Jason : première maison à droite en arrivant chez Jason (GameSpot).",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [
+      "Pipework terminée"
+    ],
+    "steps": [
+      "Terminer la mission principale Pipework.",
+      "Parler à Shirley, la voisine de Jason.",
+      "Acheter/récupérer une bouteille de Salty Squid Rum dans le magasin d'alcool voisin et la lui rapporter."
+    ],
+    "rewards": [
+      "Débloque la seconde faveur de Shirley (Steal the Scooter)",
+      "Selon Playday, nécessaire pour accéder à la quête du perroquet"
+    ],
+    "images": [],
+    "sources": [
+      "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+      "https://www.gamespot.com/articles/all-missable-missions-in-gta-6-and-how-to-start-them/",
+      "https://timesaver.gg/blog/gta-6-missions",
+      "https://beebom.com/gta-6-chapter-1-missable-items-activities/",
+      "https://gamerant.com/all-missable-content-chapter-1-gta-6/",
+      "https://playday.one/2026/11/25/gta-6-chapter-1-things-not-to-miss/"
+    ],
+    "confidence": "high",
+    "notes": "Exclusif au chapitre 1 ; indisponible après la transition de fin de chapitre. Timesaver (citant GTABase) : ne bloque ni trophée ni 100 %."
+  },
+  {
+    "id": "steal-the-scooter",
+    "name": "Steal the Scooter",
+    "name_fr": "Voler le scooter",
+    "category": "side-mission",
+    "subcategory": "stranger-mission (Shirley)",
+    "character": "Jason",
+    "chapter_from": 1,
+    "missable": true,
+    "missable_after": "Tourist Trap",
+    "missable_chapter": 1,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Leonida Keys",
+      "area": "Maison de Shirley, Key Lento",
+      "description": "Seconde demande de Shirley : voler le scooter d'un autre voisin.",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [
+      "Get Shirley's Rum terminée"
+    ],
+    "steps": [
+      "Terminer Get Shirley's Rum.",
+      "Reparler à Shirley pour sa seconde faveur.",
+      "Voler le scooter d'un autre voisin pour elle."
+    ],
+    "rewards": [
+      "Fin des quêtes de Shirley"
+    ],
+    "images": [],
+    "sources": [
+      "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+      "https://www.gamespot.com/articles/all-missable-missions-in-gta-6-and-how-to-start-them/",
+      "https://timesaver.gg/blog/gta-6-missions",
+      "https://gamerant.com/all-missable-content-chapter-1-gta-6/"
+    ],
+    "confidence": "high",
+    "notes": "Exclusif au chapitre 1. Timesaver : ne bloque ni trophée ni 100 %."
+  },
+  {
+    "id": "clock-out",
+    "name": "Clock Out",
+    "name_fr": "Fin de service",
+    "category": "side-mission",
+    "subcategory": "phone-call (Lucia)",
+    "character": "Jason",
+    "chapter_from": 1,
+    "missable": true,
+    "missable_after": null,
+    "missable_chapter": 1,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Leonida Keys",
+      "area": "Key Lento Community Center",
+      "description": "Aller chercher Lucia à son travail.",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [
+      "Day Release terminée",
+      "Appel de Lucia reçu"
+    ],
+    "steps": [
+      "Après Day Release, attendre un éventuel appel de Lucia demandant de venir la chercher au travail.",
+      "Rejoindre le Key Lento Community Center avant 16 h (heure du jeu)."
+    ],
+    "rewards": [
+      "Activité optionnelle avec Lucia"
+    ],
+    "images": [],
+    "sources": [
+      "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
+    ],
+    "confidence": "low",
+    "notes": "Source unique (ComicBook). Mission chronométrée (avant 16 h in-game) : rater l'échéance fait perdre l'activité, d'où missable_after null. ComicBook précise que l'appel n'apparaît pas dans toutes les parties."
+  },
+  {
+    "id": "buy-lucia-a-necklace",
+    "name": "Buy Lucia a Necklace",
+    "name_fr": "Acheter un collier à Lucia",
+    "category": "outfit",
+    "subcategory": "accessory (Tommy's necklace)",
+    "character": "Jason",
+    "chapter_from": 1,
+    "missable": true,
+    "missable_after": "Tourist Trap",
+    "missable_chapter": 1,
+    "value_usd": 475,
+    "value_kind": "price",
+    "location": {
+      "region": "Leonida Keys",
+      "area": "The Siren's Chest (bijouterie)",
+      "description": "Bijouterie dans le sud / sud-ouest de Key Lento ; objectif 'Buy Lucia a Necklace' sur la carte.",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [
+      "Feng Shui terminée"
+    ],
+    "steps": [
+      "Terminer Feng Shui.",
+      "Se rendre à The Siren's Chest avec Jason.",
+      "Acheter le collier en or gravé 'Tommy' pour 475 $."
+    ],
+    "rewards": [
+      "Collier de Lucia (gravé Tommy)",
+      "Bonus de relation avec Lucia",
+      "Servira de caution chez Linda au chapitre 2 (voir recover-lucias-necklace)"
+    ],
+    "images": [],
+    "sources": [
+      "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+      "https://beebom.com/gta-6-chapter-1-missable-items-activities/",
+      "https://gamerant.com/all-missable-content-chapter-1-gta-6/",
+      "https://playday.one/2026/11/25/gta-6-chapter-2-things-not-to-miss/",
+      "https://beebom.com/gta-6-chapter-2-missables-items/"
+    ],
+    "confidence": "high",
+    "notes": "Exclusif au chapitre 1. Beebom (chap. 2) dit l'achat se fait 'dans la mission Coming Home', les autres sources disent après Feng Shui (les courses de Lucia se font entre Feng Shui et Coming Home)."
+  },
+  {
+    "id": "find-the-lost-drugs",
+    "name": "Find the Lost Drugs",
+    "name_fr": "Retrouver la drogue perdue",
+    "category": "side-mission",
+    "subcategory": "phone-call",
+    "character": "Jason",
+    "chapter_from": 1,
+    "missable": true,
+    "missable_after": "Tourist Trap",
+    "missable_chapter": 1,
+    "value_usd": 3400,
+    "value_kind": "payout",
+    "location": {
+      "region": "Grassrivers",
+      "area": "Marais du comté de Mariana / secteur de Cottonmouth Lake",
+      "description": "Quatre zones de recherche apparaissent dans les marais.",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [],
+    "steps": [
+      "Débloquer la mission (après Buck Me et l'appel correspondant selon ComicBook/GameRant ; après Down to Earth selon Beebom/Playday).",
+      "Fouiller les 4 zones de recherche dans les marais du comté de Mariana pour retrouver les paquets de cocaïne.",
+      "Vendre la marchandise à un receleur (fence) : de préférence Donnie (3 400 $) plutôt que Brian (2 720 $) tant que Donnie est disponible."
+    ],
+    "rewards": [
+      "3 400 $ chez Donnie ou 2 720 $ chez Brian (ComicBook)"
+    ],
+    "images": [],
+    "sources": [
+      "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+      "https://gamerant.com/all-missable-content-chapter-1-gta-6/",
+      "https://beebom.com/gta-6-chapter-1-missable-items-activities/",
+      "https://playday.one/2026/11/25/gta-6-chapter-1-things-not-to-miss/"
+    ],
+    "confidence": "medium",
+    "notes": "Déclencheur contradictoire : 'après Buck Me' (ComicBook, GameRant) vs 'après Down to Earth' (Beebom, Playday). Le dépôt de Donnie disparaît après Clear Skies selon ComicBook, après Swamped selon Game8/Beebom."
+  },
+  {
+    "id": "donnies-drop-off",
+    "name": "Donnie's Drop-Off",
+    "name_fr": "Point de recel de Donnie",
+    "category": "other",
+    "subcategory": "fence / point de vente de stupéfiants",
+    "character": "Jason",
+    "chapter_from": 1,
+    "missable": true,
+    "missable_after": "Swamped",
+    "missable_chapter": 1,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Leonida Keys",
+      "area": "Trailer de Donnie",
+      "description": "Point de dépôt/recel de Donnie près de son trailer.",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [],
+    "steps": [
+      "Vendre stupéfiants et objets volés chez Donnie tant qu'il est disponible (meilleur prix que Brian)."
+    ],
+    "rewards": [
+      "Meilleurs prix de revente que chez Brian"
+    ],
+    "images": [],
+    "sources": [
+      "https://game8.co/games/GTA-6/archives/638531",
+      "https://beebom.com/gta-6-chapter-1-missable-items-activities/",
+      "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
+    ],
+    "confidence": "medium",
+    "notes": "Game8 et Beebom : indisponible après Swamped (mort de Donnie). ComicBook : indisponible après Clear Skies. Après cela, seul le dépôt de Brian (moins rémunérateur) reste disponible."
+  },
+  {
+    "id": "magazine-ashes-of-glory",
+    "name": "Ashes of Glory",
+    "name_fr": "Magazine de la maison de Jason",
+    "category": "collectible",
+    "subcategory": "magazine / livre",
+    "character": "Jason",
+    "chapter_from": 1,
+    "missable": true,
+    "missable_after": "Tourist Trap",
+    "missable_chapter": 1,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Leonida Keys",
+      "area": "Maison de Jason, Key Lento",
+      "description": "Table de chevet de la chambre",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [],
+    "steps": [
+      "Avant Tourist Trap, se rendre dans la maison de Jason.",
+      "Lire/ramasser le magazine : table de chevet de la chambre."
+    ],
+    "rewards": [
+      "Collectible de lecture (magazine/livre)"
+    ],
+    "images": [],
+    "sources": [
+      "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+      "https://beebom.com/gta-6-chapter-1-missable-items-activities/",
+      "https://playday.one/2026/11/25/gta-6-chapter-1-things-not-to-miss/"
+    ],
+    "confidence": "high",
+    "notes": "Emplacements détaillés selon Playday ; ComicBook cite 'Off the Hook'. Beebom (chap. 2) indique que seuls 30 des 34 magazines/livres sont requis pour le 100 %, donc rater ceux-ci ne bloque pas forcément la complétion."
+  },
+  {
+    "id": "magazine-lethal-by-design",
+    "name": "Lethal By Design",
+    "name_fr": "Magazine de la maison de Jason",
+    "category": "collectible",
+    "subcategory": "magazine / livre",
+    "character": "Jason",
+    "chapter_from": 1,
+    "missable": true,
+    "missable_after": "Tourist Trap",
+    "missable_chapter": 1,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Leonida Keys",
+      "area": "Maison de Jason, Key Lento",
+      "description": "Table en verre du salon",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [],
+    "steps": [
+      "Avant Tourist Trap, se rendre dans la maison de Jason.",
+      "Lire/ramasser le magazine : table en verre du salon."
+    ],
+    "rewards": [
+      "Collectible de lecture (magazine/livre)"
+    ],
+    "images": [],
+    "sources": [
+      "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+      "https://beebom.com/gta-6-chapter-1-missable-items-activities/",
+      "https://playday.one/2026/11/25/gta-6-chapter-1-things-not-to-miss/"
+    ],
+    "confidence": "high",
+    "notes": "Emplacements détaillés selon Playday ; ComicBook cite 'Off the Hook'. Beebom (chap. 2) indique que seuls 30 des 34 magazines/livres sont requis pour le 100 %, donc rater ceux-ci ne bloque pas forcément la complétion."
+  },
+  {
+    "id": "magazine-orca-a-whole-different-animal",
+    "name": "Orca: A Whole Different Animal",
+    "name_fr": "Magazine de la maison de Jason",
+    "category": "collectible",
+    "subcategory": "magazine / livre",
+    "character": "Jason",
+    "chapter_from": 1,
+    "missable": true,
+    "missable_after": "Tourist Trap",
+    "missable_chapter": 1,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Leonida Keys",
+      "area": "Maison de Jason, Key Lento",
+      "description": "Table sous la fenêtre du salon",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [],
+    "steps": [
+      "Avant Tourist Trap, se rendre dans la maison de Jason.",
+      "Lire/ramasser le magazine : table sous la fenêtre du salon."
+    ],
+    "rewards": [
+      "Collectible de lecture (magazine/livre)"
+    ],
+    "images": [],
+    "sources": [
+      "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+      "https://beebom.com/gta-6-chapter-1-missable-items-activities/",
+      "https://playday.one/2026/11/25/gta-6-chapter-1-things-not-to-miss/"
+    ],
+    "confidence": "high",
+    "notes": "Emplacements détaillés selon Playday ; ComicBook cite 'Off the Hook'. Beebom (chap. 2) indique que seuls 30 des 34 magazines/livres sont requis pour le 100 %, donc rater ceux-ci ne bloque pas forcément la complétion."
+  },
+  {
+    "id": "magazine-body-copy",
+    "name": "Body Copy",
+    "name_fr": "Magazine de la maison de Jason",
+    "category": "collectible",
+    "subcategory": "magazine / livre",
+    "character": "Jason",
+    "chapter_from": 1,
+    "missable": true,
+    "missable_after": "Tourist Trap",
+    "missable_chapter": 1,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Leonida Keys",
+      "area": "Maison de Jason, Key Lento",
+      "description": "Table extérieure près de l'équipement de musculation",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [],
+    "steps": [
+      "Avant Tourist Trap, se rendre dans la maison de Jason.",
+      "Lire/ramasser le magazine : table extérieure près de l'équipement de musculation."
+    ],
+    "rewards": [
+      "Collectible de lecture (magazine/livre)"
+    ],
+    "images": [],
+    "sources": [
+      "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+      "https://beebom.com/gta-6-chapter-1-missable-items-activities/",
+      "https://playday.one/2026/11/25/gta-6-chapter-1-things-not-to-miss/"
+    ],
+    "confidence": "high",
+    "notes": "Emplacements détaillés selon Playday ; ComicBook cite 'Off the Hook'. Beebom (chap. 2) indique que seuls 30 des 34 magazines/livres sont requis pour le 100 %, donc rater ceux-ci ne bloque pas forcément la complétion."
+  },
+  {
+    "id": "magazine-off-the-hook-reel-talk",
+    "name": "Off the Hook: Reel Talk",
+    "name_fr": "Magazine de la maison de Jason",
+    "category": "collectible",
+    "subcategory": "magazine / livre",
+    "character": "Jason",
+    "chapter_from": 1,
+    "missable": true,
+    "missable_after": "Tourist Trap",
+    "missable_chapter": 1,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Leonida Keys",
+      "area": "Maison de Jason, Key Lento",
+      "description": "Établi dans l'abri de jardin (tool shed)",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [],
+    "steps": [
+      "Avant Tourist Trap, se rendre dans la maison de Jason.",
+      "Lire/ramasser le magazine : établi dans l'abri de jardin (tool shed)."
+    ],
+    "rewards": [
+      "Collectible de lecture (magazine/livre)"
+    ],
+    "images": [],
+    "sources": [
+      "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+      "https://beebom.com/gta-6-chapter-1-missable-items-activities/",
+      "https://playday.one/2026/11/25/gta-6-chapter-1-things-not-to-miss/"
+    ],
+    "confidence": "high",
+    "notes": "Emplacements détaillés selon Playday ; ComicBook cite 'Off the Hook'. Beebom (chap. 2) indique que seuls 30 des 34 magazines/livres sont requis pour le 100 %, donc rater ceux-ci ne bloque pas forcément la complétion."
+  },
+  {
+    "id": "lucias-sunglasses-day-release",
+    "name": "Lucia's Sunglasses (Day Release)",
+    "name_fr": "Lunettes de soleil de Lucia",
+    "category": "outfit",
+    "subcategory": "accessory",
+    "character": "Lucia",
+    "chapter_from": 1,
+    "missable": true,
+    "missable_after": "Day Release",
+    "missable_chapter": 1,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Leonida Keys",
+      "area": "Yacht de Mattia, pont du milieu",
+      "description": "Pendant Day Release, le couple près de la rambarde, en haut des escaliers qui descendent.",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [
+      "Mission Day Release en cours"
+    ],
+    "steps": [
+      "Pendant Day Release, alors que Jason et Lucia cherchent Mattia sur le yacht, aller au pont du milieu.",
+      "Parler au couple près de la rambarde à côté de l'entrée vers le bas."
+    ],
+    "rewards": [
+      "Nouvelles lunettes de soleil pour Lucia"
+    ],
+    "images": [],
+    "sources": [
+      "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+      "https://beebom.com/gta-6-chapter-1-missable-items-activities/",
+      "https://gamerant.com/all-missable-content-chapter-1-gta-6/"
+    ],
+    "confidence": "high",
+    "notes": "Uniquement pendant la mission Day Release."
+  },
+  {
+    "id": "macizo-cigars",
+    "name": "Macizo Cigars",
+    "name_fr": "Cigares Macizo",
+    "category": "other",
+    "subcategory": "consommable",
+    "character": "Jason",
+    "chapter_from": 1,
+    "missable": true,
+    "missable_after": "Tourist Trap",
+    "missable_chapter": 1,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Leonida Keys",
+      "area": "Jardin de Mandy",
+      "description": "Mandy jette la boîte de cigares dans son jardin à la fin de Pipework.",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [
+      "Pipework terminée"
+    ],
+    "steps": [
+      "À la fin de Pipework, refuser les cigares de Mandy (elle finit par jeter la boîte).",
+      "Ramasser la boîte dans son jardin."
+    ],
+    "rewards": [
+      "3x Macizo Cigars"
+    ],
+    "images": [],
+    "sources": [
+      "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+      "https://beebom.com/gta-6-chapter-1-missable-items-activities/"
+    ],
+    "confidence": "medium",
+    "notes": "Listé parmi les manquables du chapitre 1 ; aucune source ne précise l'échéance exacte (on suppose la fin du chapitre 1)."
+  },
+  {
+    "id": "lucia-homecoming-errands",
+    "name": "Lucia's Homecoming Errands",
+    "name_fr": "Préparatifs du retour de Lucia",
+    "category": "activity",
+    "subcategory": "hourglass-activities",
+    "character": "Jason",
+    "chapter_from": 1,
+    "missable": true,
+    "missable_after": "Coming Home",
+    "missable_chapter": 1,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Leonida Keys",
+      "area": "Key Lento",
+      "description": "Activités sablier entre Feng Shui et Coming Home.",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [
+      "Feng Shui terminée"
+    ],
+    "steps": [
+      "Après Feng Shui, avant de lancer Coming Home, faire les activités sablier : collier, fleurs, courses, vêtements, coupe de cheveux, réparations de la maison."
+    ],
+    "rewards": [
+      "Préparatifs du retour de Lucia"
+    ],
+    "images": [],
+    "sources": [
+      "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
+    ],
+    "confidence": "low",
+    "notes": "Source unique (ComicBook). Le collier fait l'objet d'une entrée séparée (buy-lucia-a-necklace)."
+  },
+  {
+    "id": "meditate-with-lucia",
+    "name": "Meditate with Lucia",
+    "name_fr": "Méditer avec Lucia",
+    "category": "activity",
+    "subcategory": "meditation-spot",
+    "character": "Jason",
+    "chapter_from": 1,
+    "missable": true,
+    "missable_after": "Tourist Trap",
+    "missable_chapter": 1,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Leonida Keys",
+      "area": "Maison de Jason, balcon",
+      "description": "Premier point de méditation du jeu.",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [
+      "Down to Earth terminée"
+    ],
+    "steps": [
+      "Terminer Down to Earth.",
+      "Retourner chez Jason et parler à Lucia jusqu'à ce qu'elle annonce aller méditer (un matin).",
+      "Quand elle invite Jason : maintenir L2/LT pour la cibler puis X/A pour accepter.",
+      "La suivre sur le balcon."
+    ],
+    "rewards": [
+      "Point de méditation (scène unique avec Lucia)"
+    ],
+    "images": [],
+    "sources": [
+      "https://timesaver.gg/blog/gta-6-missions",
+      "https://beebom.com/gta-6-chapter-1-missable-items-activities/",
+      "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+      "https://gamerant.com/all-missable-content-chapter-1-gta-6/",
+      "https://playday.one/2026/11/25/gta-6-chapter-1-things-not-to-miss/",
+      "https://www.reddit.com/r/Trophies/comments/1xzgwa7/grand_theft_auto_vi_platinum_breakdown_long_not/"
+    ],
+    "confidence": "high",
+    "notes": "Contradiction sur le trophée 'Positive Mental Attitude' : Beebom dit que le rater peut potentiellement bloquer le trophée (et un fil r/Trophies conseille de ne pas le sauter) ; ComicBook et GameRant indiquent que le trophée reste obtenable. Timesaver/GTABase : ne bloque ni trophée ni 100 %."
+  },
+  {
+    "id": "ring-the-bell",
+    "name": "Ring the Bell!",
+    "name_fr": "Sonne la cloche !",
+    "category": "side-mission",
+    "subcategory": "phone-call (Cal)",
+    "character": "Jason",
+    "chapter_from": 1,
+    "missable": true,
+    "missable_after": "Swamped",
+    "missable_chapter": 1,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Leonida Keys",
+      "area": "The Rusty Anchor (bar)",
+      "description": "Cal envoie un SMS pour boire un verre au Rusty Anchor.",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [
+      "Day Release terminée",
+      "SMS de Cal reçu"
+    ],
+    "steps": [
+      "Après Day Release, attendre le SMS de Cal.",
+      "Se rendre au Rusty Anchor avant de lancer Swamped.",
+      "Terminer l'activité Ring the Bell!."
+    ],
+    "rewards": [
+      "T-shirt The Rusty Anchor",
+      "Casquette The Rusty Anchor",
+      "Merch exclusive non achetable"
+    ],
+    "images": [],
+    "sources": [
+      "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+      "https://timesaver.gg/blog/gta-6-missions",
+      "https://beebom.com/gta-6-chapter-1-missable-items-activities/",
+      "https://gamerant.com/all-missable-content-chapter-1-gta-6/",
+      "https://playday.one/2026/11/25/gta-6-chapter-1-things-not-to-miss/"
+    ],
+    "confidence": "medium",
+    "notes": "Beebom/GameRant/Playday : disponible après Day Release, avant Swamped (ignorer le SMS et avancer l'histoire fait rater l'activité). ComicBook : disponibilité signalée à différents moments du chapitre 1. Timesaver : ne bloque ni trophée ni 100 %."
+  },
+  {
+    "id": "andys-jacket",
+    "name": "Andy's Jacket",
+    "name_fr": "Veste d'Andy",
+    "category": "outfit",
+    "subcategory": "clothing (Lucia)",
+    "character": "Lucia",
+    "chapter_from": 1,
+    "missable": true,
+    "missable_after": "Home Sweet Home",
+    "missable_chapter": 1,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Leonida Keys",
+      "area": "Andy",
+      "description": "Veste d'Andy pour Lucia.",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [],
+    "steps": [
+      "Version Beebom : pendant Home Sweet Home, quand Lucia fuit la police autour de la maison de Jason, appeler Andy pour qu'elle vienne la chercher et la rejoindre sans être repérée.",
+      "Version GameRant : avant d'aller chercher Lucia à sa sortie de prison, rendre visite à Andy pour récupérer des vêtements pour Lucia."
+    ],
+    "rewards": [
+      "Veste d'Andy pour Lucia"
+    ],
+    "images": [],
+    "sources": [
+      "https://beebom.com/gta-6-chapter-1-missable-items-activities/",
+      "https://gamerant.com/all-missable-content-chapter-1-gta-6/"
+    ],
+    "confidence": "low",
+    "notes": "Sources contradictoires sur le moment d'obtention (pendant Home Sweet Home selon Beebom, avant Coming Home selon GameRant) ; il peut s'agir de deux moments distincts. Les deux le classent comme manquable du chapitre 1."
+  },
+  {
+    "id": "ultimate-dinka-enduro",
+    "name": "Dinka Enduro (Ultimate Edition)",
+    "name_fr": "Dinka Enduro (Ultimate Edition)",
+    "category": "vehicle",
+    "subcategory": "motorcycle (Ultimate Edition)",
+    "character": "Jason",
+    "chapter_from": 1,
+    "missable": true,
+    "missable_after": "Tourist Trap",
+    "missable_chapter": 1,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Leonida Keys",
+      "area": "Devant la maison de Jason",
+      "description": null,
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [],
+    "steps": [
+      "Posséder l'Ultimate Edition.",
+      "Récupérer/utiliser la moto à la maison de Jason avant Tourist Trap."
+    ],
+    "rewards": [
+      "Bonus Ultimate Edition"
+    ],
+    "images": [],
+    "sources": [
+      "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+      "https://game8.co/games/GTA-6/archives/638531",
+      "https://www.videogameschronicle.com/guide/gta-6-chapter-1-warning-read-this-before-finishing-chapter-1-of-gta-6/"
+    ],
+    "confidence": "medium",
+    "notes": "Bonus réservés à l'Ultimate Edition. Game8 et VGC : les véhicules de Jason (y compris ceux de l'Ultimate Edition) sont perdus pendant la séquence Tourist Trap. ComicBook conseille de les récupérer avant de quitter le début du jeu, sans préciser la perte définitive."
+  },
+  {
+    "id": "ultimate-crest-kayak",
+    "name": "Crest Kayak (Ultimate Edition)",
+    "name_fr": "Crest Kayak (Ultimate Edition)",
+    "category": "vehicle",
+    "subcategory": "boat (Ultimate Edition)",
+    "character": "Jason",
+    "chapter_from": 1,
+    "missable": true,
+    "missable_after": "Tourist Trap",
+    "missable_chapter": 1,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Leonida Keys",
+      "area": "Derrière la maison de Jason, près de la rampe à bateaux",
+      "description": null,
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [],
+    "steps": [
+      "Posséder l'Ultimate Edition.",
+      "Récupérer le kayak derrière la maison de Jason avant Tourist Trap."
+    ],
+    "rewards": [
+      "Bonus Ultimate Edition"
+    ],
+    "images": [],
+    "sources": [
+      "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+      "https://game8.co/games/GTA-6/archives/638531",
+      "https://www.videogameschronicle.com/guide/gta-6-chapter-1-warning-read-this-before-finishing-chapter-1-of-gta-6/"
+    ],
+    "confidence": "medium",
+    "notes": "Bonus réservés à l'Ultimate Edition. Game8 et VGC : les véhicules de Jason (y compris ceux de l'Ultimate Edition) sont perdus pendant la séquence Tourist Trap. ComicBook conseille de les récupérer avant de quitter le début du jeu, sans préciser la perte définitive."
+  },
+  {
+    "id": "ultimate-ganado-retro-build",
+    "name": "Ganado Retro Build (Ultimate Edition)",
+    "name_fr": "Ganado Retro Build (Ultimate Edition)",
+    "category": "other",
+    "subcategory": "kit de personnalisation (Ultimate Edition)",
+    "character": "Jason",
+    "chapter_from": 1,
+    "missable": true,
+    "missable_after": "Tourist Trap",
+    "missable_chapter": 1,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Leonida Keys",
+      "area": "Coastal Auto Care",
+      "description": null,
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [],
+    "steps": [
+      "Posséder l'Ultimate Edition.",
+      "Terminer Just a Scratch.",
+      "Appliquer le kit gratuit chez Coastal Auto Care."
+    ],
+    "rewards": [
+      "Bonus Ultimate Edition"
+    ],
+    "images": [],
+    "sources": [
+      "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+      "https://game8.co/games/GTA-6/archives/638531",
+      "https://www.videogameschronicle.com/guide/gta-6-chapter-1-warning-read-this-before-finishing-chapter-1-of-gta-6/"
+    ],
+    "confidence": "medium",
+    "notes": "Bonus réservés à l'Ultimate Edition. Game8 et VGC : les véhicules de Jason (y compris ceux de l'Ultimate Edition) sont perdus pendant la séquence Tourist Trap. ComicBook conseille de les récupérer avant de quitter le début du jeu, sans préciser la perte définitive."
+  },
+  {
+    "id": "jason-key-lento-safehouse",
+    "name": "Jason's House (Key Lento Safehouse)",
+    "name_fr": "Planque de Key Lento (maison de Jason)",
+    "category": "property",
+    "subcategory": "safehouse",
+    "character": "both",
+    "chapter_from": 1,
+    "missable": true,
+    "missable_after": "Tourist Trap",
+    "missable_chapter": 1,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Leonida Keys",
+      "area": "Maison de Jason (maison sur pilotis)",
+      "description": null,
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [],
+    "steps": [
+      "Avant Tourist Trap : récupérer tous les collectibles (magazines), terminer les faveurs de Shirley et vider la planque d'argent."
+    ],
+    "rewards": [
+      "Planque du chapitre 1"
+    ],
+    "images": [],
+    "sources": [
+      "https://game8.co/games/GTA-6/archives/638531",
+      "https://beebom.com/gta-6-chapter-1-missable-items-activities/",
+      "https://www.videogameschronicle.com/guide/gta-6-chapter-1-warning-read-this-before-finishing-chapter-1-of-gta-6/",
+      "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+      "https://gamerant.com/all-missable-content-chapter-1-gta-6/"
+    ],
+    "confidence": "high",
+    "notes": "Perdue pendant la séquence Tourist Trap / Home Sweet Home / Discharge Time. On peut retourner à Key Lento après quelques heures du chapitre 2 (VGC), mais plus comme planque."
+  },
+  {
+    "id": "chapter-1-wallet-and-buckme-money",
+    "name": "Wallet & BuckMe Money (Chapter 1)",
+    "name_fr": "Argent liquide et BuckMe du chapitre 1",
+    "category": "other",
+    "subcategory": "argent",
+    "character": "Jason",
+    "chapter_from": 1,
+    "missable": true,
+    "missable_after": "Tourist Trap",
+    "missable_chapter": 1,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Leonida Keys",
+      "area": null,
+      "description": "Argent en poche, compte BuckMe et planque de la maison.",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [],
+    "steps": [
+      "Avant Recalibration/Tourist Trap, transférer l'argent à conserver dans Family Savings via l'app BuckMe (environ 5 000 $ conseillés).",
+      "Dépenser ou mettre à l'abri l'argent de la planque au sol (floor stash / Rainy Day Funds)."
+    ],
+    "rewards": [
+      "Family Savings conservé (max 5 000 $ selon Game8)"
+    ],
+    "images": [],
+    "sources": [
+      "https://game8.co/games/GTA-6/archives/638531",
+      "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+      "https://playday.one/2026/11/25/gta-6-chapter-1-things-not-to-miss/",
+      "https://gamerant.com/all-missable-content-chapter-1-gta-6/"
+    ],
+    "confidence": "high",
+    "notes": "Game8 : on perd l'argent du portefeuille et de BuckMe ; on garde Family Savings (max 5 000 $), le niveau de relation et les armes uniques. Contradiction sur la planque : Game8 dit qu'on peut revenir plus tard récupérer l'argent de la planque / Rainy Day Funds, GameRant dit qu'il ne sera plus jamais accessible."
+  },
+  {
+    "id": "jason-personal-vehicles-ch1",
+    "name": "Jason's Personal Vehicles (Chapter 1)",
+    "name_fr": "Véhicules personnels de Jason (chap. 1)",
+    "category": "vehicle",
+    "subcategory": "véhicules personnels",
+    "character": "Jason",
+    "chapter_from": 1,
+    "missable": true,
+    "missable_after": "Tourist Trap",
+    "missable_chapter": 1,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Leonida Keys",
+      "area": null,
+      "description": null,
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [],
+    "steps": [
+      "Considérer comme perdus tous les véhicules personnels de Jason au lancement de Tourist Trap."
+    ],
+    "rewards": [],
+    "images": [],
+    "sources": [
+      "https://game8.co/games/GTA-6/archives/638531",
+      "https://www.videogameschronicle.com/guide/gta-6-chapter-1-warning-read-this-before-finishing-chapter-1-of-gta-6/"
+    ],
+    "confidence": "high",
+    "notes": "Game8 : 'your cars (even Ultimate Edition ones)' sont perdus."
+  },
+  {
+    "id": "vicki-strip-dance",
+    "name": "Vicki's Dance at Delights Cabaret",
+    "name_fr": "Danse de Vicki au Delights Cabaret",
+    "category": "activity",
+    "subcategory": "limited-time-event",
+    "character": "both",
+    "chapter_from": 2,
+    "missable": true,
+    "missable_after": "Girl's Trip",
+    "missable_chapter": 2,
+    "value_usd": 5,
+    "value_kind": "price",
+    "location": {
+      "region": "Port Gellhorn",
+      "area": "Delights Cabaret",
+      "description": "Icône violette 'D' sur la carte, au nord-ouest de l'endroit où Vicki vous dépose à la fin de Girl's Trip.",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [
+      "Girl's Trip terminée"
+    ],
+    "steps": [
+      "Terminer la mission principale Girl's Trip.",
+      "Se rendre immédiatement au Delights Cabaret (observé entre 15 h et 18 h in-game).",
+      "Attendre que le DJ annonce Vicki ; s'asseoir près de la scène au fond de l'établissement.",
+      "Donner un pourboire de 5 $ pour qu'elle danse plus près.",
+      "Si le DJ ne l'annonce pas, recharger une sauvegarde et refaire Girl's Trip."
+    ],
+    "rewards": [
+      "Spectacle unique de Vicki"
+    ],
+    "images": [
+      {
+        "url": "https://img.game8.co/u2ho7f13zk66pm3nt0ejx9d4xpj1",
+        "caption": "Vicki danse au Delights Cabaret",
+        "source": "https://game8.co/games/GTA-6/archives/638531"
+      },
+      {
+        "url": "https://img.game8.co/arrytz2zc7prs19n5uaq5yxxjsnt",
+        "caption": "Visuel du guide 'How to Watch Vicki Dance'",
+        "source": "https://game8.co/games/GTA-6/archives/639433"
+      },
+      {
+        "url": "https://img.game8.co/hxk3vgm0jsawq554ysv0d22kjj13",
+        "caption": "Scène du Delights Cabaret",
+        "source": "https://game8.co/games/GTA-6/archives/639433"
+      },
+      {
+        "url": "https://img.game8.co/8vigzhuyzt61svvovfl2osamo124",
+        "caption": "Carte : emplacement du Delights Cabaret",
+        "source": "https://game8.co/games/GTA-6/archives/639433"
+      }
+    ],
+    "sources": [
+      "https://game8.co/games/GTA-6/archives/638531",
+      "https://game8.co/games/GTA-6/archives/639433"
+    ],
+    "confidence": "medium",
+    "notes": "Événement à durée limitée juste après Girl's Trip ; manquable car Vicki quitte le Delights plus tard dans l'histoire. Source : Game8 uniquement (deux pages)."
+  },
+  {
+    "id": "cpd-moreland-850",
+    "name": "CPD Moreland 850",
+    "name_fr": "Fusil à pompe CPD Moreland 850",
+    "category": "weapon",
+    "subcategory": "unique-shotgun",
+    "character": "unknown",
+    "chapter_from": 2,
+    "missable": true,
+    "missable_after": "Capri Cops (secret mission)",
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": null,
+      "area": "Coffre de la voiture de police",
+      "description": "Côté droit du coffre, à côté de votre équipement, pendant la mission secrète Capri Cops.",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [
+      "Coffee Break terminée"
+    ],
+    "steps": [
+      "Débloquer la mission secrète Capri Cops (disponible au chapitre 2 après Coffee Break).",
+      "Au moment de récupérer votre équipement dans le coffre de la voiture de police, prendre aussi le fusil à pompe sur le côté droit."
+    ],
+    "rewards": [
+      "Arme unique CPD Moreland 850 (fusil à pompe)"
+    ],
+    "images": [],
+    "sources": [
+      "https://game8.co/games/GTA-6/archives/638531"
+    ],
+    "confidence": "medium",
+    "notes": "Source unique (Game8). Manquable uniquement pendant la mission secrète ; le chapitre où la mission devient indisponible n'est pas précisé."
+  },
+  {
+    "id": "wyman-dominator",
+    "name": "Help Wyman With His Dominator",
+    "name_fr": "Aider Wyman avec sa Dominator",
+    "category": "activity",
+    "subcategory": "encounter",
+    "character": "Lucia",
+    "chapter_from": 2,
+    "missable": true,
+    "missable_after": "Checking Out",
+    "missable_chapter": 2,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Port Gellhorn",
+      "area": "Starlet Motel, parking",
+      "description": "Wyman travaille sur sa Vapid Dominator devant votre chambre (présent par intermittence).",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [],
+    "steps": [
+      "Pendant le chapitre 2, chercher Wyman sur le parking du Starlet Motel.",
+      "Lui parler en tant que Lucia.",
+      "Monter au volant et faire rugir le moteur pendant qu'il ajoute du carburant de course, en suivant ses instructions."
+    ],
+    "rewards": [
+      "Rencontre optionnelle ; selon GameSpot, Wyman parle du Thrillbilly Mud Club (début de la quête de Billy)"
+    ],
+    "images": [],
+    "sources": [
+      "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+      "https://playday.one/2026/11/25/gta-6-chapter-2-things-not-to-miss/",
+      "https://beebom.com/gta-6-chapter-2-missables-items/",
+      "https://www.gamespot.com/articles/all-missable-missions-in-gta-6-and-how-to-start-them/"
+    ],
+    "confidence": "high",
+    "notes": "Impossible à déclencher après avoir quitté le motel (Beebom)."
+  },
+  {
+    "id": "recover-lucias-necklace",
+    "name": "Behind on Payments (Recover Lucia's Necklace)",
+    "name_fr": "Récupérer le collier de Lucia chez Linda",
+    "category": "activity",
+    "subcategory": "motel-task",
+    "character": "Lucia",
+    "chapter_from": 2,
+    "missable": true,
+    "missable_after": "Checking Out",
+    "missable_chapter": 2,
+    "value_usd": 900,
+    "value_kind": "price",
+    "location": {
+      "region": "Port Gellhorn",
+      "area": "Starlet Motel, réception (Linda)",
+      "description": null,
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [
+      "Collier acheté au chapitre 1",
+      "Overnight Charges terminée"
+    ],
+    "steps": [
+      "Avoir acheté le collier de Lucia au chapitre 1.",
+      "Après Overnight Charges, aller à la réception en tant que Lucia.",
+      "Payer à Linda la note du motel (900 $ selon Beebom) pour récupérer le collier.",
+      "Ne pas tarder : Linda augmente les frais si on attend."
+    ],
+    "rewards": [
+      "Récupération du collier de Lucia (gravé Tommy)"
+    ],
+    "images": [],
+    "sources": [
+      "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+      "https://playday.one/2026/11/25/gta-6-chapter-2-things-not-to-miss/",
+      "https://beebom.com/gta-6-chapter-2-missables-items/"
+    ],
+    "confidence": "high",
+    "notes": "Playday conseille de payer avant d'aller faire les courses du début de chapitre pour limiter la note."
+  },
+  {
+    "id": "victor-maravilla-card",
+    "name": "Victor Maravilla Collectible Card",
+    "name_fr": "Carte à collectionner du Starlet Motel",
+    "category": "collectible",
+    "subcategory": "collectible-card",
+    "character": "both",
+    "chapter_from": 2,
+    "missable": true,
+    "missable_after": "Checking Out",
+    "missable_chapter": 2,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Port Gellhorn",
+      "area": "Starlet Motel",
+      "description": "Réfrigérateur de la cuisine commune (carte épinglée sur la porte)",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [],
+    "steps": [
+      "Avant Checking Out, se rendre à l'emplacement indiqué au Starlet Motel et ramasser la carte."
+    ],
+    "rewards": [
+      "Carte à collectionner"
+    ],
+    "images": [],
+    "sources": [
+      "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+      "https://playday.one/2026/11/25/gta-6-chapter-2-things-not-to-miss/",
+      "https://beebom.com/gta-6-chapter-2-missables-items/"
+    ],
+    "confidence": "medium",
+    "notes": "Playday : certaines cartes peuvent être bien plus difficiles à obtenir après avoir quitté le motel ; Beebom : des exemplaires alternatifs existent ailleurs et ces objets ne bloquent pas le 100 %."
+  },
+  {
+    "id": "bryson-powers-card",
+    "name": "Bryson Powers Collectible Card",
+    "name_fr": "Carte à collectionner du Starlet Motel",
+    "category": "collectible",
+    "subcategory": "collectible-card",
+    "character": "both",
+    "chapter_from": 2,
+    "missable": true,
+    "missable_after": "Checking Out",
+    "missable_chapter": 2,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Port Gellhorn",
+      "area": "Starlet Motel",
+      "description": "Sur une machine à laver de la laverie",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [],
+    "steps": [
+      "Avant Checking Out, se rendre à l'emplacement indiqué au Starlet Motel et ramasser la carte."
+    ],
+    "rewards": [
+      "Carte à collectionner"
+    ],
+    "images": [],
+    "sources": [
+      "https://playday.one/2026/11/25/gta-6-chapter-2-things-not-to-miss/",
+      "https://beebom.com/gta-6-chapter-2-missables-items/"
+    ],
+    "confidence": "medium",
+    "notes": "Playday : certaines cartes peuvent être bien plus difficiles à obtenir après avoir quitté le motel ; Beebom : des exemplaires alternatifs existent ailleurs et ces objets ne bloquent pas le 100 %. Non cité par ComicBook."
+  },
+  {
+    "id": "vicki-card",
+    "name": "Vicki Collectible Card",
+    "name_fr": "Carte à collectionner du Starlet Motel",
+    "category": "collectible",
+    "subcategory": "collectible-card",
+    "character": "both",
+    "chapter_from": 2,
+    "missable": true,
+    "missable_after": "Checking Out",
+    "missable_chapter": 2,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Port Gellhorn",
+      "area": "Starlet Motel",
+      "description": "Par terre à côté des toilettes de la salle de bain du bureau",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [],
+    "steps": [
+      "Avant Checking Out, se rendre à l'emplacement indiqué au Starlet Motel et ramasser la carte."
+    ],
+    "rewards": [
+      "Carte à collectionner"
+    ],
+    "images": [],
+    "sources": [
+      "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+      "https://playday.one/2026/11/25/gta-6-chapter-2-things-not-to-miss/",
+      "https://beebom.com/gta-6-chapter-2-missables-items/"
+    ],
+    "confidence": "medium",
+    "notes": "Playday : certaines cartes peuvent être bien plus difficiles à obtenir après avoir quitté le motel ; Beebom : des exemplaires alternatifs existent ailleurs et ces objets ne bloquent pas le 100 %."
+  },
+  {
+    "id": "magazine-help-me-help-you-help-me",
+    "name": "Help Me, Help You, Help Me: The Pyramid of Success",
+    "name_fr": "Magazine du Starlet Motel",
+    "category": "collectible",
+    "subcategory": "magazine / livre",
+    "character": "both",
+    "chapter_from": 2,
+    "missable": true,
+    "missable_after": "Checking Out",
+    "missable_chapter": 2,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Port Gellhorn",
+      "area": "Starlet Motel",
+      "description": "Réception, près de l'ordinateur",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [],
+    "steps": [
+      "Avant Checking Out, ramasser/lire le magazine à l'emplacement indiqué."
+    ],
+    "rewards": [
+      "Collectible de lecture"
+    ],
+    "images": [],
+    "sources": [
+      "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+      "https://playday.one/2026/11/25/gta-6-chapter-2-things-not-to-miss/",
+      "https://beebom.com/gta-6-chapter-2-missables-items/"
+    ],
+    "confidence": "medium",
+    "notes": "Des copies alternatives existent ailleurs à Leonida (Playday, Beebom) ; 30 des 34 lectures suffisent pour le 100 % (Beebom)."
+  },
+  {
+    "id": "magazine-children-of-wizard-wang",
+    "name": "Children of Wizard Wang",
+    "name_fr": "Magazine du Starlet Motel",
+    "category": "collectible",
+    "subcategory": "magazine / livre",
+    "character": "both",
+    "chapter_from": 2,
+    "missable": true,
+    "missable_after": "Checking Out",
+    "missable_chapter": 2,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Port Gellhorn",
+      "area": "Starlet Motel",
+      "description": "Cafétéria, près de la fenêtre et de la radio",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [],
+    "steps": [
+      "Avant Checking Out, ramasser/lire le magazine à l'emplacement indiqué."
+    ],
+    "rewards": [
+      "Collectible de lecture"
+    ],
+    "images": [],
+    "sources": [
+      "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+      "https://playday.one/2026/11/25/gta-6-chapter-2-things-not-to-miss/",
+      "https://beebom.com/gta-6-chapter-2-missables-items/"
+    ],
+    "confidence": "medium",
+    "notes": "Des copies alternatives existent ailleurs à Leonida (Playday, Beebom) ; 30 des 34 lectures suffisent pour le 100 % (Beebom). Nommé 'The Wizard Wang' par ComicBook et 'Wizard Wang Magazine' par Beebom."
+  },
+  {
+    "id": "starlet-motel-safehouse",
+    "name": "Starlet Motel (Chapter 2 Safehouse)",
+    "name_fr": "Planque du Starlet Motel",
+    "category": "property",
+    "subcategory": "safehouse",
+    "character": "both",
+    "chapter_from": 2,
+    "missable": true,
+    "missable_after": "Checking Out",
+    "missable_chapter": 2,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Port Gellhorn",
+      "area": "Starlet Motel",
+      "description": null,
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [],
+    "steps": [
+      "Avant Checking Out (objectif 'Move to Vice City'), récupérer tout ce qui est nécessaire dans la chambre et les parties communes."
+    ],
+    "rewards": [
+      "Planque du chapitre 2 (lit, garde-robe, point de sauvegarde)"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.videogameschronicle.com/guide/gta-6-chapter-2-mission-list/",
+      "https://beebom.com/gta-6-chapter-2-missables-items/",
+      "https://playday.one/2026/11/25/gta-6-chapter-2-things-not-to-miss/"
+    ],
+    "confidence": "high",
+    "notes": "On peut revenir à Port Gellhorn ensuite, mais la chambre du motel n'est plus accessible. Contrairement au chapitre 1, l'argent n'est pas perdu (Playday)."
+  },
+  {
+    "id": "gutterball-moreland-850",
+    "name": "Gutterball Moreland 850",
+    "name_fr": "Fusil à pompe Gutterball Moreland 850",
+    "category": "weapon",
+    "subcategory": "unique-shotgun",
+    "character": "unknown",
+    "chapter_from": 2,
+    "missable": true,
+    "missable_after": "Checking Out",
+    "missable_chapter": 2,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Port Gellhorn",
+      "area": null,
+      "description": "Beebom : sur le lit pendant l'embuscade de Checking Out. Playday : variante unique du Moreland 850 sur la table de billard du Kingpin Bowling.",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [],
+    "steps": [
+      "Version Beebom : pendant l'embuscade de la mission Checking Out, ramasser le fusil sur le lit avant de partir.",
+      "Version Playday : explorer la salle principale du Kingpin Bowling et prendre le Moreland 850 sur la table de billard (le coffre du bureau s'ouvre avec 0300)."
+    ],
+    "rewards": [
+      "Arme unique (variante de Moreland 850)"
+    ],
+    "images": [],
+    "sources": [
+      "https://beebom.com/gta-6-chapter-2-missables-items/",
+      "https://playday.one/2026/11/25/gta-6-chapter-2-things-not-to-miss/"
+    ],
+    "confidence": "low",
+    "notes": "Emplacements contradictoires entre Beebom (lit du motel pendant Checking Out) et Playday (Kingpin Bowling, sans le dire manquable). Le nom 'Gutterball' (Beebom) évoque le bowling ; il s'agit peut-être de la même arme."
+  },
+  {
+    "id": "delights-cabaret-pool-game",
+    "name": "Delights Cabaret Pool Game",
+    "name_fr": "Partie de billard au Delights Cabaret",
+    "category": "activity",
+    "subcategory": "minigame / side-mission",
+    "character": "unknown",
+    "chapter_from": 2,
+    "missable": true,
+    "missable_after": "Checking Out",
+    "missable_chapter": 2,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Port Gellhorn",
+      "area": "Delights Cabaret",
+      "description": null,
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [
+      "Afternoon Delight terminée"
+    ],
+    "steps": [
+      "Après Afternoon Delight, retourner au Delights Cabaret.",
+      "Jouer une partie de billard contre l'adversaire pour débloquer une petite mission annexe."
+    ],
+    "rewards": [
+      "Petite mission annexe"
+    ],
+    "images": [],
+    "sources": [
+      "https://beebom.com/gta-6-chapter-2-missables-items/",
+      "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
+    ],
+    "confidence": "low",
+    "notes": "Contradiction : Beebom dit que c'est indisponible après le départ pour Vice City ; ComicBook dit que rater l'adversaire ne bloque que temporairement, le club rouvrant plus tard (donc pas définitivement manquable)."
+  },
+  {
+    "id": "starlet-motel-optional-tasks",
+    "name": "Starlet Motel Optional Tasks (Pick Up a Gun / New Look / How Do I Look?)",
+    "name_fr": "Tâches optionnelles du Starlet Motel",
+    "category": "activity",
+    "subcategory": "motel-task",
+    "character": "Lucia",
+    "chapter_from": 2,
+    "missable": true,
+    "missable_after": "Checking Out",
+    "missable_chapter": 2,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Port Gellhorn",
+      "area": "Starlet Motel",
+      "description": null,
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [],
+    "steps": [
+      "Pendant le séjour au motel, faire les tâches optionnelles 'Pick Up a Gun', 'New Look' et 'How Do I Look?' tant qu'elles sont disponibles."
+    ],
+    "rewards": [],
+    "images": [],
+    "sources": [
+      "https://beebom.com/gta-6-chapter-2-missables-items/"
+    ],
+    "confidence": "low",
+    "notes": "Source unique (Beebom), sans détail sur les récompenses."
+  },
+  {
+    "id": "mckittrick-farm-questline",
+    "name": "McKittrick Farm Questline (Check Out McKittrick Farm)",
+    "name_fr": "Quête de la ferme McKittrick",
+    "category": "side-mission",
+    "subcategory": "stranger-mission (Kyle McKittrick)",
+    "character": "unknown",
+    "chapter_from": 2,
+    "missable": true,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Kelly County",
+      "area": "McKittrick Farm (Frogswater, nord du comté de Kelly, au sud du mont Kalaga)",
+      "description": "Déclenché par l'affiche 'Pilot Wanted' devant le bureau du Starlet Motel, une annonce, ou un avion qui tombe du ciel.",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [],
+    "steps": [
+      "Faire une sauvegarde manuelle dans un emplacement séparé avant Check Out McKittrick Farm.",
+      "Épandre les cultures avec l'avion de Kyle (bras blessé) : 400 $ et Kyle ajouté aux contacts.",
+      "Faire Collect Chemicals for Kyle (1 000 $), puis Buddy...? / Check on Kyle au chapitre 3.",
+      "En cas de soft-lock (Kyle meurt ou l'avion s'écrase) : retourner à la ferme et voler l'avion pour faire revenir le SMS de Kyle."
+    ],
+    "rewards": [
+      "400 $ + 1 000 $ (Playday)",
+      "Progression du trophée Strangers & Freaks",
+      "Accès à l'easter egg Red Hulk"
+    ],
+    "images": [
+      {
+        "url": "https://img.game8.co/nnf0xwgfz5qdfxi5qxspxbhkaogh",
+        "caption": "Mission alternative de Kyle McKittrick",
+        "source": "https://game8.co/games/GTA-6/archives/638531"
+      }
+    ],
+    "sources": [
+      "https://game8.co/games/GTA-6/archives/638531",
+      "https://beebom.com/gta-6-chapter-2-missables-items/",
+      "https://playday.one/2026/11/25/gta-6-chapter-2-things-not-to-miss/",
+      "https://www.gamespot.com/articles/all-missable-missions-in-gta-6-and-how-to-start-them/"
+    ],
+    "confidence": "medium",
+    "notes": "Manquable sous condition : un échec de la première mission peut bloquer toute la quête (et donc le 100 % / trophée Strangers & Freaks selon Game8). Le contournement (voler l'avion) a depuis été corrigé selon Game8 et marche 'parfois' selon Beebom."
+  },
+  {
+    "id": "red-hulk-easter-egg",
+    "name": "Red Hulk (spare Kyle in Buddy...?)",
+    "name_fr": "Easter egg Red Hulk",
+    "category": "mystery",
+    "subcategory": "easter-egg",
+    "character": "unknown",
+    "chapter_from": 3,
+    "missable": true,
+    "missable_after": "Buddy...? (Check on Kyle)",
+    "missable_chapter": null,
+    "value_usd": 5000,
+    "value_kind": "reward",
+    "location": {
+      "region": "Kelly County",
+      "area": "McKittrick Farm",
+      "description": null,
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [],
+    "steps": [
+      "Terminer les deux premières missions de Kyle.",
+      "Au chapitre 3, répondre au message de Kyle (Buddy...? / Check on Kyle).",
+      "Au moment du choix, épargner Kyle pour conserver l'easter egg."
+    ],
+    "rewards": [
+      "Épargner : le Hulk reste présent dans le jeu",
+      "Tuer : 5 000 $ (Playday) mais le Hulk disparaît définitivement"
+    ],
+    "images": [
+      {
+        "url": "https://img.game8.co/722olkotjfw3ajm9mv162rg22al4",
+        "caption": "Mort du Hulk",
+        "source": "https://game8.co/games/GTA-6/archives/638531"
+      }
+    ],
+    "sources": [
+      "https://game8.co/games/GTA-6/archives/638531",
+      "https://playday.one/2026/11/26/gta-6-chapter-3-things-not-to-miss/",
+      "https://beebom.com/gta-6-chapter-2-missables-items/"
+    ],
+    "confidence": "high",
+    "notes": "Point de non-retour lié à un choix : tuer Kyle supprime définitivement le Hulk (Game8)."
+  },
+  {
+    "id": "vanessas-growler",
+    "name": "Vanessa's Growler (Pfister Growler)",
+    "name_fr": "Growler de Vanessa",
+    "category": "vehicle",
+    "subcategory": "standout / sports car",
+    "character": "both",
+    "chapter_from": 3,
+    "missable": true,
+    "missable_after": "The Cartel Heist",
+    "missable_chapter": 3,
+    "value_usd": 20500,
+    "value_kind": "sell_value",
+    "location": {
+      "region": "Vice City",
+      "area": "Del Rio Boulevard Garage, La Perle (près d'Auntie's Place / Aline's Thrift Store)",
+      "description": "Garage marqué d'un nœud dessiné à côté de la porte.",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [],
+    "steps": [
+      "Dans l'appartement de Boobie à Bayside, trouver les 3 indices : 'Muffins' (photo-souvenir sur la console du couloir), 'Queen' (dessin sur le bloc-notes de la coiffeuse), '15' (au dos du bloc-notes).",
+      "Déverrouiller l'ordinateur portable de Vanessa (chambre) avec ces indices.",
+      "Ouvrir WhatUp, conversation avec le contact 'Unknown' : cadeau près d'Auntie's Place à La Perle, code de garage 92665.",
+      "Aller à La Perle (Aline's Thrift Store), traverser le parking du motel voisin, dépasser Auntie's Place (fermé) jusqu'au garage avec un nœud dessiné à côté de la porte.",
+      "Entrer le code 92665 pour ouvrir le Del Rio Boulevard Garage.",
+      "Sortir la Pfister Growler rose du garage pour l'enregistrer gratuitement."
+    ],
+    "rewards": [
+      "Pfister Growler rose de Vanessa (véhicule Standout / Girlypop)",
+      "Garage gratuit Del Rio Boulevard"
+    ],
+    "images": [
+      {
+        "url": "https://static.beebom.com/wp-content/uploads/2026/11/Vanessas-Growler-GTA-6-Chapter-3-missable-clue-1.jpg?w=1024&quality=75",
+        "caption": "Indice 1 : photo-souvenir (Muffins)",
+        "source": "https://beebom.com/gta-6-chapter-3-missables-items/"
+      },
+      {
+        "url": "https://static.beebom.com/wp-content/uploads/2026/11/Vanessas-Growler-GTA-6-Chapter-3-missable-clue-2.jpg?w=1024&quality=75",
+        "caption": "Indice 2 : bloc-notes sur la coiffeuse (Queen)",
+        "source": "https://beebom.com/gta-6-chapter-3-missables-items/"
+      },
+      {
+        "url": "https://static.beebom.com/wp-content/uploads/2026/11/Vanessas-Growler-GTA-6-Chapter-3-missable-clue-3.jpg?w=1024&quality=75",
+        "caption": "Ordinateur portable de Vanessa",
+        "source": "https://beebom.com/gta-6-chapter-3-missables-items/"
+      },
+      {
+        "url": "https://static.beebom.com/wp-content/uploads/2026/11/Del-Rio-Boulevard-Garage-GTA-6.jpg?w=1024&quality=75",
+        "caption": "Del Rio Boulevard Garage",
+        "source": "https://beebom.com/gta-6-chapter-3-missables-items/"
+      },
+      {
+        "url": "https://static.beebom.com/wp-content/uploads/2026/11/pink-Pfister-GTA-6.jpg?w=1024&quality=75",
+        "caption": "Pfister Growler rose de Vanessa",
+        "source": "https://beebom.com/gta-6-chapter-3-missables-items/"
+      }
+    ],
+    "sources": [
+      "https://game8.co/games/GTA-6/archives/638531",
+      "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+      "https://beebom.com/gta-6-chapter-3-missables-items/",
+      "https://playday.one/2026/11/26/gta-6-chapter-3-things-not-to-miss/"
+    ],
+    "confidence": "high",
+    "notes": "Échéance : 'avant The Cartel Heist' (ComicBook, Beebom, Playday) ; Game8 situe la perte au moment où l'on quitte l'appartement dans Ocean Beach (1re mission du chapitre 4). Valeur : Game8 = revente 20 500 $, enregistrement 29 450 $ ; Beebom/Playday = environ 22 660 $ (et enregistrement gratuit en sortant la voiture). Game8 : au chapitre 5, on peut de nouveau voler des voitures à cet endroit."
+  },
+  {
+    "id": "del-rio-boulevard-garage",
+    "name": "Del Rio Boulevard Garage",
+    "name_fr": "Garage Del Rio Boulevard",
+    "category": "property",
+    "subcategory": "garage",
+    "character": "both",
+    "chapter_from": 3,
+    "missable": true,
+    "missable_after": "The Cartel Heist",
+    "missable_chapter": 3,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice City",
+      "area": "La Perle, près d'Auntie's Place",
+      "description": "Garage avec un nœud dessiné à côté de la porte, code 92665.",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [],
+    "steps": [
+      "Dans l'appartement de Boobie à Bayside, trouver les 3 indices : 'Muffins' (photo-souvenir sur la console du couloir), 'Queen' (dessin sur le bloc-notes de la coiffeuse), '15' (au dos du bloc-notes).",
+      "Déverrouiller l'ordinateur portable de Vanessa (chambre) avec ces indices.",
+      "Ouvrir WhatUp, conversation avec le contact 'Unknown' : cadeau près d'Auntie's Place à La Perle, code de garage 92665.",
+      "Aller à La Perle (Aline's Thrift Store), traverser le parking du motel voisin, dépasser Auntie's Place (fermé) jusqu'au garage avec un nœud dessiné à côté de la porte.",
+      "Entrer le code 92665 pour ouvrir le Del Rio Boulevard Garage."
+    ],
+    "rewards": [
+      "Garage gratuit"
+    ],
+    "images": [
+      {
+        "url": "https://static.beebom.com/wp-content/uploads/2026/11/Del-Rio-Boulevard-Garage-GTA-6.jpg?w=1024&quality=75",
+        "caption": "Del Rio Boulevard Garage",
+        "source": "https://beebom.com/gta-6-chapter-3-missables-items/"
+      }
+    ],
+    "sources": [
+      "https://game8.co/games/GTA-6/archives/638531",
+      "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+      "https://beebom.com/gta-6-chapter-3-missables-items/",
+      "https://playday.one/2026/11/26/gta-6-chapter-3-things-not-to-miss/"
+    ],
+    "confidence": "high",
+    "notes": "Même énigme que la Growler de Vanessa. Game8 : la perte intervient en quittant l'appartement de Boobie dans Ocean Beach (chap. 4) ; autres sources : avant The Cartel Heist."
+  },
+  {
+    "id": "boobie-bayside-apartment",
+    "name": "Boobie's Bayside Apartment (Chapter 3 Safehouse)",
+    "name_fr": "Appartement de Boobie à Bayside",
+    "category": "property",
+    "subcategory": "safehouse",
+    "character": "both",
+    "chapter_from": 3,
+    "missable": true,
+    "missable_after": "Ocean Beach",
+    "missable_chapter": 4,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice City",
+      "area": "Bayside",
+      "description": null,
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [],
+    "steps": [
+      "Avant de quitter l'appartement : résoudre l'énigme de l'ordinateur (garage + Growler) et ramasser les deux magazines."
+    ],
+    "rewards": [
+      "Planque du chapitre 3"
+    ],
+    "images": [],
+    "sources": [
+      "https://game8.co/games/GTA-6/archives/638531",
+      "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+      "https://beebom.com/gta-6-chapter-3-missables-items/"
+    ],
+    "confidence": "high",
+    "notes": "Game8 : perte définitive quand on décide de quitter l'appartement dans Ocean Beach (1re mission du chapitre 4), remplacé par le Y Hotel. ComicBook/Beebom : perte à la fin de The Cartel Heist (chapitre 3)."
+  },
+  {
+    "id": "magazine-passion-bc",
+    "name": "Passion B.C.",
+    "name_fr": "Magazine de l'appartement de Bayside",
+    "category": "collectible",
+    "subcategory": "magazine",
+    "character": "both",
+    "chapter_from": 3,
+    "missable": true,
+    "missable_after": "The Cartel Heist",
+    "missable_chapter": 3,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice City",
+      "area": "Appartement de Boobie, Bayside",
+      "description": "À côté de la baignoire, salle de bain",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [],
+    "steps": [
+      "Avant The Cartel Heist, ramasser le magazine à l'emplacement indiqué."
+    ],
+    "rewards": [
+      "Collectible de lecture"
+    ],
+    "images": [],
+    "sources": [
+      "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+      "https://beebom.com/gta-6-chapter-3-missables-items/",
+      "https://playday.one/2026/11/26/gta-6-chapter-3-things-not-to-miss/"
+    ],
+    "confidence": "high",
+    "notes": "Exclusif à l'appartement de Bayside (Beebom). Beebom précise que rater ces objets n'empêche pas le 100 %."
+  },
+  {
+    "id": "magazine-two-pricks-in-the-bush",
+    "name": "Two Pricks in the Bush",
+    "name_fr": "Magazine de l'appartement de Bayside",
+    "category": "collectible",
+    "subcategory": "magazine",
+    "character": "both",
+    "chapter_from": 3,
+    "missable": true,
+    "missable_after": "The Cartel Heist",
+    "missable_chapter": 3,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice City",
+      "area": "Appartement de Boobie, Bayside",
+      "description": "Table devant la télévision, salon",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [],
+    "steps": [
+      "Avant The Cartel Heist, ramasser le magazine à l'emplacement indiqué."
+    ],
+    "rewards": [
+      "Collectible de lecture"
+    ],
+    "images": [],
+    "sources": [
+      "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+      "https://beebom.com/gta-6-chapter-3-missables-items/",
+      "https://playday.one/2026/11/26/gta-6-chapter-3-things-not-to-miss/"
+    ],
+    "confidence": "high",
+    "notes": "Exclusif à l'appartement de Bayside (Beebom). Beebom précise que rater ces objets n'empêche pas le 100 %."
+  },
+  {
+    "id": "montys-1992-pistol",
+    "name": "Monty's 1992 Pistol",
+    "name_fr": "Pistolet 1992 de Monty",
+    "category": "weapon",
+    "subcategory": "unique-pistol",
+    "character": "Lucia",
+    "chapter_from": 3,
+    "missable": true,
+    "missable_after": "The Missing Link",
+    "missable_chapter": 3,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice City",
+      "area": "Sloppy Molly's, Watson Bay (salle photo)",
+      "description": null,
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [
+      "Mission The Missing Link en cours"
+    ],
+    "steps": [
+      "Pendant The Missing Link, après avoir photographié le cartel et mis Monty K.O., la fusillade commence.",
+      "Éliminer le premier ennemi puis revenir immédiatement dans la salle photo.",
+      "Ramasser le 1992 Pistol de Monty au sol avant de continuer."
+    ],
+    "rewards": [
+      "Arme unique Monty's 1992 Pistol"
+    ],
+    "images": [],
+    "sources": [
+      "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+      "https://beebom.com/gta-6-chapter-3-missables-items/",
+      "https://playday.one/2026/11/26/gta-6-chapter-3-things-not-to-miss/"
+    ],
+    "confidence": "high",
+    "notes": "Perdu si l'on quitte la salle photo sans le prendre. Beebom : pendant l'interrogatoire au bassin d'alligators (Jason), ne pas descendre Monty jusqu'à l'eau pour le bonus Professional."
+  },
+  {
+    "id": "gils-kalinga-50",
+    "name": "Gil's Kalinga .50",
+    "name_fr": "Kalinga .50 de Gil",
+    "category": "weapon",
+    "subcategory": "unique-pistol",
+    "character": "Lucia",
+    "chapter_from": 3,
+    "missable": true,
+    "missable_after": "Safe Word",
+    "missable_chapter": 3,
+    "value_usd": 1500,
+    "value_kind": "reward",
+    "location": {
+      "region": "Vice City",
+      "area": "Complexe de Raul (entraînement au perçage de coffre)",
+      "description": null,
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [
+      "Mission Safe Word en cours"
+    ],
+    "steps": [
+      "Pendant Safe Word, ne pas quitter l'entraînement au perçage de coffre.",
+      "Percer le coffre, guider le câble dans le mécanisme, puis maintenir la porte ouverte.",
+      "Ramasser le Kalinga .50 de Gil et 1 500 $."
+    ],
+    "rewards": [
+      "Arme unique Gil's Kalinga .50",
+      "1 500 $"
+    ],
+    "images": [],
+    "sources": [
+      "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+      "https://beebom.com/gta-6-chapter-3-missables-items/",
+      "https://playday.one/2026/11/26/gta-6-chapter-3-things-not-to-miss/"
+    ],
+    "confidence": "high",
+    "notes": "Quitter l'entraînement avant d'ouvrir le coffre fait rater l'arme et l'argent."
+  },
+  {
+    "id": "race-against-yago",
+    "name": "Race Against Yago",
+    "name_fr": "Course contre Yago",
+    "category": "side-mission",
+    "subcategory": "stranger-mission (Yago)",
+    "character": "Jason",
+    "chapter_from": 3,
+    "missable": true,
+    "missable_after": "The Cartel Heist",
+    "missable_chapter": 3,
+    "value_usd": 3800,
+    "value_kind": "reward",
+    "location": {
+      "region": "Vice City",
+      "area": "Marqueur sablier sur la carte de Vice City",
+      "description": "La quête de Yago démarre après Dealer's Choice ; première course à Salton (Playday).",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [
+      "Join a Street Race terminée",
+      "Bumper to Bumper terminée"
+    ],
+    "steps": [
+      "Faire Join a Street Race puis Bumper to Bumper avec Jason.",
+      "Quelques jours in-game plus tard, surveiller l'icône sablier 'Race Against Yago' sur la carte.",
+      "S'y rendre rapidement en tant que Jason et gagner la course."
+    ],
+    "rewards": [
+      "3 800 $",
+      "Débloque Brother to Brother (dernière mission de Yago)",
+      "Selon GameSpot, la quête de Yago se termine par une voiture offerte"
+    ],
+    "images": [
+      {
+        "url": "https://static.beebom.com/wp-content/uploads/2026/11/GTA-6-Race-Against-Yago-location.jpg?w=1024",
+        "caption": "Emplacement de Race Against Yago",
+        "source": "https://beebom.com/gta-6-chapter-3-missables-items/"
+      }
+    ],
+    "sources": [
+      "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+      "https://timesaver.gg/blog/gta-6-missions",
+      "https://www.videogameschronicle.com/guide/gta-6-chapter-3-mission-list/",
+      "https://beebom.com/gta-6-chapter-3-missables-items/",
+      "https://playday.one/2026/11/26/gta-6-chapter-3-things-not-to-miss/",
+      "https://www.gamespot.com/articles/all-missable-missions-in-gta-6-and-how-to-start-them/",
+      "https://www.reddit.com/r/Trophies/comments/1xzgwa7/grand_theft_auto_vi_platinum_breakdown_long_not/"
+    ],
+    "confidence": "high",
+    "notes": "Mission chronométrée (sablier) : elle peut disparaître si on attend trop, bien avant The Cartel Heist. La rater peut empêcher de finir la quête de Yago (progression Strangers & Freaks selon Beebom). Timesaver/GTABase : ne bloque ni trophée ni 100 % (contradiction avec Beebom sur l'impact Strangers & Freaks)."
+  },
+  {
+    "id": "dubious-provenance-parts-2-3",
+    "name": "Dubious Provenance (Parts 2 & 3)",
+    "name_fr": "Provenance douteuse (parties 2 et 3)",
+    "category": "side-mission",
+    "subcategory": "questline (Halifax)",
+    "character": "unknown",
+    "chapter_from": 3,
+    "missable": true,
+    "missable_after": "The Cartel Heist",
+    "missable_chapter": 3,
+    "value_usd": 2500,
+    "value_kind": "reward",
+    "location": {
+      "region": "Vice City",
+      "area": "Evelyn Andrews Antiques, Capri",
+      "description": null,
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [],
+    "steps": [
+      "Partie 1 : rencontrer Halifax. Accepter son offre (il donne sa montre en caution) ou refuser.",
+      "Si refus : appeler Halifax plus tard, impérativement avant la fin du chapitre 3.",
+      "Partie 2 : faire confiance à Halifax au motel pour débloquer la partie 3.",
+      "Partie 3 : conteneur de stockage avec environ 2 500 $ en liquide et bijoux, et une Vapid '32 Hustler."
+    ],
+    "rewards": [
+      "~2 500 $ en liquide et bijoux",
+      "Vapid '32 Hustler",
+      "Montre de Halifax (si offre acceptée)"
+    ],
+    "images": [
+      {
+        "url": "https://static.beebom.com/wp-content/uploads/2026/11/GTA-6-Dubious-Provenance-Halifax.jpg?w=1024",
+        "caption": "Halifax",
+        "source": "https://beebom.com/gta-6-chapter-3-missables-items/"
+      }
+    ],
+    "sources": [
+      "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+      "https://beebom.com/gta-6-chapter-3-missables-items/",
+      "https://playday.one/2026/11/26/gta-6-chapter-3-things-not-to-miss/"
+    ],
+    "confidence": "high",
+    "notes": "Game8, VGC et Timesaver listent 'Dubious Provenance' parmi les missions principales du chapitre 3 ; ce sont les parties 2 et 3 qui sont manquables. Beebom conseille d'épargner Halifax (même butin, sans impact sur le Criminal Profile)."
+  },
+  {
+    "id": "vapid-32-hustler",
+    "name": "Vapid '32 Hustler",
+    "name_fr": "Vapid '32 Hustler",
+    "category": "vehicle",
+    "subcategory": "classic",
+    "character": "unknown",
+    "chapter_from": 3,
+    "missable": true,
+    "missable_after": "The Cartel Heist",
+    "missable_chapter": 3,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice City",
+      "area": "Conteneur de stockage (Dubious Provenance partie 3)",
+      "description": null,
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [],
+    "steps": [
+      "Débloquer et terminer Dubious Provenance partie 3 avant la fin du chapitre 3.",
+      "Récupérer la '32 Hustler dans le conteneur (à garder ou vendre)."
+    ],
+    "rewards": [
+      "Vapid '32 Hustler"
+    ],
+    "images": [],
+    "sources": [
+      "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+      "https://beebom.com/gta-6-chapter-3-missables-items/"
+    ],
+    "confidence": "medium",
+    "notes": "Dépend des parties 2 et 3 de Dubious Provenance."
+  },
+  {
+    "id": "boobies-bricks",
+    "name": "Boobie's Bricks",
+    "name_fr": "Les briques de Boobie",
+    "category": "other",
+    "subcategory": "bonus de mission",
+    "character": "unknown",
+    "chapter_from": 3,
+    "missable": true,
+    "missable_after": "Bricked Up",
+    "missable_chapter": 3,
+    "value_usd": 3500,
+    "value_kind": "reward",
+    "location": {
+      "region": "Vice City",
+      "area": "Première pièce de l'appartement (mission Bricked Up)",
+      "description": "Sac rouge au bout de la table.",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [
+      "Mission Bricked Up en cours"
+    ],
+    "steps": [
+      "Pendant Bricked Up, avant de quitter la première pièce, ramasser le sac rouge de drogue au bout de la table."
+    ],
+    "rewards": [
+      "3 500 $",
+      "Contribue au bonus Professional"
+    ],
+    "images": [
+      {
+        "url": "https://static.beebom.com/wp-content/uploads/2026/11/GTA-6-Bricked-Up-red-bag.jpg?w=1024",
+        "caption": "Sac rouge de Bricked Up",
+        "source": "https://beebom.com/gta-6-chapter-3-missables-items/"
+      }
+    ],
+    "sources": [
+      "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+      "https://beebom.com/gta-6-chapter-3-missables-items/",
+      "https://playday.one/2026/11/26/gta-6-chapter-3-things-not-to-miss/"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "y-hotel-driveway-cars",
+    "name": "Y Hotel Driveway Cars",
+    "name_fr": "Voitures de l'allée du Y Hotel",
+    "category": "vehicle",
+    "subcategory": "high-end loot",
+    "character": "unknown",
+    "chapter_from": 3,
+    "missable": true,
+    "missable_after": "Ocean Beach",
+    "missable_chapter": 4,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice City",
+      "area": "Y Hotel, Vice Beach (allée d'entrée)",
+      "description": null,
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [],
+    "steps": [
+      "Avant de s'installer au Y Hotel (chapitre 4), voler les voitures haut de gamme garées devant l'entrée.",
+      "Les enregistrer ou les vendre (certaines sont sur la Wish List de Randy)."
+    ],
+    "rewards": [
+      "Voitures revendables plus de 10 000 $ (Beebom)"
+    ],
+    "images": [
+      {
+        "url": "https://static.beebom.com/wp-content/uploads/2026/11/Y-Hotel-Driveway-Cars-GTA-6.jpg?w=1024",
+        "caption": "Allée du Y Hotel",
+        "source": "https://beebom.com/gta-6-chapter-3-missables-items/"
+      }
+    ],
+    "sources": [
+      "https://beebom.com/gta-6-chapter-3-missables-items/",
+      "https://playday.one/2026/11/26/gta-6-chapter-3-things-not-to-miss/"
+    ],
+    "confidence": "medium",
+    "notes": "Beebom : accès perdu une fois installé au Y Hotel. Playday : la sélection de véhicules change quand le duo emménage au chapitre 4 (pas forcément une perte totale)."
+  },
+  {
+    "id": "club-dwnfly-performance",
+    "name": "Dwnfly Club Performance",
+    "name_fr": "Concert de Dwnfly au club",
+    "category": "activity",
+    "subcategory": "in-mission interaction",
+    "character": "unknown",
+    "chapter_from": 3,
+    "missable": true,
+    "missable_after": null,
+    "missable_chapter": 3,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice City",
+      "area": "Club (séquence avant la rencontre avec Dimez)",
+      "description": null,
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [],
+    "steps": [
+      "Pendant la séquence du club, avant d'aller retrouver Dimez sur le parking, monter le bouton des basses sur la piste."
+    ],
+    "rewards": [
+      "Performance rap de Dwnfly"
+    ],
+    "images": [],
+    "sources": [
+      "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+      "https://beebom.com/gta-6-chapter-3-missables-items/"
+    ],
+    "confidence": "high",
+    "notes": "Disponible uniquement avant de rencontrer Dimez ; aucune source ne nomme la mission correspondante."
+  },
+  {
+    "id": "club-vip-conversation",
+    "name": "Boobie VIP Booth Conversation",
+    "name_fr": "Conversation VIP de Boobie",
+    "category": "activity",
+    "subcategory": "in-mission interaction",
+    "character": "unknown",
+    "chapter_from": 3,
+    "missable": true,
+    "missable_after": null,
+    "missable_chapter": 3,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice City",
+      "area": "Club, box VIP du rez-de-chaussée",
+      "description": null,
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [],
+    "steps": [
+      "Avant de quitter le club (avant de rencontrer Dimez), aller au box VIP du rez-de-chaussée pour écouter Boobie et un producteur."
+    ],
+    "rewards": [
+      "Dialogue optionnel"
+    ],
+    "images": [],
+    "sources": [
+      "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+      "https://beebom.com/gta-6-chapter-3-missables-items/"
+    ],
+    "confidence": "high",
+    "notes": "Aucune source ne nomme la mission correspondante."
+  },
+  {
+    "id": "bad-driver",
+    "name": "Bad Driver!",
+    "name_fr": "Mauvais conducteur !",
+    "category": "side-mission",
+    "subcategory": "phone-call (Andrea)",
+    "character": "both",
+    "chapter_from": 4,
+    "missable": true,
+    "missable_after": "Power Play",
+    "missable_chapter": 4,
+    "value_usd": 20000,
+    "value_kind": "reward",
+    "location": {
+      "region": "Vice City",
+      "area": "Bar de Millport",
+      "description": "Felipe, le chauffeur qui a abandonné l'équipe pendant The Cartel Heist.",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [
+      "Party Hard terminée"
+    ],
+    "steps": [
+      "Après Party Hard, attendre le contact d'Andrea au sujet de Felipe.",
+      "Aller au bar de Millport (Jason ou Lucia).",
+      "Choisir : tuer Felipe (20 000 $) ou continuer à l'interroger jusqu'à l'option de l'épargner (il offrira sa voiture via Collect Felipe's Gift).",
+      "Faire une sauvegarde avant la confrontation pour voir les deux issues."
+    ],
+    "rewards": [
+      "Tuer : 20 000 $",
+      "Épargner : mission Collect Felipe's Gift (sa voiture)"
+    ],
+    "images": [],
+    "sources": [
+      "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+      "https://playday.one/2026/11/26/gta-6-chapter-4-things-not-to-miss/",
+      "https://www.vice.com/en/article/gta-6-chapter-4-length-missions-missables/",
+      "https://www.powerpyx.com/gta-6-bad-driver-find-felipe-walkthrough/",
+      "https://www.radiotimes.com/technology/gaming/gta-6-bad-driver-choice-kill-spare-felipe/"
+    ],
+    "confidence": "high",
+    "notes": "Doit être terminée avant de lancer Power Play. Radio Times attribue la prime à 'Amanda' au lieu d'Andrea (probable erreur)."
+  },
+  {
+    "id": "felipes-80-impaler",
+    "name": "Felipe's '80 Impaler (Collect Felipe's Gift)",
+    "name_fr": "Impaler '80 de Felipe",
+    "category": "vehicle",
+    "subcategory": "muscle car (Declasse)",
+    "character": "both",
+    "chapter_from": 4,
+    "missable": true,
+    "missable_after": "Power Play",
+    "missable_chapter": 4,
+    "value_usd": 2450,
+    "value_kind": "sell_value",
+    "location": {
+      "region": "Vice City",
+      "area": "Près d'une chapelle à Millport",
+      "description": "Collect Felipe's Gift apparaît dans la catégorie Exploration de la carte (Metaforge).",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [],
+    "steps": [
+      "Faire Bad Driver! avant Power Play et épargner Felipe.",
+      "Attendre son message, puis lancer Collect Felipe's Gift.",
+      "Récupérer la Declasse '80 Impaler."
+    ],
+    "rewards": [
+      "Declasse '80 Impaler (sans traceur, revente 2 450 $)"
+    ],
+    "images": [],
+    "sources": [
+      "https://rarethief.com/gta-vi-bad-driver-walkthrough/",
+      "https://metaforge.app/gta-6/gta-6-bad-driver-find-felipe-walkthrough",
+      "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+      "https://playday.one/2026/11/26/gta-6-chapter-4-things-not-to-miss/",
+      "https://www.vice.com/en/article/gta-6-chapter-4-length-missions-missables/"
+    ],
+    "confidence": "medium",
+    "notes": "Modèle et valeur selon RareThief uniquement ; emplacement selon l'extrait Metaforge. Manquée si Felipe est tué ou si Bad Driver! n'est pas faite avant Power Play."
+  },
+  {
+    "id": "this-is-a-free-call-from",
+    "name": "This Is a Free Call From... (Pick Up Shayna)",
+    "name_fr": "Appel en PCV de... (Récupérer Shayna)",
+    "category": "side-mission",
+    "subcategory": "phone-call (Shayna)",
+    "character": "Lucia",
+    "chapter_from": 4,
+    "missable": true,
+    "missable_after": "Sunset",
+    "missable_chapter": 4,
+    "value_usd": 6500,
+    "value_kind": "reward",
+    "location": {
+      "region": "Vice-Dale County",
+      "area": "Hamlet (déclenchement) → prison → maison de Raph à Southside",
+      "description": null,
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [
+      "Lawyer Up terminée"
+    ],
+    "steps": [
+      "Après Lawyer Up, passer en Lucia près de Hamlet pour recevoir le message de Shayna (amie de prison).",
+      "Dès que le marqueur sablier 'Pick Up Shayna' apparaît, aller à la prison la chercher.",
+      "La raccompagner chez son copain Raph à Southside ; fouiller la maison (~1 500 $ d'objets).",
+      "Choisir : laisser Shayna tirer ou la raisonner ; face aux membres de gang, négocier (~1 200 $ de drogue) ou les abattre.",
+      "Partager le sac avec Shayna (moitié = ~5 000 $), puis quitter vite la zone."
+    ],
+    "rewards": [
+      "Jusqu'à ~6 500 $ d'objets à revendre (PowerPyx)"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.powerpyx.com/gta-6-this-is-a-free-call-from-pick-up-shayna-walkthrough/",
+      "https://www.vice.com/en/article/gta-6-chapter-4-length-missions-missables/",
+      "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+      "https://www.videogameschronicle.com/guide/gta-6-chapter-4-mission-list-every-mission-in-order-point-of-no-return/",
+      "https://playday.one/2026/11/26/gta-6-chapter-4-things-not-to-miss/",
+      "https://www.gtabase.com/gta-6/strangers/this-is-a-free-call-from",
+      "https://timesaver.gg/blog/gta-6-missions"
+    ],
+    "confidence": "high",
+    "notes": "Mission chronométrée : peut expirer bien avant Sunset. Chapitre contradictoire : chapitre 4 selon PowerPyx, Vice, ComicBook, VGC, Playday ; chapitre 3 selon Timesaver (citant GTABase). Ne bloque pas le 100 % (GTABase, Vice)."
+  },
+  {
+    "id": "franciscos-lmg-6",
+    "name": "Francisco's LMG-6",
+    "name_fr": "LMG-6 de Francisco",
+    "category": "weapon",
+    "subcategory": "unique-lmg",
+    "character": "Jason",
+    "chapter_from": 4,
+    "missable": true,
+    "missable_after": "VCIA Takedown",
+    "missable_chapter": 4,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice City",
+      "area": "Aéroport international de Vice City (VCIA), fusillade finale au sol",
+      "description": null,
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [
+      "Mission VCIA Takedown en cours"
+    ],
+    "steps": [
+      "Pendant VCIA Takedown, quand le jeu repasse sur Jason pour défendre Andrea qui charge les sacs, chercher l'arme au sol.",
+      "La ramasser avant de monter dans le van."
+    ],
+    "rewards": [
+      "Arme unique Francisco's LMG-6"
+    ],
+    "images": [],
+    "sources": [
+      "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+      "https://www.vice.com/en/article/gta-6-chapter-4-length-missions-missables/"
+    ],
+    "confidence": "high",
+    "notes": "Ne peut pas être récupérée après coup."
+  },
+  {
+    "id": "pilot-petes-kz-59",
+    "name": "Pilot Pete's KZ-59",
+    "name_fr": "KZ-59 de Pilot Pete",
+    "category": "weapon",
+    "subcategory": "unique-rifle",
+    "character": "unknown",
+    "chapter_from": 4,
+    "missable": true,
+    "missable_after": "Passing the Torch",
+    "missable_chapter": 4,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": null,
+      "area": "Sundown Private Airfield, arrière-salle du hangar",
+      "description": null,
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [],
+    "steps": [
+      "Pendant Passing the Torch, fouiller l'arrière-salle du hangar de Sundown Private Airfield.",
+      "Ramasser le KZ-59 avant de quitter la zone de mission."
+    ],
+    "rewards": [
+      "Arme unique Pilot Pete's KZ-59 (fusil)"
+    ],
+    "images": [],
+    "sources": [
+      "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
+    ],
+    "confidence": "low",
+    "notes": "Source unique (ComicBook). 'Passing the Torch' n'apparaît dans aucune des listes de missions principales consultées (Game8, VGC, Timesaver, Vice)."
+  },
+  {
+    "id": "pilot-pete-the-last-mile",
+    "name": "The Last Mile (Pilot Pete deliveries)",
+    "name_fr": "Livraisons de Pilot Pete",
+    "category": "side-mission",
+    "subcategory": "stranger-mission (Pilot Pete)",
+    "character": "Jason",
+    "chapter_from": 4,
+    "missable": true,
+    "missable_after": null,
+    "missable_chapter": 4,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": null,
+      "area": "Divers aérodromes et aéroports de Leonida",
+      "description": null,
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [],
+    "steps": [
+      "Après sa mission principale, Pete envoie un SMS à Jason pour des livraisons aériennes.",
+      "Faire les missions The Last Mile (Backseat Pilot, Hostile Takeover, Stormy Weather, Over and Out) avant leurs échéances."
+    ],
+    "rewards": [
+      "Paiements supplémentaires"
+    ],
+    "images": [],
+    "sources": [
+      "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+      "https://www.gamespot.com/articles/all-missable-missions-in-gta-6-and-how-to-start-them/",
+      "https://game8.co/games/GTA-6/archives/638531"
+    ],
+    "confidence": "low",
+    "notes": "ComicBook indique que ces missions ont des échéances ; aucune source ne précise la mission qui les rend indisponibles. Noms des missions selon Game8."
+  },
+  {
+    "id": "kordell-three-plate-club",
+    "name": "Three Plate Club (Kordell's gym area, Ajax Gym)",
+    "name_fr": "Espace Three Plate Club de Kordell",
+    "category": "other",
+    "subcategory": "gym-area",
+    "character": "unknown",
+    "chapter_from": 4,
+    "missable": true,
+    "missable_after": "VCIA Takedown",
+    "missable_chapter": 4,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice City",
+      "area": "Ajax Gym",
+      "description": null,
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [],
+    "steps": [
+      "Profiter de l'espace de Kordell (Three Plate Club) à l'Ajax Gym avant de lancer VCIA Takedown."
+    ],
+    "rewards": [],
+    "images": [],
+    "sources": [
+      "https://game8.co/games/GTA-6/archives/638531"
+    ],
+    "confidence": "medium",
+    "notes": "Source unique (Game8)."
+  },
+  {
+    "id": "y-hotel-safehouse",
+    "name": "Y Hotel (Chapter 4 Safehouse)",
+    "name_fr": "Planque du Y Hotel",
+    "category": "property",
+    "subcategory": "safehouse",
+    "character": "both",
+    "chapter_from": 4,
+    "missable": true,
+    "missable_after": "Sunset",
+    "missable_chapter": 4,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice City",
+      "area": "Y Hotel, Vice Beach",
+      "description": null,
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [],
+    "steps": [
+      "Terminer toutes les activités souhaitées avant de récupérer le message à la réception du Y Hotel (Sunset)."
+    ],
+    "rewards": [
+      "Planque du chapitre 4"
+    ],
+    "images": [],
+    "sources": [
+      "https://game8.co/games/GTA-6/archives/638531",
+      "https://playday.one/2026/11/26/gta-6-chapter-4-things-not-to-miss/",
+      "https://www.vice.com/en/article/gta-6-chapter-4-length-missions-missables/"
+    ],
+    "confidence": "medium",
+    "notes": "Game8 : la planque du chapitre 4 est perdue avec Sunset."
+  },
+  {
+    "id": "relationship-and-ending-state",
+    "name": "Relationship Level & Ending Conditions",
+    "name_fr": "Niveau de relation et conditions de fin",
+    "category": "other",
+    "subcategory": "ending",
+    "character": "both",
+    "chapter_from": 5,
+    "missable": true,
+    "missable_after": "Protective Custody",
+    "missable_chapter": 5,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice City",
+      "area": "Bureau d'Abe (objectif Meet Abe)",
+      "description": null,
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [],
+    "steps": [
+      "Avant de confirmer Meet Abe : vérifier le niveau de relation Jason/Lucia et les deux Criminal Profiles.",
+      "Mettre de côté les 150 000 $ des honoraires d'Abe (Playday).",
+      "Transférer l'argent disponible dans Family Savings (une fin requiert 2 000 000 $ selon ComicBook/Playday ; l'argent hors Family Savings peut être perdu pendant la séquence finale selon Playday).",
+      "Faire une sauvegarde manuelle séparée avant Protective Custody, et une autre avant The End of the Road."
+    ],
+    "rewards": [
+      "Accès aux différentes fins"
+    ],
+    "images": [],
+    "sources": [
+      "https://game8.co/games/GTA-6/archives/638531",
+      "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+      "https://playday.one/2026/11/27/gta-6-chapter-5-things-not-to-miss/",
+      "https://www.videogameschronicle.com/guide/gta-6-chapter-5-mission-list-every-mission-in-order-point-of-no-return/"
+    ],
+    "confidence": "medium",
+    "notes": "Game8 : après la fin, on revient juste avant Meet Abe mais le niveau de relation est verrouillé à sa valeur lors du premier Meet Abe. Aucune mission/objet manquable propre au chapitre 5 n'est confirmé (ComicBook, Playday)."
+  }
+]

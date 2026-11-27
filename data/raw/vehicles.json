@@ -1,0 +1,2506 @@
+[
+  {
+    "id": "vanessas-growler",
+    "name": "Vanessa's Growler",
+    "name_fr": "Growler rose de Vanessa (standout Girlypop) + garage gratuit",
+    "category": "vehicle",
+    "subcategory": "unique (Girlypop, sport)",
+    "character": "both",
+    "chapter_from": 3,
+    "missable": true,
+    "missable_after": "Ocean Beach (« Move out of the Apartment »)",
+    "missable_chapter": 4,
+    "value_usd": 29450,
+    "value_kind": "price",
+    "location": {
+      "region": "Vice City",
+      "area": "Del Rio Boulevard Garage, La Perle (game8) / « lockup » de Rockridge (gtabase)",
+      "description": "Dans le Del Rio Boulevard Garage, débloqué en résolvant l'énigme du mot de passe du laptop et du code « Auntie's Place » dans l'appartement de Boobie (Bayside) au chapitre 3.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-112"
+    },
+    "prerequisites": [
+      "Être au chapitre 3 (appartement de Boobie à Bayside)",
+      "Résoudre l'énigme Laptop Password / Auntie's Place Code"
+    ],
+    "steps": [
+      "Au chapitre 3, trouver le mot de passe du laptop de l'appartement de Boobie et le code d'Auntie's Place.",
+      "Se rendre au Del Rio Boulevard Garage (La Perle) qui devient gratuit.",
+      "Sortir le Growler du garage : il est automatiquement enregistré gratuitement.",
+      "Le faire AVANT de quitter l'appartement dans la première mission du chapitre 4 (Ocean Beach)."
+    ],
+    "rewards": [
+      "Vanessa's Growler (standout unique)",
+      "Del Rio Boulevard Garage gratuit"
+    ],
+    "images": [
+      {
+        "url": "https://img.game8.co/l38a86kmqgt8n9g84800ytl18022",
+        "caption": "Vanessa's Growler",
+        "source": "https://game8.co/games/GTA-6/archives/639794"
+      },
+      {
+        "url": "https://img.game8.co/reizegaa9zoh9llnaw37wbi24ydj",
+        "caption": "Vue carte du garage",
+        "source": "https://game8.co/games/GTA-6/archives/639794"
+      },
+      {
+        "url": "https://img.game8.co/hbkz7f0e7qr4k5kbnx8hjrc4xtju",
+        "caption": "Vue en jeu du garage",
+        "source": "https://game8.co/games/GTA-6/archives/639794"
+      },
+      {
+        "url": "https://img.game8.co/bccwt9l88x3wdbnfxwio4qwf4bn6",
+        "caption": "Del Rio Boulevard Garage",
+        "source": "https://game8.co/games/GTA-6/archives/639794"
+      },
+      {
+        "url": "https://www.gtabase.com/images/gta-6/maps/spots/gta-6-pfister-vanessas-growler-standout-vehicle-location-map.webp",
+        "caption": "Carte de localisation gtabase : Vanessa's Growler",
+        "source": "https://www.gtabase.com/gta-6/vehicles/vanessas-growler"
+      },
+      {
+        "url": "https://www.gtabase.com/images/gta-6/vehicles/standouts/vanessas-growler.jpg",
+        "caption": "Photo du véhicule : Vanessa's Growler",
+        "source": "https://www.gtabase.com/gta-6/vehicles/vanessas-growler"
+      }
+    ],
+    "sources": [
+      "https://game8.co/games/GTA-6/archives/639794",
+      "https://game8.co/games/GTA-6/archives/638531",
+      "https://www.gtabase.com/gta-6/vehicles/vanessas-growler",
+      "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+    ],
+    "confidence": "high",
+    "notes": "game8 (missables) : revente $20,500, enregistrement $29,450 (cohérent avec le coût du Pfister Growler de base sur thetab). La page game8 du véhicule dit qu'il est manquable si on passe le chapitre 3 sans le prendre ; la page Missables précise que c'est en quittant l'appartement dans Ocean Beach (1re mission du chapitre 4). Marque : la description en jeu citée par game8 dit « Pegassi Growler » mais game8 et gtabase le classent Pfister. Lieu : game8 = La Perle, gtabase = « Rockridge lockup ». Toutes les sources s'accordent : sorti du garage, il s'enregistre gratuitement."
+  },
+  {
+    "id": "jason-ganado-chapter-1",
+    "name": "Jason's Ganado (+ Ganado Retro Build Ultimate Edition)",
+    "name_fr": "Le Ganado de Jason, véhicule perso du chapitre 1",
+    "category": "vehicle",
+    "subcategory": "personal vehicle",
+    "character": "Jason",
+    "chapter_from": 1,
+    "missable": true,
+    "missable_after": "Tourist Trap (« Take Up Mattia's Offer »)",
+    "missable_chapter": 1,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Leonida Keys",
+      "area": "Maison de Jason",
+      "description": "Véhicule personnel de Jason au chapitre 1. La Retro Build (Ultimate Edition) s'applique gratuitement chez Coastal Auto Care à Key Lento, rubrique Pro Builds.",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [
+      "Chapitre 1"
+    ],
+    "steps": [
+      "Profiter du Ganado pendant le chapitre 1 ; éviter d'y investir de l'argent (mods perdus).",
+      "(Ultimate Edition) Appliquer la Retro Build gratuite chez Coastal Auto Care, Key Lento, onglet Pro Builds.",
+      "Faire une sauvegarde manuelle avant d'accepter Tourist Trap."
+    ],
+    "rewards": [],
+    "images": [],
+    "sources": [
+      "https://outputlag.com/guides/gta-6-missables/",
+      "https://game8.co/games/GTA-6/archives/638531"
+    ],
+    "confidence": "high",
+    "notes": "Tourist Trap enchaîne Home Sweet Home et Discharge Time sans free roam. game8 : on perd les véhicules personnels, « même ceux de l'Ultimate Edition ». outputlag : le Ganado et ses améliorations disparaissent au chapitre 2. Les voitures uniques trouvées au chapitre 1 ne peuvent pas être enregistrées (Moses n'arrive qu'au chapitre 2)."
+  },
+  {
+    "id": "ultimate-edition-enduro-kayak",
+    "name": "Dinka Enduro & Crest Kayak (Ultimate Edition)",
+    "name_fr": "Moto Enduro et kayak bonus de l'Ultimate Edition",
+    "category": "vehicle",
+    "subcategory": "motorcycle / boat (bonus)",
+    "character": "Jason",
+    "chapter_from": 1,
+    "missable": true,
+    "missable_after": "Tourist Trap (« Take Up Mattia's Offer »)",
+    "missable_chapter": 1,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Leonida Keys",
+      "area": "Maison de Jason",
+      "description": "L'Enduro attend sous la maison de Jason, le kayak au bord de l'eau.",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [
+      "Posséder l'Ultimate Edition",
+      "Chapitre 1"
+    ],
+    "steps": [
+      "Récupérer l'Enduro sous la maison de Jason et le kayak au bord de l'eau.",
+      "Les utiliser avant de lancer Tourist Trap : le texte en jeu les indique « Chapter 1 only »."
+    ],
+    "rewards": [],
+    "images": [],
+    "sources": [
+      "https://outputlag.com/guides/gta-6-missables/",
+      "https://game8.co/games/GTA-6/archives/638531"
+    ],
+    "confidence": "medium",
+    "notes": "Source principale outputlag ; game8 confirme seulement que les véhicules Ultimate Edition sont perdus à Tourist Trap."
+  },
+  {
+    "id": "wyman-67-dominator-buggy",
+    "name": "Wyman's '67 Dominator Buggy",
+    "name_fr": "Dominator Buggy '67 de Wyman (Ultimate Edition, Mudder)",
+    "category": "vehicle",
+    "subcategory": "unique (Mudder, off-road)",
+    "character": "both",
+    "chapter_from": 2,
+    "missable": true,
+    "missable_after": "Checking Out (fin du chapitre 2) – selon outputlag",
+    "missable_chapter": 2,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Grassrivers / Mariana County",
+      "area": "Paradise garage, Watson Bay",
+      "description": "Après la visite du Thrillbilly Mud Club avec Wyman, la tâche Exploration envoie au garage Paradise à Watson Bay.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-276"
+    },
+    "prerequisites": [
+      "Ultimate Edition",
+      "Chapitre 2",
+      "Visiter le Thrillbilly Mud Club avec Wyman"
+    ],
+    "steps": [
+      "Visiter le Mud Club avec Wyman.",
+      "Prendre la tâche Exploration (index de la carte) vers le garage Paradise, Watson Bay.",
+      "Récupérer le '67 Dominator Buggy ; Wyman envoie ensuite le SMS de la Classic Car Collection."
+    ],
+    "rewards": [
+      "'67 Dominator Buggy",
+      "Déblocage de la quête Wyman's Classic Cars"
+    ],
+    "images": [
+      {
+        "url": "https://images.pushsquare.com/e0b80067bf40a/gta-6-wymans-classic-car-locations-wip-2.900x.jpg",
+        "caption": "Garage Paradise à Watson Bay",
+        "source": "https://www.pushsquare.com/guides/gta-6-wymans-classic-car-locations"
+      }
+    ],
+    "sources": [
+      "https://outputlag.com/guides/gta-6-missables/",
+      "https://www.pushsquare.com/guides/gta-6-wymans-classic-car-locations",
+      "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+    ],
+    "confidence": "medium",
+    "notes": "outputlag : si le chapitre 2 se termine sans avoir lancé cette chaîne, la tâche peut disparaître de la carte et n'est pas revenue (« so far »). Non confirmé par une 2e source."
+  },
+  {
+    "id": "wyman-axanthic-transgressor",
+    "name": "Axanthic Transgressor ('67 Transgressor)",
+    "name_fr": "'67 Transgressor de Wyman (Ultimate Edition)",
+    "category": "vehicle",
+    "subcategory": "unique (Wyman's Classic Cars)",
+    "character": "both",
+    "chapter_from": 2,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": 1500,
+    "value_kind": "price",
+    "location": {
+      "region": "Capri (casse de Wyman, Wyman's Auto Salvage)",
+      "area": "Wyman's Auto Salvage, en bordure de Capri",
+      "description": "Scanner 3 épaves de '67 Transgressor avec WAiNK : parc de mobil-homes de Tanglewood Ln (Port Gellhorn, au nord de Sarena's Bargain Store) ; garage derrière la maison bleue aux tournesols sur Gellhorn Ave ; derrière une cabane en bois à la pointe sud de Port Gellhorn (sous Dirt Merchants).",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-259"
+    },
+    "prerequisites": [
+      "Ultimate Edition",
+      "Avoir récupéré le '67 Dominator Buggy (chapitre 2)",
+      "Quête Exploration > Find Cars for Wyman"
+    ],
+    "steps": [
+      "Scanner les épaves avec l'app WAiNK (voir description).",
+      "Payer à Wyman les frais de mécanique ($1,500) via l'app BuckMe.",
+      "Récupérer la voiture à la casse de Wyman.",
+      "L'enregistrer dans un Pay 'n' Spray pour $100 ou la garer dans un garage ; sinon elle retourne à la casse (non perdable)."
+    ],
+    "rewards": [
+      "Axanthic Transgressor ('67 Transgressor)"
+    ],
+    "images": [
+      {
+        "url": "https://images.pushsquare.com/9fafcff8c7ea4/transgressor-1.900x.jpg",
+        "caption": "Axanthic Transgressor ('67 Transgressor)",
+        "source": "https://www.pushsquare.com/guides/gta-6-wymans-classic-car-locations"
+      }
+    ],
+    "sources": [
+      "https://www.pushsquare.com/guides/gta-6-wymans-classic-car-locations",
+      "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+    ],
+    "confidence": "high",
+    "notes": "value_usd = frais de mécanique payés à Wyman (enregistrement : $100). Chaîne exclusive à l'Ultimate Edition. gtabase confirme « Ultimate Edition reward » à la casse de Wyman près de Capri."
+  },
+  {
+    "id": "wyman-survivor-riata",
+    "name": "Survivor Riata ('70 Riata)",
+    "name_fr": "'70 Riata de Wyman (Ultimate Edition)",
+    "category": "vehicle",
+    "subcategory": "unique (Wyman's Classic Cars)",
+    "character": "both",
+    "chapter_from": 2,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": 1500,
+    "value_kind": "price",
+    "location": {
+      "region": "Capri (casse de Wyman, Wyman's Auto Salvage)",
+      "area": "Wyman's Auto Salvage, en bordure de Capri",
+      "description": "Scanner 3 épaves de '70 Riata : sous une maison de Sunset Dr à Key Lento (face à la fourrière) ; abri voiture au bout de Cangrejo St à Southwind ; derrière une station-service abandonnée sur Old Fort Rd, Shoreless Keys.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-263"
+    },
+    "prerequisites": [
+      "Ultimate Edition",
+      "Avoir récupéré le '67 Dominator Buggy (chapitre 2)",
+      "Quête Exploration > Find Cars for Wyman"
+    ],
+    "steps": [
+      "Scanner les épaves avec l'app WAiNK (voir description).",
+      "Payer à Wyman les frais de mécanique ($1,500) via l'app BuckMe.",
+      "Récupérer la voiture à la casse de Wyman.",
+      "L'enregistrer dans un Pay 'n' Spray pour $100 ou la garer dans un garage ; sinon elle retourne à la casse (non perdable)."
+    ],
+    "rewards": [
+      "Survivor Riata ('70 Riata)"
+    ],
+    "images": [
+      {
+        "url": "https://images.pushsquare.com/9417f7405beef/riata-1.900x.jpg",
+        "caption": "Survivor Riata ('70 Riata)",
+        "source": "https://www.pushsquare.com/guides/gta-6-wymans-classic-car-locations"
+      }
+    ],
+    "sources": [
+      "https://www.pushsquare.com/guides/gta-6-wymans-classic-car-locations",
+      "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+    ],
+    "confidence": "high",
+    "notes": "value_usd = frais de mécanique payés à Wyman (enregistrement : $100). Chaîne exclusive à l'Ultimate Edition. gtabase confirme « Ultimate Edition reward » à la casse de Wyman près de Capri."
+  },
+  {
+    "id": "wyman-endurance-mamba-gt",
+    "name": "Endurance Mamba GT ('64 Mamba GT)",
+    "name_fr": "'64 Mamba GT de Wyman (Ultimate Edition)",
+    "category": "vehicle",
+    "subcategory": "unique (Wyman's Classic Cars)",
+    "character": "both",
+    "chapter_from": 2,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": 1500,
+    "value_kind": "price",
+    "location": {
+      "region": "Capri (casse de Wyman, Wyman's Auto Salvage)",
+      "area": "Wyman's Auto Salvage, en bordure de Capri",
+      "description": "Scanner 4 épaves de '64 Mamba GT : garage d'une ferme grise à l'est de Gellhorn (nord de la prison) ; dans l'étang à l'est des Dirt Track Races du Thrillbilly Mud Club ; garage vert dans l'allée près de la station Xero d'Ambrosia ; sous le pont cassé au nord de Moreau.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-261"
+    },
+    "prerequisites": [
+      "Ultimate Edition",
+      "Avoir récupéré le '67 Dominator Buggy (chapitre 2)",
+      "Quête Exploration > Find Cars for Wyman"
+    ],
+    "steps": [
+      "Scanner les épaves avec l'app WAiNK (voir description).",
+      "Payer à Wyman les frais de mécanique ($1,500) via l'app BuckMe.",
+      "Récupérer la voiture à la casse de Wyman.",
+      "L'enregistrer dans un Pay 'n' Spray pour $100 ou la garer dans un garage ; sinon elle retourne à la casse (non perdable)."
+    ],
+    "rewards": [
+      "Endurance Mamba GT ('64 Mamba GT)"
+    ],
+    "images": [
+      {
+        "url": "https://images.pushsquare.com/ac21265a25cfd/mamba-gt-1.900x.jpg",
+        "caption": "Endurance Mamba GT ('64 Mamba GT)",
+        "source": "https://www.pushsquare.com/guides/gta-6-wymans-classic-car-locations"
+      }
+    ],
+    "sources": [
+      "https://www.pushsquare.com/guides/gta-6-wymans-classic-car-locations",
+      "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+    ],
+    "confidence": "high",
+    "notes": "value_usd = frais de mécanique payés à Wyman (enregistrement : $100). Chaîne exclusive à l'Ultimate Edition. gtabase confirme « Ultimate Edition reward » à la casse de Wyman près de Capri."
+  },
+  {
+    "id": "wyman-revival-kit-car",
+    "name": "Revival Kit Car (Reynolds Kit Car)",
+    "name_fr": "Kit Car de Wyman (Ultimate Edition)",
+    "category": "vehicle",
+    "subcategory": "unique (Wyman's Classic Cars)",
+    "character": "both",
+    "chapter_from": 2,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": 1500,
+    "value_kind": "price",
+    "location": {
+      "region": "Capri (casse de Wyman, Wyman's Auto Salvage)",
+      "area": "Wyman's Auto Salvage, en bordure de Capri",
+      "description": "Scanner 5 Reynolds Kit Cars : Willie's Service Center (SW 7th Ave, Salton) ; derrière un portail en bois sur Casanova Island ; dans un conteneur SCOOP à Wild Hog Point ; derrière Donnie's Auto Repair (Watson Bay) ; garage d'une maison du nord-ouest de Capri.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-262"
+    },
+    "prerequisites": [
+      "Ultimate Edition",
+      "Avoir récupéré le '67 Dominator Buggy (chapitre 2)",
+      "Quête Exploration > Find Cars for Wyman"
+    ],
+    "steps": [
+      "Scanner les épaves avec l'app WAiNK (voir description).",
+      "Payer à Wyman les frais de mécanique ($1,500) via l'app BuckMe.",
+      "Récupérer la voiture à la casse de Wyman.",
+      "L'enregistrer dans un Pay 'n' Spray pour $100 ou la garer dans un garage ; sinon elle retourne à la casse (non perdable)."
+    ],
+    "rewards": [
+      "Revival Kit Car (Reynolds Kit Car)"
+    ],
+    "images": [
+      {
+        "url": "https://images.pushsquare.com/de6df0d2af297/reynolds-kit-car-1.900x.jpg",
+        "caption": "Revival Kit Car (Reynolds Kit Car)",
+        "source": "https://www.pushsquare.com/guides/gta-6-wymans-classic-car-locations"
+      }
+    ],
+    "sources": [
+      "https://www.pushsquare.com/guides/gta-6-wymans-classic-car-locations",
+      "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+    ],
+    "confidence": "high",
+    "notes": "value_usd = frais de mécanique payés à Wyman (enregistrement : $100). Chaîne exclusive à l'Ultimate Edition. gtabase confirme « Ultimate Edition reward » à la casse de Wyman près de Capri."
+  },
+  {
+    "id": "wyman-born-free-deviant",
+    "name": "Born Free Deviant ('72 Deviant)",
+    "name_fr": "'72 Deviant offert par Wyman (Ultimate Edition)",
+    "category": "vehicle",
+    "subcategory": "unique (Wyman's Classic Cars)",
+    "character": "both",
+    "chapter_from": 2,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": 1000,
+    "value_kind": "price",
+    "location": {
+      "region": "Capri (casse de Wyman, Wyman's Auto Salvage)",
+      "area": "Wyman's Auto Salvage, en bordure de Capri",
+      "description": "Aucune épave à scanner : attendre l'appel de Wyman après les restaurations, payer les frais puis récupérer la voiture à sa casse.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-260"
+    },
+    "prerequisites": [
+      "Ultimate Edition",
+      "Avoir récupéré le '67 Dominator Buggy (chapitre 2)",
+      "Quête Exploration > Find Cars for Wyman",
+      "Avoir terminé les restaurations précédentes de Wyman"
+    ],
+    "steps": [
+      "Attendre l'appel de Wyman.",
+      "Payer à Wyman les frais de mécanique ($1,000) via l'app BuckMe.",
+      "Récupérer la voiture à la casse de Wyman.",
+      "L'enregistrer dans un Pay 'n' Spray pour $100 ou la garer dans un garage ; sinon elle retourne à la casse (non perdable)."
+    ],
+    "rewards": [
+      "Born Free Deviant ('72 Deviant)"
+    ],
+    "images": [
+      {
+        "url": "https://images.pushsquare.com/71e3496832941/deviant-1.900x.jpg",
+        "caption": "Born Free Deviant ('72 Deviant)",
+        "source": "https://www.pushsquare.com/guides/gta-6-wymans-classic-car-locations"
+      }
+    ],
+    "sources": [
+      "https://www.pushsquare.com/guides/gta-6-wymans-classic-car-locations",
+      "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+    ],
+    "confidence": "medium",
+    "notes": "value_usd = frais de mécanique payés à Wyman (enregistrement : $100). Chaîne exclusive à l'Ultimate Edition. gtabase confirme « Ultimate Edition reward » à la casse de Wyman près de Capri."
+  },
+  {
+    "id": "andrew-nodes-thrax",
+    "name": "Andrew Node's Thrax",
+    "name_fr": "Thrax d'Andrew Node (récompense de la conspiration No Flusher)",
+    "category": "vehicle",
+    "subcategory": "supercar (Ultra-Luxe)",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": 70000,
+    "value_kind": "price",
+    "location": {
+      "region": "Vice City",
+      "area": "Manoir d'Andrew Node, Savile Circle, sud de Starfish Island",
+      "description": "Récompense de la quête secrète No Flusher (Vice Beach). Le garage secret est au sud du dernier tag, sur Mariposa Avenue.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/#standout-vehicle-049"
+    },
+    "prerequisites": [
+      "Scanner les 10 tags « No Flusher » (graffitis bleus avec un symbole de toilettes) à Vice Beach avec WAiNK",
+      "Répondre « yes » au premier SMS"
+    ],
+    "steps": [
+      "Scanner les 10 tags No Flusher au sol à Vice Beach ; répondre yes au premier message.",
+      "Aller au garage verrouillé au sud du dernier tag sur Mariposa Avenue ; retourner la note près du clavier pour lire le code.",
+      "Dans le garage, la carte au mur indique le manoir d'Andrew Node (Savile Circle, Starfish Island).",
+      "Escalader la clôture, assommer les gardes et prendre la Thrax dans le garage (pas de tracker ni d'alarme selon gtabase).",
+      "L'enregistrer dans un Pay 'n' Spray ($70,000) ou la laisser sur la place de parking de la planque."
+    ],
+    "rewards": [
+      "Andrew Node's Thrax, moteur et performances déjà au maximum"
+    ],
+    "images": [
+      {
+        "url": "https://www.gtabase.com/images/gta-6/maps/spots/gta-6-truffade-andrew-nodes-thrax-standout-vehicle-location-map.webp",
+        "caption": "Carte : manoir d'Andrew Node",
+        "source": "https://www.gtabase.com/gta-6/vehicles/andrew-nodes-thrax"
+      },
+      {
+        "url": "https://www.gtabase.com/images/gta-6/vehicles/standouts/andrew-nodes-thrax.jpg",
+        "caption": "Andrew Node's Thrax",
+        "source": "https://www.gtabase.com/gta-6/vehicles/andrew-nodes-thrax"
+      },
+      {
+        "url": "https://www.gtabase.com/images/gta-6/missions/no-flusher-conspiracy-symbol.jpg",
+        "caption": "Tag No Flusher",
+        "source": "https://www.gtabase.com/gta-6/vehicles/andrew-nodes-thrax"
+      }
+    ],
+    "sources": [
+      "https://www.gtabase.com/gta-6/vehicles/andrew-nodes-thrax",
+      "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle",
+      "https://thetab.com/2026/11/25/the-25-cheapest-and-25-most-expensive-cars-to-register-as-your-personal-vehicle-in-gta"
+    ],
+    "confidence": "high",
+    "notes": "Prix d'enregistrement $70,000 confirmé par gtabase et thetab. Vitesse 9.2/10 (gtabase), le véhicule le plus rapide de la liste gtabase. Contradiction interne gtabase : le texte dit qu'il ne faut pas de Key Cloner, la fiche indique Security « Advanced (Key Cloner) »."
+  },
+  {
+    "id": "truffade-thrax-randy",
+    "name": "Truffade Thrax (Randy's Wish List)",
+    "name_fr": "Thrax, cible finale de la liste de Randy",
+    "category": "vehicle",
+    "subcategory": "supercar",
+    "character": "both",
+    "chapter_from": 3,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": 100000,
+    "value_kind": "price",
+    "location": {
+      "region": "Vice City / Dalton Island",
+      "area": "Parking du clubhouse de Dalton Island (ferry depuis Waxman Island)",
+      "description": "Après avoir livré assez de voitures à Randy, il signale la Thrax verte au clubhouse de Dalton Island, accessible par le ferry de Waxman Island.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=vehicle-spawn#vehicle-spawn-060"
+    },
+    "prerequisites": [
+      "Avoir livré suffisamment de véhicules de la Randy's Wish List",
+      "Missions Mansion Thrax / Delivery Day (chapitre 3, gtabase)"
+    ],
+    "steps": [
+      "Compléter la liste de Randy jusqu'à ce qu'il marque la Thrax.",
+      "Prendre le ferry de Waxman Island vers Dalton Island.",
+      "Assommer le chauffeur de sécurité à côté de la Thrax verte, monter et repartir vers le ferry.",
+      "Semer la police et livrer la voiture à un garage de Randy."
+    ],
+    "rewards": [],
+    "images": [
+      {
+        "url": "https://img.game8.co/ymau5iowcf5iovycl1ylnm6z7hss",
+        "caption": "Truffade Thrax",
+        "source": "https://game8.co/games/GTA-6/archives/639481"
+      },
+      {
+        "url": "https://img.game8.co/ui36fdrwk8scv3rcwxcix79j1it6",
+        "caption": "Vue carte Dalton Island",
+        "source": "https://game8.co/games/GTA-6/archives/639481"
+      },
+      {
+        "url": "https://img.game8.co/qpqe9xom21f0mx1x4czyayk3qlhr",
+        "caption": "Vue en jeu du clubhouse",
+        "source": "https://game8.co/games/GTA-6/archives/639481"
+      },
+      {
+        "url": "https://www.gtabase.com/images/gta-6/maps/spots/gta-6-truffade-thrax-vehicle-spawn-location-map.webp",
+        "caption": "Carte gtabase du spawn de la Thrax",
+        "source": "https://www.gtabase.com/vehicles/gta-6/thrax"
+      }
+    ],
+    "sources": [
+      "https://game8.co/games/GTA-6/archives/639481",
+      "https://game8.co/games/GTA-6/archives/639137",
+      "https://game8.co/games/GTA-6/archives/639240",
+      "https://www.gtabase.com/vehicles/gta-6/thrax",
+      "https://thetab.com/2026/11/25/the-25-cheapest-and-25-most-expensive-cars-to-register-as-your-personal-vehicle-in-gta"
+    ],
+    "confidence": "high",
+    "notes": "Voiture la plus chère à enregistrer connue : $100,000 (gtabase et thetab). game8 : « fastest supercar, most expensive ». gtabase : pas un standout, spawn non garanti (sauvegarder/recharger), sécurité Advanced (Key Cloner), tracker Advanced."
+  },
+  {
+    "id": "rauls-tempesta",
+    "name": "Raul's Tempesta",
+    "name_fr": "Tempesta de Raul, cadeau de Randy",
+    "category": "vehicle",
+    "subcategory": "supercar (Ultra-Luxe)",
+    "character": "both",
+    "chapter_from": 3,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": 11600,
+    "value_kind": "price",
+    "location": {
+      "region": "Vice City",
+      "area": "Garage à Balsero",
+      "description": "Garage marqué sur la carte à Balsero après l'appel de Randy.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-245"
+    },
+    "prerequisites": [
+      "Terminer Randy's Wish List, Dale Mamba, Mansion Thrax et Delivery Day (chapitre 3)"
+    ],
+    "steps": [
+      "Finir la liste d'export de Randy et les missions qui suivent (Dale Mamba, Mansion Thrax, Delivery Day).",
+      "Attendre l'appel de Randy après Delivery Day.",
+      "Récupérer la voiture au garage de Balsero dans la mission Collect the Tempesta."
+    ],
+    "rewards": [
+      "Raul's Tempesta",
+      "Garage Domestic Timbers"
+    ],
+    "images": [
+      {
+        "url": "https://www.gtabase.com/images/gta-6/maps/spots/gta-6-pegassi-rauls-tempesta-standout-vehicle-location-map.webp",
+        "caption": "Carte de localisation gtabase : Raul's Tempesta",
+        "source": "https://www.gtabase.com/gta-6/vehicles/rauls-tempesta"
+      },
+      {
+        "url": "https://www.gtabase.com/images/gta-6/vehicles/standouts/rauls-tempesta.jpg",
+        "caption": "Photo du véhicule : Raul's Tempesta",
+        "source": "https://www.gtabase.com/gta-6/vehicles/rauls-tempesta"
+      }
+    ],
+    "sources": [
+      "https://www.gtabase.com/gta-6/vehicles/rauls-tempesta",
+      "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+    ],
+    "confidence": "medium",
+    "notes": "gtabase : enregistrement environ $11,600, revente environ $27,150 en bon état. Une seule source."
+  },
+  {
+    "id": "kds-sfb-1000",
+    "name": "KD's SFB 1000",
+    "name_fr": "Nagasaki SFB 1000 de KD (moto, Race Bikes)",
+    "category": "vehicle",
+    "subcategory": "motorcycle",
+    "character": "both",
+    "chapter_from": 4,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice City",
+      "area": "Chop shop au sud de La Perle",
+      "description": "Offerte après la mission principale Photo/Shoot ; à récupérer au chop shop du sud de La Perle après le SMS de Dre'Quan.",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [
+      "Mission principale Photo/Shoot (chapitre 4)"
+    ],
+    "steps": [
+      "Terminer Photo/Shoot.",
+      "Attendre le SMS de Dre'Quan.",
+      "Récupérer la moto au chop shop au sud de La Perle."
+    ],
+    "rewards": [
+      "KD's SFB 1000 (mods custom, finition irisée)"
+    ],
+    "images": [
+      {
+        "url": "https://img.game8.co/9g8qqslbcj4sal1ou5lrrt2sblnb",
+        "caption": "KD's SFB 1000",
+        "source": "https://game8.co/games/GTA-6/archives/639162"
+      },
+      {
+        "url": "https://img.game8.co/lxdn8b7qkpx9y8ch85m4bfigy18w",
+        "caption": "Vue carte",
+        "source": "https://game8.co/games/GTA-6/archives/639162"
+      },
+      {
+        "url": "https://img.game8.co/yfb4uhjfoy0aohibyziklopw8vc4",
+        "caption": "Vue en jeu",
+        "source": "https://game8.co/games/GTA-6/archives/639162"
+      }
+    ],
+    "sources": [
+      "https://game8.co/games/GTA-6/archives/639162",
+      "https://game8.co/games/GTA-6/archives/640475",
+      "https://www.gtabase.com/gta-6/vehicles/kds-sfb-1000"
+    ],
+    "confidence": "medium",
+    "notes": "game8 : l'une des motos de rue les plus rapides (SPD 7.1). gtabase n'a ni localisation ni prix, mais sa description confirme le lien avec Dre'Quan et KD."
+  },
+  {
+    "id": "moses-sultan",
+    "name": "Moses' Sultan",
+    "name_fr": "Emperor Sultan de Moses",
+    "category": "vehicle",
+    "subcategory": "sports car (Street Racer)",
+    "character": "both",
+    "chapter_from": 2,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": 1600,
+    "value_kind": "price",
+    "location": {
+      "region": "Port Gellhorn",
+      "area": "Garage de Moses",
+      "description": "Offerte par Moses Watkins pour l'aide apportée à son business automobile.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/#standout-vehicle-200"
+    },
+    "prerequisites": [
+      "Aider Moses (missions de voitures, chapitre 2)"
+    ],
+    "steps": [
+      "Faire les jobs automobiles de Moses à Port Gellhorn.",
+      "Récupérer la Sultan offerte."
+    ],
+    "rewards": [],
+    "images": [
+      {
+        "url": "https://www.gtabase.com/images/gta-6/maps/spots/gta-6-emperor-moses-sultan-standout-vehicle-location-map.webp",
+        "caption": "Carte de localisation gtabase : Moses' Sultan",
+        "source": "https://www.gtabase.com/gta-6/vehicles/moses-sultan"
+      },
+      {
+        "url": "https://www.gtabase.com/images/gta-6/vehicles/standouts/moses-sultan.jpg",
+        "caption": "Photo du véhicule : Moses' Sultan",
+        "source": "https://www.gtabase.com/gta-6/vehicles/moses-sultan"
+      }
+    ],
+    "sources": [
+      "https://www.gtabase.com/gta-6/vehicles/moses-sultan",
+      "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle",
+      "https://thetab.com/2026/11/25/the-25-cheapest-and-25-most-expensive-cars-to-register-as-your-personal-vehicle-in-gta",
+      "https://game8.co/games/GTA-6/archives/639240"
+    ],
+    "confidence": "medium",
+    "notes": "Enregistrement $1,600 (thetab). Le chapitre exact du cadeau n'est pas donné ; Moses apparaît au chapitre 2 (game8). game8 range la Sultan parmi les meilleures voitures polyvalentes."
+  },
+  {
+    "id": "sals-chino",
+    "name": "Sal's Chino",
+    "name_fr": "Dundreary Chino '65 de Sal",
+    "category": "vehicle",
+    "subcategory": "unique (Retro)",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Port Gellhorn",
+      "area": "Port Gellhorn",
+      "description": "Offerte par Sal, justicier âgé, en remerciement de l'aide dans sa guerre contre les Kolts.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/#standout-vehicle-203"
+    },
+    "prerequisites": [
+      "Aider Sal contre les Kolts (quête de Sal)"
+    ],
+    "steps": [],
+    "rewards": [],
+    "images": [
+      {
+        "url": "https://www.gtabase.com/images/gta-6/maps/spots/gta-6-dundreary-sals-chino-standout-vehicle-location-map.webp",
+        "caption": "Carte de localisation gtabase : Sal's Chino",
+        "source": "https://www.gtabase.com/gta-6/vehicles/sals-chino"
+      },
+      {
+        "url": "https://www.gtabase.com/images/gta-6/vehicles/standouts/sals-chino.jpg",
+        "caption": "Photo du véhicule : Sal's Chino",
+        "source": "https://www.gtabase.com/gta-6/vehicles/sals-chino"
+      }
+    ],
+    "sources": [
+      "https://www.gtabase.com/gta-6/vehicles/sals-chino",
+      "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+    ],
+    "confidence": "low",
+    "notes": "Une seule source (gtabase), sans nom de mission ni chapitre."
+  },
+  {
+    "id": "blazin-phoenix",
+    "name": "Blazin' Phoenix",
+    "name_fr": "Imponte Phoenix '77 du dealer (récompense de Cal)",
+    "category": "vehicle",
+    "subcategory": "muscle (Ripped & Shredded)",
+    "character": "Jason",
+    "chapter_from": 1,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Leonida Keys",
+      "area": "Key Lento",
+      "description": "Phoenix volée à la fourrière par Jason et Cal ; liée à la mission Unwanted Attention (chapitre 1), débloquée comme récompense des missions de pêche de Cal.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-287"
+    },
+    "prerequisites": [
+      "Mission Unwanted Attention (chapitre 1)",
+      "Missions de pêche de Cal"
+    ],
+    "steps": [],
+    "rewards": [],
+    "images": [
+      {
+        "url": "https://www.gtabase.com/images/gta-6/maps/spots/gta-6-imponte-blazin-phoenix-standout-vehicle-location-map.webp",
+        "caption": "Carte de localisation gtabase : Blazin' Phoenix",
+        "source": "https://www.gtabase.com/gta-6/vehicles/blazin-phoenix"
+      },
+      {
+        "url": "https://www.gtabase.com/images/gta-6/vehicles/standouts/blazin-phoenix.jpg",
+        "caption": "Photo du véhicule : Blazin' Phoenix",
+        "source": "https://www.gtabase.com/gta-6/vehicles/blazin-phoenix"
+      }
+    ],
+    "sources": [
+      "https://www.gtabase.com/gta-6/vehicles/blazin-phoenix",
+      "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+    ],
+    "confidence": "low",
+    "notes": "Commentaires (non vérifiés) sur gtabase : n'est pas toujours comptée dans le set et pas au point indiqué sur la carte. Attention : les véhicules trouvés au chapitre 1 ne peuvent pas être enregistrés avant Moses (chapitre 2, outputlag) ; on ne sait pas si celle-ci survit à Tourist Trap."
+  },
+  {
+    "id": "black-dragon-mallard",
+    "name": "Black Dragon Mallard",
+    "name_fr": "Avion Lapwing Mallard, récompense des Knife Flights",
+    "category": "vehicle",
+    "subcategory": "aircraft (Leonida Man)",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Waning Sands",
+      "area": "Point de récupération sur la carte gtabase",
+      "description": "Récompense pour avoir réussi les cascades aériennes « knife flight » (passer un avion sur la tranche entre deux obstacles).",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-177"
+    },
+    "prerequisites": [
+      "Réussir les knife flight stunts (gtabase en recense 40 sur sa carte)"
+    ],
+    "steps": [],
+    "rewards": [],
+    "images": [
+      {
+        "url": "https://www.gtabase.com/images/gta-6/maps/spots/gta-6-lapwing-black-dragon-mallard-standout-vehicle-location-map.webp",
+        "caption": "Carte de localisation gtabase : Black Dragon Mallard",
+        "source": "https://www.gtabase.com/gta-6/vehicles/black-dragon-mallard"
+      },
+      {
+        "url": "https://www.gtabase.com/images/gta-6/vehicles/standouts/black-dragon-mallard.jpg",
+        "caption": "Photo du véhicule : Black Dragon Mallard",
+        "source": "https://www.gtabase.com/gta-6/vehicles/black-dragon-mallard"
+      }
+    ],
+    "sources": [
+      "https://www.gtabase.com/gta-6/vehicles/black-dragon-mallard",
+      "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+    ],
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "berserker-sanchez",
+    "name": "Berserker Sanchez",
+    "name_fr": "Maibatsu Sanchez Berserker, récompense des stunt jumps",
+    "category": "vehicle",
+    "subcategory": "motorcycle (Leonida Man)",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Waning Sands",
+      "area": "Point de récupération sur la carte gtabase",
+      "description": "Offerte par la marque Berserker pour avoir réussi les stunt jumps.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-175"
+    },
+    "prerequisites": [
+      "Réussir les stunt jumps (gtabase en recense 130 sur sa carte, game8 25)"
+    ],
+    "steps": [],
+    "rewards": [],
+    "images": [
+      {
+        "url": "https://www.gtabase.com/images/gta-6/maps/spots/gta-6-maibatsu-berserker-sanchez-standout-vehicle-location-map.webp",
+        "caption": "Carte de localisation gtabase : Berserker Sanchez",
+        "source": "https://www.gtabase.com/gta-6/vehicles/berserker-sanchez"
+      },
+      {
+        "url": "https://www.gtabase.com/images/gta-6/vehicles/standouts/berserker-sanchez.jpg",
+        "caption": "Photo du véhicule : Berserker Sanchez",
+        "source": "https://www.gtabase.com/gta-6/vehicles/berserker-sanchez"
+      }
+    ],
+    "sources": [
+      "https://www.gtabase.com/gta-6/vehicles/berserker-sanchez",
+      "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+    ],
+    "confidence": "medium",
+    "notes": "Le nombre de sauts requis n'est pas précisé."
+  },
+  {
+    "id": "cheetah-1010-murals",
+    "name": "Cheetah 1010",
+    "name_fr": "Grotti Cheetah, récompense des 5 fresques 1010",
+    "category": "vehicle",
+    "subcategory": "supercar (Ultra-Luxe)",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Gloriana Key (selon gtabase)",
+      "area": "Garage où la voiture apparaît",
+      "description": "La voiture apparaît dans un garage une fois les 5 fresques (1010 Murals) trouvées.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#vehicle-spawn-030"
+    },
+    "prerequisites": [
+      "Trouver les 5 fresques 1010 Murals (catégorie « mural » sur la carte gtabase)"
+    ],
+    "steps": [],
+    "rewards": [],
+    "images": [
+      {
+        "url": "https://www.gtabase.com/images/gta-6/maps/spots/gta-6-cheetah-1010-murals-reward-standout-vehicle-location-map.webp",
+        "caption": "Carte gtabase",
+        "source": "https://www.gtabase.com/gta-6/vehicles/1010-cheetah"
+      }
+    ],
+    "sources": [
+      "https://www.gtabase.com/gta-6/vehicles/1010-cheetah",
+      "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+    ],
+    "confidence": "medium",
+    "notes": "Vitesse 7.7/10 (gtabase). Description gtabase : récompense pour avoir résolu ses énigmes d'art Snapmatic."
+  },
+  {
+    "id": "paul-walker-penumbra-ff",
+    "name": "'97 Penumbra FF (Paul Walker Tribute)",
+    "name_fr": "Penumbra « Fast and Furious » de Brian O'Conner",
+    "category": "vehicle",
+    "subcategory": "coupe (easter egg)",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice City (Rialto Islands)",
+      "area": "Vespucci Island",
+      "description": "Dans le garage d'une maison au centre de Vespucci Island, entre Vice City et Vice Beach.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/#standout-vehicle-086"
+    },
+    "prerequisites": [],
+    "steps": [
+      "Aller sur Vespucci Island (Rialto Islands).",
+      "Ouvrir le garage de la maison au centre de l'île.",
+      "Faire enregistrer la voiture (gtabase parle d'un enregistrement gratuit chez Moses)."
+    ],
+    "rewards": [
+      "Penumbra FF lourdement moddée, hommage à l'Eclipse de Fast and Furious"
+    ],
+    "images": [
+      {
+        "url": "https://img.game8.co/wruad2wh233bab4sbgi9qfl1en15",
+        "caption": "Penumbra Paul Walker",
+        "source": "https://game8.co/games/GTA-6/archives/639184"
+      },
+      {
+        "url": "https://img.game8.co/3b5lls6tzf2vjz2o1d374qasxqyt",
+        "caption": "Vue carte",
+        "source": "https://game8.co/games/GTA-6/archives/639184"
+      },
+      {
+        "url": "https://img.game8.co/y8lwwe01z9x6tmzbhwhbws1ghq7h",
+        "caption": "Vue en jeu",
+        "source": "https://game8.co/games/GTA-6/archives/639184"
+      },
+      {
+        "url": "https://www.gtabase.com/images/gta-6/maps/spots/gta-6-maibatsu-penumbra-ff-paul-walker-tribute-vehicle-spawn-location-map.webp",
+        "caption": "Carte gtabase",
+        "source": "https://www.gtabase.com/gta-6/vehicles/penumbra-paul-walker-tribute"
+      }
+    ],
+    "sources": [
+      "https://game8.co/games/GTA-6/archives/639184",
+      "https://game8.co/games/GTA-6/archives/639240",
+      "https://www.gtabase.com/gta-6/vehicles/penumbra-paul-walker-tribute",
+      "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+    ],
+    "confidence": "high",
+    "notes": "Lieu confirmé par game8 et gtabase. game8 : « free to grab », version heavily modded. Pas de prix publié. gtabase ne le marque pas comme Standout sur sa fiche mais le cite dans « Standouts worth the trip »."
+  },
+  {
+    "id": "seaspray-emerus",
+    "name": "Seaspray Emerus",
+    "name_fr": "Progen Emerus de course (Stock Car)",
+    "category": "vehicle",
+    "subcategory": "supercar (Stock Car)",
+    "character": "both",
+    "chapter_from": 3,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": 59900,
+    "value_kind": "price",
+    "location": {
+      "region": "Capri",
+      "area": "Garage au nord-ouest de Capri",
+      "description": "Garée dans un garage au nord-ouest de Capri.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/#standout-vehicle-130"
+    },
+    "prerequisites": [
+      "Key Cloner (option « Clone Key ») débloqué pendant le chapitre 3 de l'histoire principale (game8)."
+    ],
+    "steps": [
+      "Débloquer le Key Cloner (chapitre 3).",
+      "Ouvrir le garage au nord-ouest de Capri et démarrer la voiture avec une clé clonée."
+    ],
+    "rewards": [],
+    "images": [
+      {
+        "url": "https://img.game8.co/9wbbcmdz656yk7ods8bacmrkwblj",
+        "caption": "Seaspray Emerus",
+        "source": "https://game8.co/games/GTA-6/archives/639158"
+      },
+      {
+        "url": "https://img.game8.co/amx10hezlcja5zsg4tlzwhcpoh7q",
+        "caption": "Vue carte",
+        "source": "https://game8.co/games/GTA-6/archives/639158"
+      },
+      {
+        "url": "https://img.game8.co/n4r2uk34kwvr17lx31azkb8pavrf",
+        "caption": "Vue en jeu",
+        "source": "https://game8.co/games/GTA-6/archives/639158"
+      },
+      {
+        "url": "https://www.gtabase.com/images/gta-6/maps/spots/gta-6-progen-seaspray-emerus-standout-vehicle-location-map.webp",
+        "caption": "Carte de localisation gtabase : Seaspray Emerus",
+        "source": "https://www.gtabase.com/gta-6/vehicles/seaspray-emerus"
+      },
+      {
+        "url": "https://www.gtabase.com/images/gta-6/vehicles/standouts/seaspray-emerus.jpg",
+        "caption": "Photo du véhicule : Seaspray Emerus",
+        "source": "https://www.gtabase.com/gta-6/vehicles/seaspray-emerus"
+      }
+    ],
+    "sources": [
+      "https://game8.co/games/GTA-6/archives/639158",
+      "https://www.gtabase.com/gta-6/vehicles/seaspray-emerus",
+      "https://thetab.com/2026/11/25/the-25-cheapest-and-25-most-expensive-cars-to-register-as-your-personal-vehicle-in-gta"
+    ],
+    "confidence": "high",
+    "notes": "Enregistrement $59,900 (gtabase et thetab) ; revente du véhicule volé $21,890 (gtabase). Vitesse 8.9, une des plus rapides du jeu. Tracker Advanced."
+  },
+  {
+    "id": "tsunami-zorrusso",
+    "name": "Tsunami Zorrusso",
+    "name_fr": "Granforma Zorrusso préparée course",
+    "category": "vehicle",
+    "subcategory": "supercar (Street Racer)",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": 87400,
+    "value_kind": "price",
+    "location": {
+      "region": "Hamlet (selon gtabase)",
+      "area": "Peacock Estates",
+      "description": "Dans une résidence de luxe de Peacock Estates.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-068"
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [],
+    "images": [
+      {
+        "url": "https://www.gtabase.com/images/gta-6/vehicles/standouts/tsunami-zorrusso.jpg",
+        "caption": "Tsunami Zorrusso (photo gtabase)",
+        "source": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+      }
+    ],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle",
+      "https://thetab.com/2026/11/25/the-25-cheapest-and-25-most-expensive-cars-to-register-as-your-personal-vehicle-in-gta"
+    ],
+    "confidence": "medium",
+    "notes": "Deuxième voiture la plus chère à enregistrer d'après thetab ($87,400). Le Zorrusso de base coûte aussi $87,400 dans la liste gtabase. Fiche gtabase du véhicule non consultée ; l'URL de la photo suit le schéma gtabase et n'a pas été vérifiée."
+  },
+  {
+    "id": "dolce-vita-rsx",
+    "name": "Dolce Vita RSX",
+    "name_fr": "Grotti Itali RSX aux bandes tricolores",
+    "category": "vehicle",
+    "subcategory": "supercar (Ultra-Luxe)",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": 40650,
+    "value_kind": "price",
+    "location": {
+      "region": "Hamlet (selon gtabase)",
+      "area": "Spawn additionnel",
+      "description": "gtabase : « Additional spawn of the Dolce Vita RSX ». Elle figure aussi sur la Randy's Wish List de game8, sans lieu indiqué.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#vehicle-spawn-098"
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [],
+    "images": [
+      {
+        "url": "https://img.game8.co/n7wf1abjymmp80gvwin2puhuegx3",
+        "caption": "Dolce Vita RSX",
+        "source": "https://game8.co/games/GTA-6/archives/639137"
+      }
+    ],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle",
+      "https://www.gtabase.com/gta-6/vehicles/dolce-vita-rsx",
+      "https://game8.co/games/GTA-6/archives/639137",
+      "https://thetab.com/2026/11/25/the-25-cheapest-and-25-most-expensive-cars-to-register-as-your-personal-vehicle-in-gta"
+    ],
+    "confidence": "medium",
+    "notes": "Enregistrement $40,650 (liste gtabase et thetab). Lieu peu précis."
+  },
+  {
+    "id": "royal-ruby-emerus",
+    "name": "Royal Ruby Emerus",
+    "name_fr": "Emerus rouge sang du baron de la drogue",
+    "category": "vehicle",
+    "subcategory": "supercar (Ultra-Luxe)",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": 33000,
+    "value_kind": "sell_value",
+    "location": {
+      "region": "Vice City (Rialto Islands)",
+      "area": "Vespucci Mansion (opération illégale), Vespucci Island",
+      "description": "Garée côté sud du manoir, sous un garage ouvert près de l'entrée côté rue.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/#standout-vehicle-044"
+    },
+    "prerequisites": [
+      "Infiltrer l'opération illégale Vespucci Mansion (gardée)"
+    ],
+    "steps": [],
+    "rewards": [],
+    "images": [
+      {
+        "url": "https://img.game8.co/wv4rucszue2d0p13ijnnatqvxm41",
+        "caption": "Royal Ruby Emerus",
+        "source": "https://game8.co/games/GTA-6/archives/639210"
+      },
+      {
+        "url": "https://img.game8.co/ynjc70pzqyz4qpuaak84rywqwp7u",
+        "caption": "Vue carte",
+        "source": "https://game8.co/games/GTA-6/archives/639210"
+      },
+      {
+        "url": "https://img.game8.co/29rociwbwn7tkyg6shn4msti7ib8",
+        "caption": "Vue en jeu",
+        "source": "https://game8.co/games/GTA-6/archives/639210"
+      },
+      {
+        "url": "https://www.gtabase.com/images/gta-6/maps/spots/gta-6-progen-royal-ruby-emerus-standout-vehicle-location-map.webp",
+        "caption": "Carte de localisation gtabase : Royal Ruby Emerus",
+        "source": "https://www.gtabase.com/gta-6/vehicles/royal-ruby-emerus"
+      },
+      {
+        "url": "https://www.gtabase.com/images/gta-6/vehicles/standouts/royal-ruby-emerus.jpg",
+        "caption": "Photo du véhicule : Royal Ruby Emerus",
+        "source": "https://www.gtabase.com/gta-6/vehicles/royal-ruby-emerus"
+      }
+    ],
+    "sources": [
+      "https://game8.co/games/GTA-6/archives/639210",
+      "https://www.gtabase.com/gta-6/vehicles/royal-ruby-emerus",
+      "https://thetab.com/2026/11/25/the-25-cheapest-and-25-most-expensive-cars-to-register-as-your-personal-vehicle-in-gta"
+    ],
+    "confidence": "high",
+    "notes": "gtabase : revente (volée) $33,000, supérieure au coût d'enregistrement ($29,900, confirmé par thetab). Tracker None."
+  },
+  {
+    "id": "purple-drank-emerus",
+    "name": "Purple Drank Emerus",
+    "name_fr": "Emerus nacrée violette des voleurs de voitures",
+    "category": "vehicle",
+    "subcategory": "supercar (Ultra-Luxe)",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": 32635,
+    "value_kind": "sell_value",
+    "location": {
+      "region": "Vice City",
+      "area": "Chatfield Storage and Logistics, ouest de Waxman Island",
+      "description": "Dans un conteneur de l'opération illégale Chatfield Storage and Logistics.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-051"
+    },
+    "prerequisites": [
+      "Opération illégale Chatfield Storage and Logistics"
+    ],
+    "steps": [],
+    "rewards": [],
+    "images": [
+      {
+        "url": "https://img.game8.co/qy51c18u6ytj8vue7kvqhf41j1vj",
+        "caption": "Purple Drank Emerus",
+        "source": "https://game8.co/games/GTA-6/archives/639160"
+      },
+      {
+        "url": "https://img.game8.co/kiyt2d9djxriafbk7cl06093h2wz",
+        "caption": "Vue carte",
+        "source": "https://game8.co/games/GTA-6/archives/639160"
+      },
+      {
+        "url": "https://img.game8.co/0uthju3gmp0d531azrj20tuvc7zb",
+        "caption": "Vue en jeu",
+        "source": "https://game8.co/games/GTA-6/archives/639160"
+      },
+      {
+        "url": "https://www.gtabase.com/images/gta-6/maps/spots/gta-6-progen-purple-drank-emerus-standout-vehicle-location-map.webp",
+        "caption": "Carte de localisation gtabase : Purple Drank Emerus",
+        "source": "https://www.gtabase.com/gta-6/vehicles/purple-drank-emerus"
+      },
+      {
+        "url": "https://www.gtabase.com/images/gta-6/vehicles/standouts/purple-drank-emerus.jpg",
+        "caption": "Photo du véhicule : Purple Drank Emerus",
+        "source": "https://www.gtabase.com/gta-6/vehicles/purple-drank-emerus"
+      }
+    ],
+    "sources": [
+      "https://game8.co/games/GTA-6/archives/639160",
+      "https://www.gtabase.com/gta-6/vehicles/purple-drank-emerus",
+      "https://thetab.com/2026/11/25/the-25-cheapest-and-25-most-expensive-cars-to-register-as-your-personal-vehicle-in-gta"
+    ],
+    "confidence": "high",
+    "notes": "gtabase : enregistrement $29,900 (confirmé par thetab), revente (volée) $32,635."
+  },
+  {
+    "id": "black-widow-emerus",
+    "name": "Black Widow Emerus",
+    "name_fr": "Emerus noire en conteneur SCOOP",
+    "category": "vehicle",
+    "subcategory": "supercar (Street Racer)",
+    "character": "both",
+    "chapter_from": 3,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Gloriana Key (selon gtabase)",
+      "area": "Conteneur SCOOP jaune",
+      "description": "Dans un conteneur SCOOP ; il faut le Cut-Off Tool.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-296"
+    },
+    "prerequisites": [
+      "Cut-Off Tool obtenu dans la mission « Meet the Heders » (chapitre 3) pour ouvrir les conteneurs SCOOP jaunes."
+    ],
+    "steps": [
+      "Obtenir le Cut-Off Tool (Meet the Heders, chapitre 3).",
+      "Découper la porte du conteneur SCOOP."
+    ],
+    "rewards": [],
+    "images": [
+      {
+        "url": "https://www.gtabase.com/images/gta-6/vehicles/standouts/black-widow-emerus.jpg",
+        "caption": "Black Widow Emerus",
+        "source": "https://www.gtabase.com/gta-6/vehicles/black-widow-emerus"
+      },
+      {
+        "url": "https://img.game8.co/xp3hs6s6ip46rz4mvm4mojrnf1tj",
+        "caption": "Découpe d'un conteneur SCOOP",
+        "source": "https://game8.co/games/GTA-6/archives/639464"
+      }
+    ],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle",
+      "https://www.gtabase.com/gta-6/vehicles/black-widow-emerus",
+      "https://game8.co/games/GTA-6/archives/639464",
+      "https://game8.co/games/GTA-6/archives/639240"
+    ],
+    "confidence": "medium",
+    "notes": "Vitesse 8.9 (gtabase)."
+  },
+  {
+    "id": "honeycomb-emerus",
+    "name": "Honeycomb Emerus",
+    "name_fr": "Emerus motif nid d'abeille",
+    "category": "vehicle",
+    "subcategory": "supercar (Ultra-Luxe)",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice City",
+      "area": "Dolos Exotic Car Rental",
+      "description": "Chez le loueur Dolos Exotic Car Rental.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-235"
+    },
+    "prerequisites": [
+      "Key Cloner (option « Clone Key ») débloqué pendant le chapitre 3 de l'histoire principale (game8)."
+    ],
+    "steps": [],
+    "rewards": [],
+    "images": [
+      {
+        "url": "https://www.gtabase.com/images/gta-6/maps/spots/gta-6-progen-honeycomb-emerus-standout-vehicle-location-map.webp",
+        "caption": "Carte de localisation gtabase : Honeycomb Emerus",
+        "source": "https://www.gtabase.com/gta-6/vehicles/honeycomb-emerus"
+      },
+      {
+        "url": "https://www.gtabase.com/images/gta-6/vehicles/standouts/honeycomb-emerus.jpg",
+        "caption": "Photo du véhicule : Honeycomb Emerus",
+        "source": "https://www.gtabase.com/gta-6/vehicles/honeycomb-emerus"
+      }
+    ],
+    "sources": [
+      "https://www.gtabase.com/gta-6/vehicles/honeycomb-emerus",
+      "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+    ],
+    "confidence": "medium",
+    "notes": "Sécurité Advanced (Key Cloner). Vitesse 8.9."
+  },
+  {
+    "id": "dragon-gate-furia",
+    "name": "Dragon Gate Furia",
+    "name_fr": "Piccia Furia d'un client du Y Hotel",
+    "category": "vehicle",
+    "subcategory": "supercar (Ultra-Luxe)",
+    "character": "both",
+    "chapter_from": 4,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice Beach",
+      "area": "Voiturier du Y Hotel (Ocean Beach)",
+      "description": "Apparaît au dépose-minute du voiturier en sortant du Y Hotel, au chapitre 4.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-215"
+    },
+    "prerequisites": [
+      "Chapitre 4 (planque au Y Hotel)"
+    ],
+    "steps": [
+      "Sortir du Y Hotel ; si la voiture n'est pas là, sauvegarder/recharger et revenir."
+    ],
+    "rewards": [],
+    "images": [
+      {
+        "url": "https://img.game8.co/qxchfjwn0zztplilmc6jtntf1p0x",
+        "caption": "Dragon Gate Furia",
+        "source": "https://game8.co/games/GTA-6/archives/639165"
+      },
+      {
+        "url": "https://img.game8.co/9hp1j1o578ne8fk6inpwlksvwsch",
+        "caption": "Vue carte",
+        "source": "https://game8.co/games/GTA-6/archives/639165"
+      },
+      {
+        "url": "https://img.game8.co/lwj0abnq0giie4s32czg0a56c23k",
+        "caption": "Vue en jeu",
+        "source": "https://game8.co/games/GTA-6/archives/639165"
+      },
+      {
+        "url": "https://www.gtabase.com/images/gta-6/maps/spots/gta-6-piccia-dragon-gate-furia-standout-vehicle-location-map.webp",
+        "caption": "Carte de localisation gtabase : Dragon Gate Furia",
+        "source": "https://www.gtabase.com/gta-6/vehicles/dragon-gate-furia"
+      },
+      {
+        "url": "https://www.gtabase.com/images/gta-6/vehicles/standouts/dragon-gate-furia.jpg",
+        "caption": "Photo du véhicule : Dragon Gate Furia",
+        "source": "https://www.gtabase.com/gta-6/vehicles/dragon-gate-furia"
+      }
+    ],
+    "sources": [
+      "https://game8.co/games/GTA-6/archives/639165",
+      "https://www.gtabase.com/gta-6/vehicles/dragon-gate-furia",
+      "https://game8.co/games/GTA-6/archives/639240"
+    ],
+    "confidence": "high",
+    "notes": "game8 : spawn aléatoire. Un commentaire gtabase (non modéré) la signale au chapitre 4, sans tracker. Fiche gtabase : sécurité Advanced (Key Cloner). Furia de base : enregistrement $66,250 (thetab)."
+  },
+  {
+    "id": "big-cat-furia",
+    "name": "Big Cat Furia",
+    "name_fr": "Furia léopard",
+    "category": "vehicle",
+    "subcategory": "supercar (Leonida Man)",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice Beach",
+      "area": "Résidence de luxe, Starfish Island",
+      "description": "Dans une résidence de luxe de Starfish Island.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-101"
+    },
+    "prerequisites": [
+      "Key Cloner (option « Clone Key ») débloqué pendant le chapitre 3 de l'histoire principale (game8)."
+    ],
+    "steps": [],
+    "rewards": [],
+    "images": [
+      {
+        "url": "https://www.gtabase.com/images/gta-6/maps/spots/gta-6-piccia-big-cat-furia-standout-vehicle-location-map.webp",
+        "caption": "Carte de localisation gtabase : Big Cat Furia",
+        "source": "https://www.gtabase.com/gta-6/vehicles/big-cat-furia"
+      },
+      {
+        "url": "https://www.gtabase.com/images/gta-6/vehicles/standouts/big-cat-furia.jpg",
+        "caption": "Photo du véhicule : Big Cat Furia",
+        "source": "https://www.gtabase.com/gta-6/vehicles/big-cat-furia"
+      }
+    ],
+    "sources": [
+      "https://www.gtabase.com/gta-6/vehicles/big-cat-furia",
+      "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+    ],
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "dantes-vitello",
+    "name": "Dante's Vitello",
+    "name_fr": "Vitello du manoir de Dante Fresh",
+    "category": "vehicle",
+    "subcategory": "supercar (Ultra-Luxe)",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice City",
+      "area": "Manoir de Dante Fresh, Starfish Island",
+      "description": "Au manoir de Dante Fresh sur Starfish Island.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/#standout-vehicle-248"
+    },
+    "prerequisites": [
+      "Key Cloner (option « Clone Key ») débloqué pendant le chapitre 3 de l'histoire principale (game8)."
+    ],
+    "steps": [],
+    "rewards": [],
+    "images": [
+      {
+        "url": "https://www.gtabase.com/images/gta-6/maps/spots/gta-6-pegassi-dantes-vitello-standout-vehicle-location-map.webp",
+        "caption": "Carte de localisation gtabase : Dante's Vitello",
+        "source": "https://www.gtabase.com/gta-6/vehicles/dantes-vitello"
+      },
+      {
+        "url": "https://www.gtabase.com/images/gta-6/vehicles/standouts/dantes-vitello.jpg",
+        "caption": "Photo du véhicule : Dante's Vitello",
+        "source": "https://www.gtabase.com/gta-6/vehicles/dantes-vitello"
+      }
+    ],
+    "sources": [
+      "https://www.gtabase.com/gta-6/vehicles/dantes-vitello",
+      "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+    ],
+    "confidence": "medium",
+    "notes": "Vitesse 8.6 (gtabase). Vitello de base : $43,750 (thetab)."
+  },
+  {
+    "id": "status-rsx",
+    "name": "Status RSX",
+    "name_fr": "Itali RSX livrée course",
+    "category": "vehicle",
+    "subcategory": "supercar (Stock Car)",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Port Gellhorn / Emerald Springs",
+      "area": "Gellhorn International Raceway",
+      "description": "Au circuit Gellhorn International Raceway ; un membre gtabase l'a trouvée sur le plateau d'une dépanneuse.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-290"
+    },
+    "prerequisites": [
+      "Key Cloner (option « Clone Key ») débloqué pendant le chapitre 3 de l'histoire principale (game8)."
+    ],
+    "steps": [],
+    "rewards": [],
+    "images": [
+      {
+        "url": "https://www.gtabase.com/images/gta-6/maps/spots/gta-6-grotti-status-rsx-standout-vehicle-location-map.webp",
+        "caption": "Carte de localisation gtabase : Status RSX",
+        "source": "https://www.gtabase.com/gta-6/vehicles/status-rsx"
+      },
+      {
+        "url": "https://www.gtabase.com/images/gta-6/vehicles/standouts/status-rsx.jpg",
+        "caption": "Photo du véhicule : Status RSX",
+        "source": "https://www.gtabase.com/gta-6/vehicles/status-rsx"
+      }
+    ],
+    "sources": [
+      "https://www.gtabase.com/gta-6/vehicles/status-rsx",
+      "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+    ],
+    "confidence": "medium",
+    "notes": "Vitesse 8.7."
+  },
+  {
+    "id": "gold-rush-tempesta",
+    "name": "Gold Rush Tempesta",
+    "name_fr": "Tempesta plaquée or",
+    "category": "vehicle",
+    "subcategory": "supercar (Blinged Up)",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice Beach",
+      "area": "Devant un restaurant d'Ocean Beach",
+      "description": "Devant un restaurant d'Ocean Beach ; gtabase la dit présente à deux endroits.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-240"
+    },
+    "prerequisites": [
+      "Key Cloner (option « Clone Key ») débloqué pendant le chapitre 3 de l'histoire principale (game8)."
+    ],
+    "steps": [],
+    "rewards": [],
+    "images": [
+      {
+        "url": "https://www.gtabase.com/images/gta-6/maps/spots/gta-6-pegassi-gold-rush-tempesta-standout-vehicle-location-map.webp",
+        "caption": "Carte de localisation gtabase : Gold Rush Tempesta",
+        "source": "https://www.gtabase.com/gta-6/vehicles/gold-rush-tempesta"
+      },
+      {
+        "url": "https://www.gtabase.com/images/gta-6/vehicles/standouts/gold-rush-tempesta.jpg",
+        "caption": "Photo du véhicule : Gold Rush Tempesta",
+        "source": "https://www.gtabase.com/gta-6/vehicles/gold-rush-tempesta"
+      }
+    ],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle",
+      "https://www.gtabase.com/gta-6/vehicles/gold-rush-tempesta"
+    ],
+    "confidence": "medium",
+    "notes": "Deux ancres gtabase : #standout-vehicle-240 (liste) et #standout-vehicle-089 (fiche) ; gtabase indique « found at two spots ». Tempesta de base : $38,750."
+  },
+  {
+    "id": "gilded-dubsta",
+    "name": "Gilded Dubsta",
+    "name_fr": "Dubsta en or massif",
+    "category": "vehicle",
+    "subcategory": "SUV (Blinged Up)",
+    "character": "both",
+    "chapter_from": 3,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice City",
+      "area": "Résidence fortunée, Starfish Island",
+      "description": "Dans le garage, à côté de deux jet-skis dorés.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-128"
+    },
+    "prerequisites": [
+      "Key Cloner (option « Clone Key ») débloqué pendant le chapitre 3 de l'histoire principale (game8).",
+      "Tracker standard à gérer"
+    ],
+    "steps": [],
+    "rewards": [],
+    "images": [
+      {
+        "url": "https://www.gtabase.com/images/gta-6/maps/spots/gta-6-benefactor-gilded-dubsta-standout-vehicle-location-map.webp",
+        "caption": "Carte de localisation gtabase : Gilded Dubsta",
+        "source": "https://www.gtabase.com/gta-6/vehicles/gilded-dubsta"
+      },
+      {
+        "url": "https://www.gtabase.com/images/gta-6/vehicles/standouts/gilded-dubsta.jpg",
+        "caption": "Photo du véhicule : Gilded Dubsta",
+        "source": "https://www.gtabase.com/gta-6/vehicles/gilded-dubsta"
+      }
+    ],
+    "sources": [
+      "https://www.gtabase.com/gta-6/vehicles/gilded-dubsta",
+      "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+    ],
+    "confidence": "medium",
+    "notes": "gtabase la cite dans « Standouts worth the trip » (« solid gold »)."
+  },
+  {
+    "id": "freddies-dubsta",
+    "name": "Freddie's Dubsta",
+    "name_fr": "Dubsta du bunker survivaliste de Freddie",
+    "category": "vehicle",
+    "subcategory": "SUV (Blinged Up)",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Ambrosia",
+      "area": "Bunker de Freddie",
+      "description": "Cachée dans le bunker de Freddie, prêt pour l'effondrement de la société.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-165"
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [],
+    "images": [
+      {
+        "url": "https://www.gtabase.com/images/gta-6/maps/spots/gta-6-benefactor-freddies-dubsta-standout-vehicle-location-map.webp",
+        "caption": "Carte de localisation gtabase : Freddie's Dubsta",
+        "source": "https://www.gtabase.com/gta-6/vehicles/freddies-dubsta"
+      },
+      {
+        "url": "https://www.gtabase.com/images/gta-6/vehicles/standouts/freddies-dubsta.jpg",
+        "caption": "Photo du véhicule : Freddie's Dubsta",
+        "source": "https://www.gtabase.com/gta-6/vehicles/freddies-dubsta"
+      }
+    ],
+    "sources": [
+      "https://www.gtabase.com/gta-6/vehicles/freddies-dubsta",
+      "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+    ],
+    "confidence": "low",
+    "notes": "Une seule source, sans détail d'accès au bunker."
+  },
+  {
+    "id": "spiderweb-coquette",
+    "name": "Spiderweb Coquette",
+    "name_fr": "Coquette toile d'araignée (garage à code)",
+    "category": "vehicle",
+    "subcategory": "sports car (Retro)",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Leonida Keys",
+      "area": "Maison après une fête, Key Lento",
+      "description": "Dans le garage du rez-de-chaussée. Le code de la porte arrière est sur les photos à l'étage ; entrer par l'escalier extérieur.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-107"
+    },
+    "prerequisites": [],
+    "steps": [
+      "Monter à l'étage par l'escalier extérieur.",
+      "Lire le code sur les photos.",
+      "Entrer dans le garage par la porte arrière."
+    ],
+    "rewards": [],
+    "images": [
+      {
+        "url": "https://www.gtabase.com/images/gta-6/maps/spots/gta-6-invetero-spiderweb-coquette-standout-vehicle-location-map.webp",
+        "caption": "Carte de localisation gtabase : Spiderweb Coquette",
+        "source": "https://www.gtabase.com/gta-6/vehicles/spiderweb-coquette"
+      },
+      {
+        "url": "https://www.gtabase.com/images/gta-6/vehicles/standouts/spiderweb-coquette.jpg",
+        "caption": "Photo du véhicule : Spiderweb Coquette",
+        "source": "https://www.gtabase.com/gta-6/vehicles/spiderweb-coquette"
+      }
+    ],
+    "sources": [
+      "https://www.gtabase.com/gta-6/vehicles/spiderweb-coquette",
+      "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+    ],
+    "confidence": "medium",
+    "notes": "Un commentaire gtabase non modéré donne le code 092319 (non vérifié). Attention si on la prend au chapitre 1 : impossible de l'enregistrer avant le chapitre 2."
+  },
+  {
+    "id": "red-apple-orchard-rancher",
+    "name": "Red Apple Orchard Rancher",
+    "name_fr": "Declasse Rancher '86 publicitaire (code 360782)",
+    "category": "vehicle",
+    "subcategory": "SUV (Topper)",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Port Gellhorn",
+      "area": "Garage du Red Apple Orchard (Manifest Canyon)",
+      "description": "Dans le garage du Red Apple Orchard. Code de la porte : 360782.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-018"
+    },
+    "prerequisites": [],
+    "steps": [
+      "Aller au Red Apple Orchard.",
+      "Entrer le code 360782 sur la porte du garage."
+    ],
+    "rewards": [],
+    "images": [
+      {
+        "url": "https://www.gtabase.com/images/gta-6/maps/spots/gta-6-declasse-red-apple-orchard-rancher-standout-vehicle-location-map.webp",
+        "caption": "Carte de localisation gtabase : Red Apple Orchard Rancher",
+        "source": "https://www.gtabase.com/gta-6/vehicles/red-apple-orchard-rancher"
+      },
+      {
+        "url": "https://www.gtabase.com/images/gta-6/vehicles/standouts/red-apple-orchard-rancher.jpg",
+        "caption": "Photo du véhicule : Red Apple Orchard Rancher",
+        "source": "https://www.gtabase.com/gta-6/vehicles/red-apple-orchard-rancher"
+      }
+    ],
+    "sources": [
+      "https://www.gtabase.com/gta-6/vehicles/red-apple-orchard-rancher",
+      "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+    ],
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "pixel-elegy",
+    "name": "Pixel Elegy",
+    "name_fr": "Annis Elegy '90 pixel art (conteneur SCOOP)",
+    "category": "vehicle",
+    "subcategory": "coupe (Street Racer)",
+    "character": "both",
+    "chapter_from": 3,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Capri",
+      "area": "Chantier de Capri",
+      "description": "Dans un conteneur jaune au fond du chantier : déplacer les toilettes de chantier et la caisse avec un véhicule, puis utiliser le Cut-Off Tool.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-292"
+    },
+    "prerequisites": [
+      "Cut-Off Tool obtenu dans la mission « Meet the Heders » (chapitre 3) pour ouvrir les conteneurs SCOOP jaunes."
+    ],
+    "steps": [
+      "Pousser les toilettes portables et la caisse avec un véhicule.",
+      "Découper la porte du conteneur au Cut-Off Tool."
+    ],
+    "rewards": [],
+    "images": [
+      {
+        "url": "https://www.gtabase.com/images/gta-6/maps/spots/gta-6-annis-pixel-elegy-standout-vehicle-location-map.webp",
+        "caption": "Carte de localisation gtabase : Pixel Elegy",
+        "source": "https://www.gtabase.com/gta-6/vehicles/pixel-elegy"
+      },
+      {
+        "url": "https://www.gtabase.com/images/gta-6/vehicles/standouts/pixel-elegy.jpg",
+        "caption": "Photo du véhicule : Pixel Elegy",
+        "source": "https://www.gtabase.com/gta-6/vehicles/pixel-elegy"
+      }
+    ],
+    "sources": [
+      "https://www.gtabase.com/gta-6/vehicles/pixel-elegy",
+      "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle",
+      "https://game8.co/games/GTA-6/archives/639464"
+    ],
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "black-moth-kamacho",
+    "name": "Black Moth Kamacho",
+    "name_fr": "Canis Kamacho de La Polilla Negra",
+    "category": "vehicle",
+    "subcategory": "off-road (All-Terrain)",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Grassrivers / Mariana County",
+      "area": "La Polilla Negra Watson Bay Safehouse, nord de Watson Bay",
+      "description": "Côté ouest du manoir, gardé par des mercenaires de La Polilla Negra. On peut entrer par l'arrière en escaladant la clôture bâchée.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/#standout-vehicle-071"
+    },
+    "prerequisites": [
+      "Opération illégale / Robbery Opportunity La Polilla Negra (impossible pendant une mission)"
+    ],
+    "steps": [],
+    "rewards": [],
+    "images": [
+      {
+        "url": "https://img.game8.co/xg0i1ejaay4565jef7gg61wuvhph",
+        "caption": "Black Moth Kamacho",
+        "source": "https://game8.co/games/GTA-6/archives/638760"
+      },
+      {
+        "url": "https://img.game8.co/th4q9n4vj6ymbzacsu5xqe7bkhvp",
+        "caption": "Vue carte",
+        "source": "https://game8.co/games/GTA-6/archives/638760"
+      },
+      {
+        "url": "https://img.game8.co/p9dcjtjufrueg3bskt4iqykwh91g",
+        "caption": "Vue en jeu",
+        "source": "https://game8.co/games/GTA-6/archives/638760"
+      },
+      {
+        "url": "https://img.game8.co/o3xxvnzgxzqjegy5awe0riv6k4zq",
+        "caption": "Entrée par l'arrière",
+        "source": "https://game8.co/games/GTA-6/archives/638760"
+      },
+      {
+        "url": "https://www.gtabase.com/images/gta-6/maps/spots/gta-6-canis-black-moth-kamacho-standout-vehicle-location-map.webp",
+        "caption": "Carte de localisation gtabase : Black Moth Kamacho",
+        "source": "https://www.gtabase.com/gta-6/vehicles/black-moth-kamacho"
+      },
+      {
+        "url": "https://www.gtabase.com/images/gta-6/vehicles/standouts/black-moth-kamacho.jpg",
+        "caption": "Photo du véhicule : Black Moth Kamacho",
+        "source": "https://www.gtabase.com/gta-6/vehicles/black-moth-kamacho"
+      }
+    ],
+    "sources": [
+      "https://game8.co/games/GTA-6/archives/638760",
+      "https://game8.co/games/GTA-6/archives/639240",
+      "https://www.gtabase.com/gta-6/vehicles/black-moth-kamacho",
+      "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+    ],
+    "confidence": "high",
+    "notes": "game8 : meilleur tout-terrain (Off-Road 8.3, grand coffre)."
+  },
+  {
+    "id": "smuggler-caracara",
+    "name": "Smuggler Caracara",
+    "name_fr": "Vapid Caracara 4x4 des Kolts",
+    "category": "vehicle",
+    "subcategory": "off-road (All-Terrain)",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": 5550,
+    "value_kind": "price",
+    "location": {
+      "region": "Port Gellhorn",
+      "area": "Brooks Boatworks (opération illégale), nord de Port Gellhorn",
+      "description": "Pick-up orange garé dans l'opération illégale Brooks Boatworks, sur les docks.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/#standout-vehicle-025"
+    },
+    "prerequisites": [
+      "Opération illégale Brooks Boatworks (Kolts)"
+    ],
+    "steps": [],
+    "rewards": [],
+    "images": [
+      {
+        "url": "https://img.game8.co/1i36hz70672q344qdgj5pcmlbfd6",
+        "caption": "Smuggler Caracara",
+        "source": "https://game8.co/games/GTA-6/archives/639205"
+      },
+      {
+        "url": "https://img.game8.co/mht2opxkgrcubvarouzrvyi4o016",
+        "caption": "Vue carte",
+        "source": "https://game8.co/games/GTA-6/archives/639205"
+      },
+      {
+        "url": "https://img.game8.co/omlsxf3e5k9ul9cji95bt5vnq8zu",
+        "caption": "Vue en jeu",
+        "source": "https://game8.co/games/GTA-6/archives/639205"
+      },
+      {
+        "url": "https://www.gtabase.com/images/gta-6/maps/spots/gta-6-vapid-smuggler-caracara-standout-vehicle-location-map.webp",
+        "caption": "Carte de localisation gtabase : Smuggler Caracara",
+        "source": "https://www.gtabase.com/gta-6/vehicles/smuggler-caracara"
+      },
+      {
+        "url": "https://www.gtabase.com/images/gta-6/vehicles/standouts/smuggler-caracara.jpg",
+        "caption": "Photo du véhicule : Smuggler Caracara",
+        "source": "https://www.gtabase.com/gta-6/vehicles/smuggler-caracara"
+      }
+    ],
+    "sources": [
+      "https://game8.co/games/GTA-6/archives/639205",
+      "https://www.gtabase.com/gta-6/vehicles/smuggler-caracara",
+      "https://game8.co/games/GTA-6/archives/639240"
+    ],
+    "confidence": "high",
+    "notes": "Enregistrement $5,550 (gtabase, Story Mode Price). Accès par clé."
+  },
+  {
+    "id": "searing-zombie-bobber",
+    "name": "Searing Zombie Bobber",
+    "name_fr": "Chopper d'un homme de main du Final Chapter",
+    "category": "vehicle",
+    "subcategory": "motorcycle (Chopper)",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Waning Sands / Belville",
+      "area": "Farm Fix Meth Lab (opération illégale), nord de Belville",
+      "description": "Dans l'entrepôt, côté est près de la sortie.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-033"
+    },
+    "prerequisites": [
+      "Opération illégale Farm Fix Meth Lab (Final Chapter)"
+    ],
+    "steps": [],
+    "rewards": [],
+    "images": [
+      {
+        "url": "https://img.game8.co/rp67r3t1p2j96rxveww383r1y6m0",
+        "caption": "Searing Zombie Bobber",
+        "source": "https://game8.co/games/GTA-6/archives/639399"
+      },
+      {
+        "url": "https://img.game8.co/dkjli37ju1l3pkucawlbpvdhshcg",
+        "caption": "Vue carte",
+        "source": "https://game8.co/games/GTA-6/archives/639399"
+      },
+      {
+        "url": "https://img.game8.co/yxmapecn7uq6hy53i3bergjco887",
+        "caption": "Vue en jeu",
+        "source": "https://game8.co/games/GTA-6/archives/639399"
+      }
+    ],
+    "sources": [
+      "https://game8.co/games/GTA-6/archives/639399",
+      "https://game8.co/games/GTA-6/archives/640475",
+      "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+    ],
+    "confidence": "high",
+    "notes": null
+  },
+  {
+    "id": "hung-carbon-rs",
+    "name": "Hung Carbon RS",
+    "name_fr": "Moto pendue à un arbre (Fine Art)",
+    "category": "vehicle",
+    "subcategory": "motorcycle (Fine Art)",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Waning Sands / Belville",
+      "area": "Champ désert au nord-ouest de Belville, près d'un bar de bikers",
+      "description": "Enchaînée et suspendue à une branche ; tirer sur les chaînes pour la faire tomber avant de la conduire.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-031"
+    },
+    "prerequisites": [],
+    "steps": [
+      "Tirer sur les chaînes qui retiennent la moto.",
+      "La récupérer une fois tombée."
+    ],
+    "rewards": [],
+    "images": [
+      {
+        "url": "https://img.game8.co/62rji4lb21nilmuten0we1o6l0sr",
+        "caption": "Hung Carbon RS",
+        "source": "https://game8.co/games/GTA-6/archives/639403"
+      },
+      {
+        "url": "https://img.game8.co/juqewv4of1jjb7m744zvekozeu52",
+        "caption": "Vue carte",
+        "source": "https://game8.co/games/GTA-6/archives/639403"
+      },
+      {
+        "url": "https://img.game8.co/o65q4wagb9gakiemvrchibqtlfqf",
+        "caption": "Vue en jeu",
+        "source": "https://game8.co/games/GTA-6/archives/639403"
+      },
+      {
+        "url": "https://www.gtabase.com/images/gta-6/maps/spots/gta-6-nagasaki-hung-carbon-rs-standout-vehicle-location-map.webp",
+        "caption": "Carte de localisation gtabase : Hung Carbon RS",
+        "source": "https://www.gtabase.com/gta-6/vehicles/hung-carbon-rs"
+      },
+      {
+        "url": "https://www.gtabase.com/images/gta-6/vehicles/standouts/hung-carbon-rs.jpg",
+        "caption": "Photo du véhicule : Hung Carbon RS",
+        "source": "https://www.gtabase.com/gta-6/vehicles/hung-carbon-rs"
+      }
+    ],
+    "sources": [
+      "https://game8.co/games/GTA-6/archives/639403",
+      "https://www.gtabase.com/gta-6/vehicles/hung-carbon-rs",
+      "https://game8.co/games/GTA-6/archives/640475"
+    ],
+    "confidence": "high",
+    "notes": null
+  },
+  {
+    "id": "driveshaft-sovereign",
+    "name": "Driveshaft Sovereign",
+    "name_fr": "Western Sovereign 107 de Hunter Bradley",
+    "category": "vehicle",
+    "subcategory": "motorcycle (DriveShaft Famous)",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Port Gellhorn / South Kelly County",
+      "area": "Maison de plage, ouest de South Kelly County",
+      "description": "Garée devant une maison de plage.",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [],
+    "images": [
+      {
+        "url": "https://img.game8.co/llqc681kq6an1t18djk15zvxok89",
+        "caption": "Driveshaft Sovereign",
+        "source": "https://game8.co/games/GTA-6/archives/639155"
+      },
+      {
+        "url": "https://img.game8.co/k48hxkkkdm0k3grxei7ofugeeibt",
+        "caption": "Vue carte",
+        "source": "https://game8.co/games/GTA-6/archives/639155"
+      },
+      {
+        "url": "https://img.game8.co/vpopwipuit6st6z79rkh31optkmv",
+        "caption": "Vue en jeu",
+        "source": "https://game8.co/games/GTA-6/archives/639155"
+      }
+    ],
+    "sources": [
+      "https://game8.co/games/GTA-6/archives/639155",
+      "https://game8.co/games/GTA-6/archives/640475"
+    ],
+    "confidence": "medium",
+    "notes": "game8 : meilleur chopper (vitesse et maniabilité)."
+  },
+  {
+    "id": "magma-cliffhanger",
+    "name": "Magma Cliffhanger",
+    "name_fr": "Western Cliffhanger '72 finition magma",
+    "category": "vehicle",
+    "subcategory": "motorcycle (Retro, off-road)",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Grassrivers / Mariana County",
+      "area": "Sweetbay Rd, nord-ouest de Watson Bay",
+      "description": "Garée à côté d'une cabane au bord de l'eau.",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [],
+    "images": [
+      {
+        "url": "https://img.game8.co/w5vv1n3ovtcp3v8q1kp0f63h32j1",
+        "caption": "Magma Cliffhanger",
+        "source": "https://game8.co/games/GTA-6/archives/638810"
+      },
+      {
+        "url": "https://img.game8.co/ytcbir522kea8qka7k747a95lpmv",
+        "caption": "Vue carte",
+        "source": "https://game8.co/games/GTA-6/archives/638810"
+      },
+      {
+        "url": "https://img.game8.co/bdg157b0ivpwy8kdz9mdkr2ev2oq",
+        "caption": "Vue en jeu",
+        "source": "https://game8.co/games/GTA-6/archives/638810"
+      }
+    ],
+    "sources": [
+      "https://game8.co/games/GTA-6/archives/638810",
+      "https://game8.co/games/GTA-6/archives/640475"
+    ],
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "emilios-lectro",
+    "name": "Emilio's Lectro",
+    "name_fr": "Principe Lectro d'Emilio",
+    "category": "vehicle",
+    "subcategory": "motorcycle (Race Bikes)",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice City",
+      "area": "Emilio's Auto Center, Rockridge",
+      "description": "Chez Emilio's Auto Center à Rockridge.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/#standout-vehicle-106"
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [],
+    "images": [
+      {
+        "url": "https://www.gtabase.com/images/gta-6/maps/spots/gta-6-principe-emilios-lectro-standout-vehicle-location-map.webp",
+        "caption": "Carte de localisation gtabase : Emilio's Lectro",
+        "source": "https://www.gtabase.com/gta-6/vehicles/emilios-lectro"
+      },
+      {
+        "url": "https://www.gtabase.com/images/gta-6/vehicles/standouts/emilios-lectro.jpg",
+        "caption": "Photo du véhicule : Emilio's Lectro",
+        "source": "https://www.gtabase.com/gta-6/vehicles/emilios-lectro"
+      }
+    ],
+    "sources": [
+      "https://www.gtabase.com/gta-6/vehicles/emilios-lectro",
+      "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+    ],
+    "confidence": "medium",
+    "notes": "Vitesse 7.4 (gtabase). game8 a aussi une page dédiée (archives/640575), non consultée."
+  },
+  {
+    "id": "atlantic-volatus",
+    "name": "Atlantic Volatus",
+    "name_fr": "Hélicoptère Volatus camouflage océan",
+    "category": "vehicle",
+    "subcategory": "helicopter (Ultra-Luxe)",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice City",
+      "area": "Hangar du VCIA (aéroport international)",
+      "description": "Dans un hangar du VCIA.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-266"
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [],
+    "images": [
+      {
+        "url": "https://www.gtabase.com/images/gta-6/maps/spots/gta-6-buckingham-atlantic-volatus-standout-vehicle-location-map.webp",
+        "caption": "Carte de localisation gtabase : Atlantic Volatus",
+        "source": "https://www.gtabase.com/gta-6/vehicles/atlantic-volatus"
+      },
+      {
+        "url": "https://www.gtabase.com/images/gta-6/vehicles/standouts/atlantic-volatus.jpg",
+        "caption": "Photo du véhicule : Atlantic Volatus",
+        "source": "https://www.gtabase.com/gta-6/vehicles/atlantic-volatus"
+      }
+    ],
+    "sources": [
+      "https://www.gtabase.com/gta-6/vehicles/atlantic-volatus",
+      "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+    ],
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "dragonfly-volatus",
+    "name": "Dragonfly Volatus",
+    "name_fr": "Hélicoptère Volatus nacré sur un toit",
+    "category": "vehicle",
+    "subcategory": "helicopter (Ultra-Luxe)",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice City",
+      "area": "Toit de New Quay Plaza, Downtown",
+      "description": "Au sommet de New Quay Plaza.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-265"
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [],
+    "images": [
+      {
+        "url": "https://www.gtabase.com/images/gta-6/maps/spots/gta-6-buckingham-dragonfly-volatus-standout-vehicle-location-map.webp",
+        "caption": "Carte de localisation gtabase : Dragonfly Volatus",
+        "source": "https://www.gtabase.com/gta-6/vehicles/dragonfly-volatus"
+      },
+      {
+        "url": "https://www.gtabase.com/images/gta-6/vehicles/standouts/dragonfly-volatus.jpg",
+        "caption": "Photo du véhicule : Dragonfly Volatus",
+        "source": "https://www.gtabase.com/gta-6/vehicles/dragonfly-volatus"
+      }
+    ],
+    "sources": [
+      "https://www.gtabase.com/gta-6/vehicles/dragonfly-volatus",
+      "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+    ],
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "cellerica-shamal",
+    "name": "Cellerica Shamal",
+    "name_fr": "Jet privé de Cecilia (Cellerica)",
+    "category": "vehicle",
+    "subcategory": "aircraft (jet privé, Ultra-Luxe)",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Waning Sands (selon gtabase)",
+      "area": "Voir carte gtabase",
+      "description": "Jet Buckingham Shamal de Cecilia, cheffe de l'organisation Cellerica.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-197"
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [],
+    "images": [
+      {
+        "url": "https://www.gtabase.com/images/gta-6/maps/spots/gta-6-buckingham-cellerica-shamal-standout-vehicle-location-map.webp",
+        "caption": "Carte de localisation gtabase : Cellerica Shamal",
+        "source": "https://www.gtabase.com/gta-6/vehicles/cellerica-shamal"
+      },
+      {
+        "url": "https://www.gtabase.com/images/gta-6/vehicles/standouts/cellerica-shamal.jpg",
+        "caption": "Photo du véhicule : Cellerica Shamal",
+        "source": "https://www.gtabase.com/gta-6/vehicles/cellerica-shamal"
+      }
+    ],
+    "sources": [
+      "https://www.gtabase.com/gta-6/vehicles/cellerica-shamal",
+      "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+    ],
+    "confidence": "low",
+    "notes": "La source ne précise pas le lieu exact (aéroport/hangar)."
+  },
+  {
+    "id": "blazing-mallard",
+    "name": "Blazing Mallard",
+    "name_fr": "Avion Mallard à flammes",
+    "category": "vehicle",
+    "subcategory": "aircraft (Hot Rods)",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Grassrivers / Mariana County",
+      "area": "Aérodrome de Bobcat Key",
+      "description": "Dans le hangar de l'aérodrome de Bobcat Key.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-111"
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [],
+    "images": [
+      {
+        "url": "https://www.gtabase.com/images/gta-6/maps/spots/gta-6-lapwing-blazing-mallard-standout-vehicle-location-map.webp",
+        "caption": "Carte de localisation gtabase : Blazing Mallard",
+        "source": "https://www.gtabase.com/gta-6/vehicles/blazing-mallard"
+      },
+      {
+        "url": "https://www.gtabase.com/images/gta-6/vehicles/standouts/blazing-mallard.jpg",
+        "caption": "Photo du véhicule : Blazing Mallard",
+        "source": "https://www.gtabase.com/gta-6/vehicles/blazing-mallard"
+      }
+    ],
+    "sources": [
+      "https://www.gtabase.com/gta-6/vehicles/blazing-mallard",
+      "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+    ],
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "bogskimmer-sea-sparrow",
+    "name": "Bogskimmer Sea Sparrow",
+    "name_fr": "Hélicoptère amphibie aux couleurs du marais",
+    "category": "vehicle",
+    "subcategory": "helicopter (Swamp Style)",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Grassrivers",
+      "area": "Ponton de Buckskin Swamp",
+      "description": "Sur un ponton de Buckskin Swamp.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-234"
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [],
+    "images": [
+      {
+        "url": "https://www.gtabase.com/images/gta-6/maps/spots/gta-6-nagasaki-bogskimmer-sea-sparrow-standout-vehicle-location-map.webp",
+        "caption": "Carte de localisation gtabase : Bogskimmer Sea Sparrow",
+        "source": "https://www.gtabase.com/gta-6/vehicles/bogskimmer-sea-sparrow"
+      },
+      {
+        "url": "https://www.gtabase.com/images/gta-6/vehicles/standouts/bogskimmer-sea-sparrow.jpg",
+        "caption": "Photo du véhicule : Bogskimmer Sea Sparrow",
+        "source": "https://www.gtabase.com/gta-6/vehicles/bogskimmer-sea-sparrow"
+      }
+    ],
+    "sources": [
+      "https://www.gtabase.com/gta-6/vehicles/bogskimmer-sea-sparrow",
+      "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+    ],
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "rhino-tank",
+    "name": "Rhino Tank",
+    "name_fr": "Char d'assaut Rhino (Mile Zero Air Station)",
+    "category": "vehicle",
+    "subcategory": "military (tank)",
+    "character": "both",
+    "chapter_from": 1,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Leonida Keys / Mariana County",
+      "area": "Mile Zero Air Station, Goose Key",
+      "description": "Entrer par la porte sud, tourner à droite et prendre le tremplin (stunt jump) pour entrer dans la base ; à l'atterrissage, aller à gauche du grand bâtiment et traverser la clôture : les chars sont alignés à droite le long de la clôture.",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [
+      "Aucun (dès le chapitre 1, selon game8 pour la base)"
+    ],
+    "steps": [
+      "Aller à Mile Zero Air Station, au sud-ouest de Mariana County.",
+      "Prendre le tremplin près de l'entrée sud.",
+      "Rejoindre la rangée de chars et en prendre un : 5 étoiles de recherche immédiates.",
+      "Le trophée « Challenging Tank » se débloque après un moment dans le char ; on ne peut pas sortir de la base en char, il faut fuir en avion (vidéo)."
+    ],
+    "rewards": [
+      "Trophée/succès Challenging Tank"
+    ],
+    "images": [
+      {
+        "url": "https://img.game8.co/da9yxps80md1fk8pfz4x2m07nrqs",
+        "caption": "Mile Zero Air Station sur la carte",
+        "source": "https://game8.co/games/GTA-6/archives/638780"
+      },
+      {
+        "url": "https://img.game8.co/32x2gfhw1juwt4uipduwfj7maafz",
+        "caption": "Tremplin d'entrée de la base",
+        "source": "https://game8.co/games/GTA-6/archives/638780"
+      },
+      {
+        "url": "https://www.gtabase.com/images/gta-6/vehicles/military/rhino-tank.jpg",
+        "caption": "Rhino Tank",
+        "source": "https://www.gtabase.com/vehicles/gta-6/rhino-tank"
+      }
+    ],
+    "sources": [
+      "https://game8.co/games/GTA-6/archives/638780",
+      "https://www.youtube.com/watch?v=czS1q74rIAc",
+      "https://www.gamesradar.com/games/grand-theft-auto/gta-6-tank-rhino/",
+      "https://www.ign.com/wikis/gta-6/How_to_Get_a_Rhino_Tank",
+      "https://www.gtabase.com/vehicles/gta-6/rhino-tank"
+    ],
+    "confidence": "high",
+    "notes": "Mile Zero confirmé par game8 (Tanks/APCs dans la base), une vidéo YouTube, les extraits de recherche GamesRadar (« rows of GTA 6 tanks… right from the start ») et IGN (« Mile Zero Air Station »). Pages GamesRadar et IGN non lisibles par le scraper, seuls les extraits de recherche ont été vus. gtabase indique seulement « Mount Kalaga ;) » comme spawn (contradictoire ou clin d'œil). Ne peut pas être enregistré (tracker militaire)."
+  },
+  {
+    "id": "military-fighter-jet-p996-lazer",
+    "name": "P-996 Lazer (Military Fighter Jet)",
+    "name_fr": "Avion de chasse militaire",
+    "category": "vehicle",
+    "subcategory": "military (jet)",
+    "character": "both",
+    "chapter_from": 1,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Leonida Keys / Mariana County",
+      "area": "Mile Zero Air Station, Goose Key",
+      "description": "Le premier chasseur militaire se trouve à Mile Zero Air Station, au sud-ouest de Mariana County ; suivre la route principale depuis la maison de Jason vers le sud-ouest.",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [
+      "Aucun, disponible dès le chapitre 1"
+    ],
+    "steps": [
+      "Entrer dans la base par le tremplin au sud.",
+      "Voler le jet : 5 étoiles immédiates, pouvant monter à 6."
+    ],
+    "rewards": [],
+    "images": [
+      {
+        "url": "https://img.game8.co/90x3v341p0whsgkx42vsxra5x6hy",
+        "caption": "Mile Zero Air Station",
+        "source": "https://game8.co/games/GTA-6/archives/638764"
+      },
+      {
+        "url": "https://img.game8.co/adix30f0lzs0bdkvb1l9qznzcrcu",
+        "caption": "Vol d'un jet sur une base",
+        "source": "https://game8.co/games/GTA-6/archives/638764"
+      },
+      {
+        "url": "https://www.gtabase.com/images/gta-6/vehicles/planes/p-996-lazer.jpg",
+        "caption": "P-996 Lazer",
+        "source": "https://www.gtabase.com/gta-6/vehicles/p-996-lazer"
+      }
+    ],
+    "sources": [
+      "https://game8.co/games/GTA-6/archives/638764",
+      "https://game8.co/games/GTA-6/archives/638780",
+      "https://www.gtabase.com/gta-6/vehicles/p-996-lazer"
+    ],
+    "confidence": "medium",
+    "notes": "game8 l'appelle « Military Fighter Jet » sans nom de modèle ; gtabase liste le P-996 Lazer comme seul jet militaire, sans lieu. Le lien entre les deux est une déduction. Non enregistrable (tracker militaire)."
+  }
+]

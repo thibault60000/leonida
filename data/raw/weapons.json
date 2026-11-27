@@ -1,0 +1,5615 @@
+[
+  {
+    "id": "cursed-knife",
+    "name": "Cursed Knife",
+    "name_fr": "Couteau maudit (easter egg du navire fantôme)",
+    "category": "weapon",
+    "subcategory": "melee · easter-egg",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Little Hardin Island (au nord de Vinewood Beach)",
+      "area": "Phare de St. Lucia, Little Hardin Island ; épave à l'est du phare",
+      "description": "Couteau légendaire au fond de l'eau, dans une petite épave coulée à l'est du phare de St. Lucia (pointe est de Little Hardin Island). Accès au phare : aller à Vinewood Beach puis nager jusqu'à l'île juste au nord.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-076"
+    },
+    "prerequisites": [
+      "Être au phare entre 22 h et 4 h (heure du jeu)",
+      "Un bateau (un hors-bord est disponible en face de l'île de la maison abandonnée)"
+    ],
+    "steps": [
+      "Après 22 h, grimper par l'échelle au sommet du phare de St. Lucia et regarder les deux fantômes se battre jusqu'à leur chute.",
+      "Redescendre, ramasser la photo des deux marins au sol et la retourner.",
+      "Aller à la maison abandonnée sur l'île juste à l'ouest du phare, enfoncer la porte et lire le journal des marins dans la cheminée (à droite).",
+      "Prendre le hors-bord en face et naviguer plein est depuis le phare (entre 22 h et 4 h) : brouillard et moteur coupé signalent le bon endroit.",
+      "Plonger sous le bateau jusqu'à l'épave et ramasser le couteau qui brille."
+    ],
+    "rewards": [
+      "Cursed Knife (couteau légendaire)",
+      "Possibilité de voir le navire fantôme aux jumelles depuis le phare"
+    ],
+    "images": [
+      {
+        "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/11/gta-6-ghost-ship-st-lucia-lighthouse.jpg?w=1024",
+        "caption": "Phare de St. Lucia",
+        "source": "https://www.vice.com/en/article/gta-6-cursed-knife-ghost-ship-easter-egg/"
+      },
+      {
+        "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/11/gta-6-ghost-ship-easter-egg-quest-location.jpg?w=1024",
+        "caption": "Carte : point de départ de la quête",
+        "source": "https://www.vice.com/en/article/gta-6-cursed-knife-ghost-ship-easter-egg/"
+      },
+      {
+        "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/11/gta-6-ghost-ship-easter-egg-step-4.jpg?w=1024",
+        "caption": "Carte : maison abandonnée (journal)",
+        "source": "https://www.vice.com/en/article/gta-6-cursed-knife-ghost-ship-easter-egg/"
+      },
+      {
+        "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/11/gta-6-ghost-ship-easter-egg-step-5-ship-location.jpg?w=1024",
+        "caption": "Emplacement du hors-bord",
+        "source": "https://www.vice.com/en/article/gta-6-cursed-knife-ghost-ship-easter-egg/"
+      },
+      {
+        "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/11/gta-6-ghost-ship-location.jpg?w=1024",
+        "caption": "Carte : zone du navire fantôme",
+        "source": "https://www.vice.com/en/article/gta-6-cursed-knife-ghost-ship-easter-egg/"
+      },
+      {
+        "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/11/gta-6-cursed-knife-location.jpg?w=1024",
+        "caption": "Le couteau dans l'épave",
+        "source": "https://www.vice.com/en/article/gta-6-cursed-knife-ghost-ship-easter-egg/"
+      }
+    ],
+    "sources": [
+      "https://www.vice.com/en/article/gta-6-cursed-knife-ghost-ship-easter-egg/",
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon"
+    ],
+    "confidence": "high",
+    "notes": "Vice : quête entre 22 h et 4 h, journal dans une maison abandonnée à l'ouest. gtabase : lire le journal de bord près du phare la nuit puis plonger à 1 h 30 précisément. gtabase classe le point dans la zone 'Waning Sands', ce qui ne colle pas avec la description Vice (près de Vinewood Beach)."
+  },
+  {
+    "id": "hellspawn-comshot-12",
+    "name": "Hellspawn Comshot 12",
+    "name_fr": "Fusil de l'enfer (easter egg de Satan)",
+    "category": "weapon",
+    "subcategory": "shotgun · easter-egg",
+    "character": "both",
+    "chapter_from": 2,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Port Gellhorn / North Kelly County",
+      "area": "Garage 'Welcome to Hellhole' (nord de Port Gellhorn) puis campement de montagne avec trône sculpté (North Kelly County)",
+      "description": "Fusil à pompe de combat unique, posé à côté du trône rituel d'un campement de montagne de North Kelly County, après avoir vaincu Satan en enfer.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-006"
+    },
+    "prerequisites": [
+      "Chapitre 2 atteint (Port Gellhorn)",
+      "Entre 22 h et 4 h, garage ouvert avec deux satanistes à l'intérieur (sinon partir et revenir)"
+    ],
+    "steps": [
+      "Entrer dans le garage tagué 'Welcome to Hellhole' au nord de Port Gellhorn et parler à Beelzebub et Dave : répondre 'Having Fun?'.",
+      "Boire un verre et répondre OUI quand ils demandent si vous êtes dans le satanisme.",
+      "Monter à l'arrière du van qui arrive ; au feu de camp, utiliser 'Stare into the Fire'.",
+      "En enfer (fusil à munitions illimitées), traverser les portails jusqu'à Satan ; tirer sur les démons explosifs quand ils sont près des chèvres pour rendre Satan vulnérable, puis lui tirer dessus.",
+      "Au réveil, ramasser le Hellspawn Comshot 12 à côté du trône rituel."
+    ],
+    "rewards": [
+      "Hellspawn Comshot 12",
+      "Bonus permanent de santé",
+      "Nouveau style de tatouage",
+      "T-shirt Hell Circle"
+    ],
+    "images": [
+      {
+        "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/11/gta-6-hellspawn-shotgun-quest-house.jpg?w=1024",
+        "caption": "Maison 'Welcome to Hellhole'",
+        "source": "https://www.vice.com/en/article/gta-6-hellspawn-shotgun-satan-easter-egg/"
+      },
+      {
+        "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/11/gta-6-hellspawn-shotgun-house-location.jpg?w=1024",
+        "caption": "Carte : emplacement de la maison",
+        "source": "https://www.vice.com/en/article/gta-6-hellspawn-shotgun-satan-easter-egg/"
+      },
+      {
+        "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/11/gta-6-hellspawn-comshot-12-shotgun-location.jpg?w=1024",
+        "caption": "Fusil à côté du trône",
+        "source": "https://www.vice.com/en/article/gta-6-hellspawn-shotgun-satan-easter-egg/"
+      }
+    ],
+    "sources": [
+      "https://www.vice.com/en/article/gta-6-hellspawn-shotgun-satan-easter-egg/",
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "high",
+    "notes": "detonated décrit le prérequis comme 'manger au trône en bois' (side challenge) — formulation différente de Vice/gtabase (mission secrète 'Defeat Satan')."
+  },
+  {
+    "id": "russos-1922",
+    "name": "Russo's 1922",
+    "name_fr": "Pistolet du président Russo",
+    "category": "weapon",
+    "subcategory": "pistol · secret-quest",
+    "character": "both",
+    "chapter_from": 1,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Waning Sands (Sharktooth Island)",
+      "area": "Premier bunker présidentiel, Sharktooth Island (petite île au nord de Waning Sands)",
+      "description": "Pistolet unique dans le coffre du bureau du président, dans le bunker tagué de Sharktooth Island (y aller en nageant).",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-040"
+    },
+    "prerequisites": [
+      "Quête du président Russo lancée (disponible dès le chapitre 1, sans marqueur)"
+    ],
+    "steps": [
+      "De jour, parler à l'homme assis sur le muret du monument Friends-of-Freedom (Catalan Boulevard, est de Downtown Vice City) et choisir l'option sur le président Russo (Jose Bermudez).",
+      "Fouiller l'appartement de Jose à Little Cuba (bâtiment saumon avec drapeaux cubains au sud d'Euroform Automotive, escalier extérieur à droite, 2e porte à droite) : plans du bunker, téléphone, photo 'Sharktooth Island', magnétophone (écouter tout le discours : date de naissance de Russo = 3 janvier 1917).",
+      "À Sharktooth Island, entrer le code 010317 sur le pavé de la porte du bunker.",
+      "Rétablir le courant (couloir, à droite) puis aller au bureau du président.",
+      "S'asseoir au bureau, prendre un cigare dans le tiroir, décrocher le téléphone rouge, puis écouter en entier le magnétophone qui bipe.",
+      "Lire le dossier du tiroir (protocole 2 : ordre 2-3-4-1 appliqué à 5297) et ouvrir le coffre avec le code 2975."
+    ],
+    "rewards": [
+      "Russo's 1922",
+      "Photo indiquant le 2e bunker (au dos : OBSESS = code 085355)"
+    ],
+    "images": [
+      {
+        "url": "https://www.pcgames.de/screenshots/970x546/2026/11/Grand-Theft-Auto-VI_20261125152514-pcgh.jpg",
+        "caption": "Monument où rencontrer Jose",
+        "source": "https://www.pcgames.de/GTA-6-Spiel-55239/Tipps/GTA-6-A-dead-president-an-absurd-conspiracy-and-a-tank-as-a-reward-1561097/"
+      },
+      {
+        "url": "https://www.pcgames.de/screenshots/970x546/2026/11/Grand-Theft-Auto-VI_20261125153439-pcgh.jpg",
+        "caption": "Emplacement de l'appartement de Jose",
+        "source": "https://www.pcgames.de/GTA-6-Spiel-55239/Tipps/GTA-6-A-dead-president-an-absurd-conspiracy-and-a-tank-as-a-reward-1561097/"
+      },
+      {
+        "url": "https://www.pcgames.de/screenshots/970x546/2026/11/Grand-Theft-Auto-VI_20261125154313-pcgh.jpg",
+        "caption": "Premier bunker présidentiel",
+        "source": "https://www.pcgames.de/GTA-6-Spiel-55239/Tipps/GTA-6-A-dead-president-an-absurd-conspiracy-and-a-tank-as-a-reward-1561097/"
+      }
+    ],
+    "sources": [
+      "https://www.pcgames.de/GTA-6-Spiel-55239/Tipps/GTA-6-A-dead-president-an-absurd-conspiracy-and-a-tank-as-a-reward-1561097/",
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "high",
+    "notes": "Nommé 'President Russo's Pistol' sur gtabase/beebom et 'Russo's 1992' sur detonated ; pcgames écrit 'Russo's 1922' (cohérent avec le modèle Duke 1922)."
+  },
+  {
+    "id": "cold-war-556",
+    "name": "Cold War 556",
+    "name_fr": "Fusil d'assaut 'Guerre froide'",
+    "category": "weapon",
+    "subcategory": "assault-rifle · secret-quest",
+    "character": "both",
+    "chapter_from": 1,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "North Mariana County (Big Pine)",
+      "area": "Second bunker présidentiel, bois à l'ouest de Big Pine (au sud de l'Ammu-Nation de la route)",
+      "description": "Carabine unique au fond du hangar du second bunker (où se trouve le char Hauners Ridgway), adossée à une caisse en bois.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-012"
+    },
+    "prerequisites": [
+      "Code 085355 obtenu dans le premier bunker (photo 'OBSESS')"
+    ],
+    "steps": [
+      "Repérer l'Ammu-Nation de la route près de Big Pine et entrer dans les bois au sud ; la porte blanche visible sur la carte est la sortie verrouillée.",
+      "Un peu au nord-est, trouver la trappe au sol ; le pavé numérique est sur un arbre juste à côté (y aller de jour, ou utiliser le mode Focus).",
+      "Entrer 085355, descendre, rétablir le courant au fond du bunker (lampe torche conseillée).",
+      "Écouter tout le magnétophone, passer accroupi sous le rideau métallique entrouvert et appuyer sur le gros bouton rouge de la salle de contrôle.",
+      "Dans le hangar ouvert, prendre le Cold War 556 au fond (munitions et grenades aussi)."
+    ],
+    "rewards": [
+      "Cold War 556",
+      "Char Hauners Ridgway (réapparaît, non enregistrable)"
+    ],
+    "images": [
+      {
+        "url": "https://www.pcgames.de/screenshots/970x546/2026/11/Grand-Theft-Auto-VI_20261125160926-pcgh.jpg",
+        "caption": "Second bunker présidentiel (entrée)",
+        "source": "https://www.pcgames.de/GTA-6-Spiel-55239/Tipps/GTA-6-A-dead-president-an-absurd-conspiracy-and-a-tank-as-a-reward-1561097/"
+      },
+      {
+        "url": "https://www.pcgames.de/screenshots/970x546/2026/11/Grand-Theft-Auto-VI_20261125160933-pcgh.jpg",
+        "caption": "Second bunker présidentiel",
+        "source": "https://www.pcgames.de/GTA-6-Spiel-55239/Tipps/GTA-6-A-dead-president-an-absurd-conspiracy-and-a-tank-as-a-reward-1561097/"
+      }
+    ],
+    "sources": [
+      "https://www.pcgames.de/GTA-6-Spiel-55239/Tipps/GTA-6-A-dead-president-an-absurd-conspiracy-and-a-tank-as-a-reward-1561097/",
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "high",
+    "notes": "detonated et gtabase le décrivent juste à l'intérieur du bunker de Big Pine ; pcgames le place au fond du hangar. Le bunker reste accessible après la quête."
+  },
+  {
+    "id": "brainwasher-1922",
+    "name": "Brainwasher 1922",
+    "name_fr": "Pistolet 'lavage de cerveau'",
+    "category": "weapon",
+    "subcategory": "pistol · secret-quest",
+    "character": "both",
+    "chapter_from": 1,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "North Mariana County (Big Pine)",
+      "area": "Second bunker présidentiel, pièce de la télé hypnotique",
+      "description": "Pistolet unique psychédélique posé à côté de la télé après la séquence de lavage de cerveau du second bunker.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-071"
+    },
+    "prerequisites": [
+      "Hangar du second bunker ouvert (étape du Cold War 556)"
+    ],
+    "steps": [
+      "Dans la salle de contrôle, appuyer sur le second bouton pour ouvrir la porte verrouillée au début du bunker ; s'asseoir sur la chaise '???' devant la télé.",
+      "Dans l'installation onirique : répondre au téléphone rouge de la chambre de départ, puis utiliser l'horloge de la réception pour aller dans le futur.",
+      "Dans le futur, entrer par la fenêtre cassée du bureau et répondre au téléphone (chiffres 9, 6, 7) ; revenir au passé via l'horloge.",
+      "Ouvrir la salle de contrôle avec le code 090607, répondre au téléphone, puis se connecter à l'ordinateur avec 'President Russo 0612' : choisir 'Open Your Eyes' puis 'Find the Source'.",
+      "Entrer dans le labo, répondre au téléphone, aller dans le futur et fixer/zoomer la photo du personnage jusqu'à ce que l'écran rougisse pour ouvrir la mallette.",
+      "Revenir au passé, choisir 'Break the Cycle', suivre et abattre le président Russo.",
+      "Au réveil, prendre le Brainwasher 1922 à côté de la télé, puis rapporter le dossier à Jose (Little Cuba)."
+    ],
+    "rewards": [
+      "Brainwasher 1922",
+      "Tatouage 'Brainwashed'",
+      "Hausse permanente du Focus maximum"
+    ],
+    "images": [
+      {
+        "url": "https://www.pcgames.de/screenshots/970x546/2026/11/GTA-Praesident-Russo-Missionen-24--pcgh.jpg",
+        "caption": "Second bunker / pièce de la télé",
+        "source": "https://www.pcgames.de/GTA-6-Spiel-55239/Tipps/GTA-6-A-dead-president-an-absurd-conspiracy-and-a-tank-as-a-reward-1561097/"
+      }
+    ],
+    "sources": [
+      "https://www.pcgames.de/GTA-6-Spiel-55239/Tipps/GTA-6-A-dead-president-an-absurd-conspiracy-and-a-tank-as-a-reward-1561097/",
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations"
+    ],
+    "confidence": "high",
+    "notes": "pcgames mentionne aussi 'un pistolet' dans une mallette du labo (étape 7) sans le nommer. detonated écrit 'Brainwasher 1992' et situe le bunker à 'Tola Bay, North Mariana County' ; game8 le liste au chapitre 1."
+  },
+  {
+    "id": "mister-mangrove-laird-350",
+    "name": "Mister Mangrove Laird 350",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "sniper-rifle · side-mission",
+    "character": "Lucia",
+    "chapter_from": 2,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Mariana County (Cottonmouth Lake)",
+      "area": "Près de Cottonmouth Lake",
+      "description": "Fusil de précision sportif camouflé donné par Kirk dans son hélicoptère à la fin de la mission 'Help Kirk Find Mr. Mangrove'.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-073"
+    },
+    "prerequisites": [
+      "Mission secondaire de Kirk 'Help Kirk Find Mr. Mangrove' (de nuit)"
+    ],
+    "steps": [
+      "Lancer la mission de Kirk de nuit près de Cottonmouth Lake et la terminer : Kirk remet le fusil."
+    ],
+    "rewards": [
+      "Mister Mangrove Laird 350"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations"
+    ],
+    "confidence": "high",
+    "notes": "detonated : Lucia, chapitre 2."
+  },
+  {
+    "id": "cpd-moreland-850",
+    "name": "CPD Moreland 850",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "shotgun · secret-mission",
+    "character": "both",
+    "chapter_from": 2,
+    "missable": true,
+    "missable_after": "By Invitation Only (Capri Cops Secret Mission) — si on s'échappe sans le prendre",
+    "missable_chapter": 2,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Capri",
+      "area": "Commissariat secret de Capri (mission 'By Invitation Only' / Capri Cops)",
+      "description": "Fusil à pompe unique dans le coffre ouvert d'une voiture de police, à droite de la sortie des cellules cachées, à côté de votre équipement.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-078"
+    },
+    "prerequisites": [
+      "Mission 'Coffee Break' terminée (chapitre 2)",
+      "Avoir 1 ou 2 étoiles de recherche de la police de Capri et se rendre"
+    ],
+    "steps": [
+      "Se faire arrêter par la police de Capri avec 1-2 étoiles et se rendre.",
+      "S'évader des cellules cachées.",
+      "Avant de fuir, ouvrir le coffre de la voiture de police à droite de la sortie et prendre le fusil (côté droit, près de vos affaires)."
+    ],
+    "rewards": [
+      "CPD Moreland 850"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://game8.co/games/GTA-6/archives/638531"
+    ],
+    "confidence": "high",
+    "notes": "game8 : manquable si on ne le ramasse pas pendant la récupération de l'équipement ; gtabase : 'ou vous risquez de le perdre définitivement'. detonated ne l'avait pas localisé."
+  },
+  {
+    "id": "hunters-laird-350",
+    "name": "Hunter's Laird 350",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "sniper-rifle · random-event",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Grassrivers (près de Hamlet)",
+      "area": "Route de Grassrivers, entre le sud de Hamlet et le premier aérodrome",
+      "description": "Fusil de précision offert par un chasseur blessé après un accident de chasse (événement aléatoire 'Costumed Deer Hunter').",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-079"
+    },
+    "prerequisites": [
+      "Déclencher l'événement aléatoire (coup de feu d'accident de chasse sur une route)"
+    ],
+    "steps": [
+      "Répondre à l'événement des deux chasseurs.",
+      "Conduire le chasseur blessé aux urgences : il donne le fusil."
+    ],
+    "rewards": [
+      "Hunter's Laird 350"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "high",
+    "notes": "gtabase a deux marqueurs (#13 zone Hamlet, ancre weapon-spawn-016 ; #25 zone Watson Bay). detonated : 'aider le chasseur ou battre les chasseurs'. beebom cite aussi un 'Hunter's Sniper Rifle' en récompense au sud de Lummox County (peut-être un autre événement)."
+  },
+  {
+    "id": "island-poacher-ff-50",
+    "name": "Island Poacher FF-50",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "sniper-rifle · random-event",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Hyde Island",
+      "area": "Hyde Island (côte)",
+      "description": "Fusil de précision lourd récupéré sur le chasseur après avoir survécu à la chasse à l'homme de Hyde Island (on est endormi par une fléchette sur le rivage).",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-072"
+    },
+    "prerequisites": [],
+    "steps": [
+      "Approcher le rivage de Hyde Island : se faire endormir par une fléchette tranquillisante.",
+      "Survivre à la chasse et tuer le chasseur, puis le fouiller."
+    ],
+    "rewards": [
+      "Island Poacher FF-50"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations"
+    ],
+    "confidence": "high",
+    "notes": "detonated écrit 'Hide Island'. gtabase classe le point dans la zone 'Ambrosia'."
+  },
+  {
+    "id": "little-friend-w-10",
+    "name": "Little Friend W-10",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "smg · world-puzzle",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice Beach (Ocean Beach)",
+      "area": "Sunlite Motel, Shore Drive, chambre du 2e étage (escalier sous l'auvent rouge)",
+      "description": "Micro-SMG unique au sol d'une chambre de scène de crime du Sunlite Motel.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-011"
+    },
+    "prerequisites": [
+      "Interagir avec la porte vers midi-13 h"
+    ],
+    "steps": [
+      "Monter au 2e étage du Sunlite Motel (escalier sous l'auvent rouge).",
+      "Interagir avec la porte vers midi-13 h.",
+      "Redescendre par l'escalier du fond pour déclencher une scène : la porte s'ouvre, l'arme est au sol."
+    ],
+    "rewards": [
+      "Little Friend W-10"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "couch-potato-mustang-357",
+    "name": "Couch Potato Mustang .357",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "revolver · world-puzzle",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Port Gellhorn",
+      "area": "Mobil-home de Dunk, Tanglewood Lane",
+      "description": "Revolver unique caché dans un canapé suspendu dans un arbre devant le mobil-home.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#weapon-spawn-078"
+    },
+    "prerequisites": [],
+    "steps": [
+      "Tirer sur la corde qui retient le canapé dans l'arbre.",
+      "S'asseoir sur le canapé tombé pour trouver le revolver."
+    ],
+    "rewards": [
+      "Couch Potato Mustang .357"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "turnt-nipper-38",
+    "name": "Turnt Nipper .38",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "pistol · world-puzzle",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Mariana County (Bobcat Bight)",
+      "area": "Paramoteur/parapente écrasé dans un arbre, pointe nord de Bobcat Bay / près de Bobcat Bight",
+      "description": "Pistolet compact coloré sur le siège d'un paramoteur coincé dans un arbre.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#weapon-spawn-076"
+    },
+    "prerequisites": [],
+    "steps": [
+      "Tirer dans les cordes du paramoteur suspendu pour le faire tomber.",
+      "Récupérer le pistolet sur le siège."
+    ],
+    "rewards": [
+      "Turnt Nipper .38"
+    ],
+    "images": [
+      {
+        "url": "https://i0.wp.com/detonated.com/wp-content/uploads/2026/11/PistolLocation2.png?ssl=1",
+        "caption": "Emplacement du Turnt Nipper .38",
+        "source": "https://detonated.com/gta-6-secret-loot-rooms-early-cash-weapons/"
+      },
+      {
+        "url": "https://i0.wp.com/detonated.com/wp-content/uploads/2026/11/PistolVehicle.png?ssl=1",
+        "caption": "Paramoteur dans l'arbre",
+        "source": "https://detonated.com/gta-6-secret-loot-rooms-early-cash-weapons/"
+      }
+    ],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/",
+      "https://detonated.com/gta-6-secret-loot-rooms-early-cash-weapons/"
+    ],
+    "confidence": "high",
+    "notes": "Le guide des salles de butin de detonated le situe à 'Watson Bay' ; gtabase zone 'Capri'."
+  },
+  {
+    "id": "crabshack-vf5",
+    "name": "Crabshack VF5",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "smg · world-puzzle",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Pelican Valley",
+      "area": "Avant-poste de recherche abandonné, marais de Pelican Valley",
+      "description": "SMG militaire unique (habillage déchets nucléaires) dans la cabane à code de l'avant-poste, avec 8 000 $ en billets marqués.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#weapon-spawn-024"
+    },
+    "prerequisites": [
+      "Résoudre l'énigme ordinateur/coffre de l'avant-poste"
+    ],
+    "steps": [
+      "Ouvrir le coffre de l'avant-poste (code 0072 selon detonated) pour obtenir le code de porte.",
+      "Ouvrir la cabane avec le code 0212."
+    ],
+    "rewards": [
+      "Crabshack VF5",
+      "8 000 $ en billets marqués"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "black-eagle-import-m306-tmr",
+    "name": "Black Eagle Import M306 TMR",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "tactical-rifle · world-puzzle",
+    "character": "Lucia",
+    "chapter_from": 1,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Balsero",
+      "area": "Entrepôt Black Eagle, Balsero",
+      "description": "Fusil tactique silencieux dans une pièce grillagée de l'entrepôt ; déplacer la pile de cartons avec le chariot élévateur.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#weapon-spawn-020"
+    },
+    "prerequisites": [],
+    "steps": [
+      "Entrer dans l'entrepôt Black Eagle.",
+      "Trouver la pièce grillagée avec le chariot élévateur.",
+      "Utiliser le chariot pour déplacer la pile de caisses et prendre le fusil."
+    ],
+    "rewards": [
+      "Black Eagle Import M306 TMR"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://game8.co/games/GTA-6/archives/638610"
+    ],
+    "confidence": "high",
+    "notes": "detonated : 'Lucia only ; staff call cops'. game8 le classe au chapitre 1. gtabase zone 'Emerald Springs'."
+  },
+  {
+    "id": "black-eagle-import-kalinga",
+    "name": "Black Eagle Import Kalinga .50",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "pistol · world-puzzle",
+    "character": "both",
+    "chapter_from": 1,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Balsero",
+      "area": "Bureau de l'entrepôt Black Eagle, Balsero",
+      "description": "Pistolet .50 unique dans le coffre du bureau ; le code se trouve sur le PC du bureau.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#weapon-spawn-050"
+    },
+    "prerequisites": [],
+    "steps": [
+      "Lire le code sur l'ordinateur du bureau.",
+      "Ouvrir le coffre."
+    ],
+    "rewards": [
+      "Black Eagle Import Kalinga .50"
+    ],
+    "images": [
+      {
+        "url": "https://static.beebom.com/wp-content/uploads/2026/11/Black-Eagle-Import-Kalinga-Rifle-in-leonard-county.jpg?w=1024",
+        "caption": "Entrepôt Black Eagle (la légende beebom évoque le M306)",
+        "source": "https://beebom.com/gta-6-legendary-weapons/"
+      }
+    ],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/",
+      "https://game8.co/games/GTA-6/archives/638610"
+    ],
+    "confidence": "high",
+    "notes": "gtabase indique 'Door code: 789987. Code: 031462' sans préciser lequel est celui du coffre."
+  },
+  {
+    "id": "conspiracist-type-9",
+    "name": "Conspiracist Type 9",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "smg · world-find",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Balsero",
+      "area": "Mobil-home aux antennes, au sud-ouest du Griffin Shooting Range",
+      "description": "Pistolet-mitrailleur dans une armurerie souterraine sous la trappe d'un mobil-home couvert d'antennes.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#weapon-spawn-028"
+    },
+    "prerequisites": [],
+    "steps": [
+      "Entrer dans le mobil-home aux antennes et ouvrir la trappe.",
+      "Descendre dans l'armurerie souterraine."
+    ],
+    "rewards": [
+      "Conspiracist Type 9"
+    ],
+    "images": [
+      {
+        "url": "https://i0.wp.com/detonated.com/wp-content/uploads/2026/11/image-13.png?ssl=1",
+        "caption": "Bunker de RV park (probablement le même lieu)",
+        "source": "https://detonated.com/gta-6-secret-loot-rooms-early-cash-weapons/"
+      }
+    ],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "high",
+    "notes": "gtabase l'appelle 'Conspiracist Type 9 SMG' (zone Emerald Springs). Le 'bunker de RV park au sud-ouest de Vice City' de detonated (lance-roquettes H-AT, grenades, 'Type 9' légendaire) correspond probablement au même lieu (non confirmé)."
+  },
+  {
+    "id": "convict-kalinga-50",
+    "name": "Convict Kalinga .50",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "pistol · world-find",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Kelly County",
+      "area": "Grange des prisonniers évadés, tunnel effondré",
+      "description": "Pistolet .50 près du prisonnier mort au bout du tunnel effondré sous la grange 'Escaped Prisoners'.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#weapon-spawn-051"
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [
+      "Convict Kalinga .50"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "medium",
+    "notes": "beebom : au nord de Hoop 48 (Kelly County), en face du stand 'Boiled Peanuts'. detonated ne l'avait pas localisé. gtabase zone 'Emerald Springs'."
+  },
+  {
+    "id": "donnies-hl-38",
+    "name": "Donnie's H&L .38",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "revolver · mission-missable",
+    "character": "Jason",
+    "chapter_from": 1,
+    "missable": true,
+    "missable_after": "Don Gone (si la voiture est détruite avant)",
+    "missable_chapter": 1,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Key Lento / Mariana County",
+      "area": "Coffre de la Blista rouge de Donnie (mission Don Gone)",
+      "description": "Revolver unique dans le coffre de la voiture de Donnie pendant la mission 'Don Gone'.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-039"
+    },
+    "prerequisites": [],
+    "steps": [
+      "Pendant 'Don Gone', ouvrir le coffre de la voiture de Donnie avant de s'en débarrasser et prendre le revolver."
+    ],
+    "rewards": [
+      "Donnie's H&L .38"
+    ],
+    "images": [],
+    "sources": [
+      "https://game8.co/games/GTA-6/archives/638531",
+      "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "high",
+    "notes": "Comicbook : penser aussi aux lunettes aviateur de Donnie dans la salle de bain du trailer."
+  },
+  {
+    "id": "montys-1922",
+    "name": "Monty's 1922",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "pistol · mission-missable",
+    "character": "Lucia",
+    "chapter_from": 3,
+    "missable": true,
+    "missable_after": "The Missing Link (en quittant la salle photo)",
+    "missable_chapter": 3,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Watson Bay",
+      "area": "Sloppy Molly's (salle photo), mission The Missing Link",
+      "description": "Pistolet doré au sol de la salle photo pendant la fusillade de 'The Missing Link'.",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [],
+    "steps": [
+      "Après avoir assommé Monty, abattre le premier ennemi de la fusillade.",
+      "Faire immédiatement demi-tour vers la salle photo et ramasser le pistolet au sol."
+    ],
+    "rewards": [
+      "Monty's 1922"
+    ],
+    "images": [],
+    "sources": [
+      "https://beebom.com/gta-6-chapter-3-missables-items/",
+      "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+      "https://detonated.com/gta-6-weapon-variant-locations"
+    ],
+    "confidence": "high",
+    "notes": "Nommé 'Monty's 1992 Pistol' (beebom, comicbook) et 'Monty's 1992' (detonated) ; le modèle de base s'appelle Duke 1922 ailleurs, d'où une incertitude sur 1922/1992."
+  },
+  {
+    "id": "gils-kalinga-50",
+    "name": "Gil's Kalinga .50",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "pistol · mission-missable",
+    "character": "Lucia",
+    "chapter_from": 3,
+    "missable": true,
+    "missable_after": "Safe Word (si on quitte l'entraînement avant d'ouvrir le coffre)",
+    "missable_chapter": 3,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice City",
+      "area": "Complexe de Raul, entraînement au perçage de coffre (mission Safe Word)",
+      "description": "Pistolet .50 dans le coffre d'entraînement de la mission 'Safe Word', avec 1 500 $.",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [],
+    "steps": [
+      "Ne pas quitter l'entraînement au perçage.",
+      "Percer le coffre, guider le câble, maintenir la porte ouverte.",
+      "Prendre le pistolet et l'argent."
+    ],
+    "rewards": [
+      "Gil's Kalinga .50",
+      "1 500 $"
+    ],
+    "images": [],
+    "sources": [
+      "https://beebom.com/gta-6-chapter-3-missables-items/",
+      "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+      "https://detonated.com/gta-6-weapon-variant-locations"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "franciscos-lmg-6",
+    "name": "Francisco's LMG 6",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "lmg · mission-missable",
+    "character": "Jason",
+    "chapter_from": 4,
+    "missable": true,
+    "missable_after": "VCIA Takedown (en montant dans le van)",
+    "missable_chapter": 4,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice City",
+      "area": "Aéroport international de Vice City (braquage VCIA Takedown)",
+      "description": "Mitrailleuse au sol pendant la fusillade finale au sol du braquage 'VCIA Takedown'.",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [],
+    "steps": [
+      "Quand le jeu repasse sur Jason qui couvre Andrea pendant le chargement des sacs, chercher l'arme au sol.",
+      "La ramasser avant de monter dans le van de fuite."
+    ],
+    "rewards": [
+      "Francisco's LMG 6"
+    ],
+    "images": [],
+    "sources": [
+      "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+      "https://detonated.com/gta-6-weapon-variant-locations"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "petes-kz-59",
+    "name": "Pete's KZ-59",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "assault-rifle · mission-missable",
+    "character": "Jason",
+    "chapter_from": 4,
+    "missable": true,
+    "missable_after": "Mission de Pilot Pete (nom contesté)",
+    "missable_chapter": 4,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Waning Sands",
+      "area": "Sundown Private Airfield (hangar, pièce à la porte rouge / bureau)",
+      "description": "Fusil d'assaut unique sur une table/un bureau de l'arrière-salle du hangar de Sundown Private Airfield, pendant une mission de Pilot Pete.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-074"
+    },
+    "prerequisites": [],
+    "steps": [
+      "Pendant la mission de Pilot Pete, fouiller l'arrière-salle du hangar avant de partir."
+    ],
+    "rewards": [
+      "Pete's KZ-59"
+    ],
+    "images": [],
+    "sources": [
+      "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon"
+    ],
+    "confidence": "medium",
+    "notes": "Mission contradictoire : comicbook = 'Passing the Torch' ; gtabase = 'The Last Mile' (près du coffre) ; detonated = 'mission de Pilot Pete, Jason, chapitre 4'. gtabase a un second marqueur 'Pete's KZ-59 Assault Rifle' (sur un bureau, ancre unique-weapon-081)."
+  },
+  {
+    "id": "killtelligence-sm-69",
+    "name": "Killtelligence SM-69",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "sniper-rifle · side-mission",
+    "character": "Jason",
+    "chapter_from": null,
+    "missable": true,
+    "missable_after": "The Cartel Heist (fin du chapitre 3), selon beebom",
+    "missable_chapter": 3,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Lummox County",
+      "area": "Bret Vogel (activité chasse)",
+      "description": "Fusil de chasse unique ajouté au casier quand Bret Vogel lance les activités de chasse.",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [],
+    "steps": [
+      "Rendre visite à Bret Vogel dans Lummox County avec Jason et faire sa courte mission."
+    ],
+    "rewards": [
+      "Killtelligence SM-69",
+      "Déblocage de la chasse"
+    ],
+    "images": [],
+    "sources": [
+      "https://beebom.com/gta-6-chapter-3-missables-items/",
+      "https://detonated.com/gta-6-weapon-variant-locations"
+    ],
+    "confidence": "medium",
+    "notes": "beebom le range dans les manquables du chapitre 3 ('à faire pendant le chapitre 3 si raté avant') sans dire explicitement qu'il devient impossible ensuite ; à vérifier."
+  },
+  {
+    "id": "bae-luxes-bat",
+    "name": "Bae-Luxe's Bat",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "melee · mission-reward",
+    "character": "both",
+    "chapter_from": 3,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice City (Crosstown)",
+      "area": "Crosstown",
+      "description": "Batte unique, récompense de la mission 'Cooties' (chapitre 3).",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [],
+    "steps": [
+      "Terminer la mission 'Cooties' à Crosstown."
+    ],
+    "rewards": [
+      "Bae-Luxe's Bat"
+    ],
+    "images": [],
+    "sources": [
+      "https://detonated.com/gta-6-weapon-variant-locations"
+    ],
+    "confidence": "medium",
+    "notes": "Source unique (detonated)."
+  },
+  {
+    "id": "furry-dw-9",
+    "name": "Furry DW-9",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "smg · random-event",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice City (Crosstown)",
+      "area": "Mirimar Drive, en face de l'appartement du chapitre 3",
+      "description": "SMG de combat aux dessins 'fursona', obtenu via un événement aléatoire 'furry' qui apparaît au hasard.",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [
+      "Furry DW-9"
+    ],
+    "images": [],
+    "sources": [
+      "https://detonated.com/gta-6-weapon-variant-locations"
+    ],
+    "confidence": "medium",
+    "notes": "Source unique (detonated) ; apparition aléatoire."
+  },
+  {
+    "id": "rauls-cqb-556",
+    "name": "Raul's CQB 556",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "assault-rifle · mission-reward",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice City",
+      "area": "Yacht de Raul",
+      "description": "Carabine remise pendant la mission de poursuite de Raul (gardée sur son yacht).",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [
+      "Raul's CQB 556"
+    ],
+    "images": [],
+    "sources": [
+      "https://detonated.com/gta-6-weapon-variant-locations"
+    ],
+    "confidence": "medium",
+    "notes": "Source unique ; arme de mission non manquable selon la logique gtabase (les armes données en mission ne figurent pas sur sa carte)."
+  },
+  {
+    "id": "mahi-nipper-38",
+    "name": "Mahi Nipper .38",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "pistol · store-exclusive",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": 1160,
+    "value_kind": "price",
+    "location": {
+      "region": "Key Lento",
+      "area": "Chuck's Tackle & Shot",
+      "description": "Variante unique vendue uniquement chez Chuck's Tackle & Shot.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-047"
+    },
+    "prerequisites": [
+      "Mission 'Gear Up' (selon detonated)"
+    ],
+    "steps": [
+      "Acheter l'arme chez Chuck's Tackle & Shot."
+    ],
+    "rewards": [
+      "Mahi Nipper .38"
+    ],
+    "images": [],
+    "sources": [
+      "https://game8.co/games/GTA-6/archives/640132",
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://tracker.gg/gta6/articles/gta-6-guns-prices-stats-where-to-buy"
+    ],
+    "confidence": "high",
+    "notes": "detonated : en vente après l'embuscade de la mission 'Gear Up'. Statistiques identiques au Nipper .38 de base (550 $) selon tracker.gg."
+  },
+  {
+    "id": "mossy-mediator",
+    "name": "Mossy Mediator",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "tactical-rifle · store-exclusive",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": 1980,
+    "value_kind": "price",
+    "location": {
+      "region": "Watson Bay (Southwind)",
+      "area": "Barrage Gun Supply",
+      "description": "Variante unique vendue uniquement chez Barrage Gun Supply.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-054"
+    },
+    "prerequisites": [],
+    "steps": [
+      "Acheter l'arme chez Barrage Gun Supply."
+    ],
+    "rewards": [
+      "Mossy Mediator"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://tracker.gg/gta6/articles/gta-6-guns-prices-stats-where-to-buy",
+      "https://detonated.com/gta-6-weapon-variant-locations"
+    ],
+    "confidence": "medium",
+    "notes": "Prix contradictoire : 1 980 $ (tracker.gg) vs 1 890 $ (detonated). game8 attribue plutôt le Shack Attack W-14 à Barrage Gun Supply."
+  },
+  {
+    "id": "shack-attack-w-14",
+    "name": "Shack Attack W-14",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "tactical-rifle · store-exclusive",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Watson Bay",
+      "area": "Richardson Hunting Supplies / Barrage Gun Supply",
+      "description": "Variante unique vendue uniquement chez Richardson Hunting Supplies (gtabase) ou Barrage Gun Supply (game8).",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-051"
+    },
+    "prerequisites": [],
+    "steps": [
+      "Acheter l'arme chez Richardson Hunting Supplies (gtabase) ou Barrage Gun Supply (game8)."
+    ],
+    "rewards": [
+      "Shack Attack W-14"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://game8.co/games/GTA-6/archives/640132"
+    ],
+    "confidence": "low",
+    "notes": "Contradiction de magasin : gtabase = Richardson Hunting Supplies ; game8 = Barrage Gun Supply (et 'None' pour Richardson). detonated ne l'avait pas trouvé. Prix inconnu."
+  },
+  {
+    "id": "sand-storm-es9",
+    "name": "Sand Storm ES9",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "pistol · store-exclusive",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": 1470,
+    "value_kind": "price",
+    "location": {
+      "region": "Hamlet",
+      "area": "Big Shots",
+      "description": "Variante unique vendue uniquement chez Big Shots (Hamlet).",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-066"
+    },
+    "prerequisites": [],
+    "steps": [
+      "Acheter l'arme chez Big Shots (Hamlet)."
+    ],
+    "rewards": [
+      "Sand Storm ES9"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://tracker.gg/gta6/articles/gta-6-guns-prices-stats-where-to-buy",
+      "https://game8.co/games/GTA-6/archives/640132"
+    ],
+    "confidence": "medium",
+    "notes": "game8 le place chez Vice City Firearms ; gtabase, detonated et tracker.gg chez Big Shots. Prix 1 470 $ confirmé par detonated et tracker.gg."
+  },
+  {
+    "id": "the-silver-1922",
+    "name": "The Silver 1922",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "pistol · store-exclusive",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": 2210,
+    "value_kind": "price",
+    "location": {
+      "region": "Hamlet",
+      "area": "Big Shots",
+      "description": "Variante unique vendue uniquement chez Big Shots (Hamlet).",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-067"
+    },
+    "prerequisites": [],
+    "steps": [
+      "Acheter l'arme chez Big Shots (Hamlet)."
+    ],
+    "rewards": [
+      "The Silver 1922"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://tracker.gg/gta6/articles/gta-6-guns-prices-stats-where-to-buy"
+    ],
+    "confidence": "high",
+    "notes": "detonated écrit 'The Silver 1992'. Prix 2 210 $ selon detonated (tracker.gg : ~2,1 × le prix de base)."
+  },
+  {
+    "id": "star-spangled-556",
+    "name": "Star Spangled 556",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "assault-rifle · store-exclusive",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": 3050,
+    "value_kind": "price",
+    "location": {
+      "region": "Hamlet / Southside",
+      "area": "Phil's Ammu-Nation",
+      "description": "Variante unique vendue uniquement chez Phil's Ammu-Nation.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-055"
+    },
+    "prerequisites": [],
+    "steps": [
+      "Acheter l'arme chez Phil's Ammu-Nation."
+    ],
+    "rewards": [
+      "Star Spangled 556"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "honky-tonk-mustang-357",
+    "name": "Honky Tonk Mustang .357",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "revolver · store-exclusive",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": 3780,
+    "value_kind": "price",
+    "location": {
+      "region": "Hamlet / Southside",
+      "area": "Phil's Ammu-Nation",
+      "description": "Variante unique vendue uniquement chez Phil's Ammu-Nation.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-062"
+    },
+    "prerequisites": [],
+    "steps": [
+      "Acheter l'arme chez Phil's Ammu-Nation."
+    ],
+    "rewards": [
+      "Honky Tonk Mustang .357"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "fincredible-laird-350",
+    "name": "Fincredible Laird 350",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "sniper-rifle · store-exclusive",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": 2000,
+    "value_kind": "price",
+    "location": {
+      "region": "Watson Bay",
+      "area": "Guns Aplenty!",
+      "description": "Variante unique vendue uniquement chez Guns Aplenty!.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-053"
+    },
+    "prerequisites": [],
+    "steps": [
+      "Acheter l'arme chez Guns Aplenty!."
+    ],
+    "rewards": [
+      "Fincredible Laird 350"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "woodhatch-longshot",
+    "name": "Woodhatch Longshot",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "shotgun · store-exclusive",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": 2990,
+    "value_kind": "price",
+    "location": {
+      "region": "Capri",
+      "area": "Woodhatch",
+      "description": "Variante unique vendue uniquement chez Woodhatch.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-046"
+    },
+    "prerequisites": [],
+    "steps": [
+      "Acheter l'arme chez Woodhatch."
+    ],
+    "rewards": [
+      "Woodhatch Longshot"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "moneymaker-w-10",
+    "name": "Moneymaker W-10",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "smg · store-exclusive",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": 1557,
+    "value_kind": "price",
+    "location": {
+      "region": "Gloriana Key / Tequesta",
+      "area": "Tequesta Guns & Ammo",
+      "description": "Variante unique vendue uniquement chez Tequesta Guns & Ammo.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-061"
+    },
+    "prerequisites": [],
+    "steps": [
+      "Acheter l'arme chez Tequesta Guns & Ammo."
+    ],
+    "rewards": [
+      "Moneymaker W-10"
+    ],
+    "images": [],
+    "sources": [
+      "https://game8.co/games/GTA-6/archives/640132",
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "neon-sunset-type-9",
+    "name": "Neon Sunset Type 9",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "smg · store-exclusive",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": 2310,
+    "value_kind": "price",
+    "location": {
+      "region": "Vice City (Salton)",
+      "area": "Vice City Firearms",
+      "description": "Variante unique vendue uniquement chez Vice City Firearms.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-060"
+    },
+    "prerequisites": [],
+    "steps": [
+      "Acheter l'arme chez Vice City Firearms."
+    ],
+    "rewards": [
+      "Neon Sunset Type 9"
+    ],
+    "images": [],
+    "sources": [
+      "https://game8.co/games/GTA-6/archives/640132",
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "little-cuba-hind",
+    "name": "Little Cuba Hind",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "assault-rifle · store-exclusive",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": 3570,
+    "value_kind": "price",
+    "location": {
+      "region": "Vice City (Little Cuba)",
+      "area": "Martez Empeños",
+      "description": "Variante unique vendue uniquement chez Martez Empeños.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-048"
+    },
+    "prerequisites": [],
+    "steps": [
+      "Acheter l'arme chez Martez Empeños."
+    ],
+    "rewards": [
+      "Little Cuba Hind"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "bruiser-super400",
+    "name": "Bruiser Super400",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "shotgun · store-exclusive",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": 5930,
+    "value_kind": "price",
+    "location": {
+      "region": "Vice City (Rockridge)",
+      "area": "Vice City Gun & Pawn",
+      "description": "Variante unique vendue uniquement chez Vice City Gun & Pawn.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-056"
+    },
+    "prerequisites": [],
+    "steps": [
+      "Acheter l'arme chez Vice City Gun & Pawn."
+    ],
+    "rewards": [
+      "Bruiser Super400"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations"
+    ],
+    "confidence": "high",
+    "notes": "Le plus cher des uniques en magasin listés par detonated (fourchette 1 260 $–5 930 $)."
+  },
+  {
+    "id": "spangled-vatra",
+    "name": "Spangled Vatra",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "smg · store-exclusive",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": 2520,
+    "value_kind": "price",
+    "location": {
+      "region": "Vice City (Balsero)",
+      "area": "Jackson Firearms",
+      "description": "Variante unique vendue uniquement chez Jackson Firearms.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#weapon-spawn-059"
+    },
+    "prerequisites": [],
+    "steps": [
+      "Acheter l'arme chez Jackson Firearms."
+    ],
+    "rewards": [
+      "Spangled Vatra"
+    ],
+    "images": [],
+    "sources": [
+      "https://game8.co/games/GTA-6/archives/640132",
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "pocketblast-dsg",
+    "name": "Pocketblast DSG",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "smg · store-exclusive",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice City / Balsero",
+      "area": "Griffin Shooting Range",
+      "description": "Variante unique vendue uniquement chez Griffin Shooting Range.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-049"
+    },
+    "prerequisites": [],
+    "steps": [
+      "Acheter l'arme chez Griffin Shooting Range."
+    ],
+    "rewards": [
+      "Pocketblast DSG"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon"
+    ],
+    "confidence": "medium",
+    "notes": "Vendu au stand de tir, qui ne figure pas dans la liste des 24 Ammu-Nation de gtabase. Source unique, prix inconnu."
+  },
+  {
+    "id": "nite-raptor-k17",
+    "name": "Nite Raptor K17",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "pistol · store-exclusive",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": 2050,
+    "value_kind": "price",
+    "location": {
+      "region": "Balsero / Belville",
+      "area": "Black Eagle",
+      "description": "Variante unique vendue uniquement chez Black Eagle.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-065"
+    },
+    "prerequisites": [],
+    "steps": [
+      "Acheter l'arme chez Black Eagle."
+    ],
+    "rewards": [
+      "Nite Raptor K17"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "nitepower-az1200",
+    "name": "Nitepower AZ1200",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "shotgun · store-exclusive",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": 4830,
+    "value_kind": "price",
+    "location": {
+      "region": "Balsero / Belville",
+      "area": "Black Eagle",
+      "description": "Variante unique vendue uniquement chez Black Eagle.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-057"
+    },
+    "prerequisites": [],
+    "steps": [
+      "Acheter l'arme chez Black Eagle."
+    ],
+    "rewards": [
+      "Nitepower AZ1200"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "backdoor-hobo",
+    "name": "Backdoor Hobo",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "shotgun · store-exclusive",
+    "character": "both",
+    "chapter_from": 1,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": 2502,
+    "value_kind": "price",
+    "location": {
+      "region": "Vice City (La Perle)",
+      "area": "Zenon's Pawn Shop",
+      "description": "Variante unique vendue uniquement chez Zenon's Pawn Shop.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-058"
+    },
+    "prerequisites": [],
+    "steps": [
+      "Acheter l'arme chez Zenon's Pawn Shop."
+    ],
+    "rewards": [
+      "Backdoor Hobo"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://game8.co/games/GTA-6/archives/638610"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "rogue-alpha-drx",
+    "name": "Rogue Alpha DRX",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "pistol · store-exclusive",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": 4410,
+    "value_kind": "price",
+    "location": {
+      "region": "Vice City (Downtown)",
+      "area": "Quickscope",
+      "description": "Variante unique vendue uniquement chez Quickscope.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-064"
+    },
+    "prerequisites": [],
+    "steps": [
+      "Acheter l'arme chez Quickscope."
+    ],
+    "rewards": [
+      "Rogue Alpha DRX"
+    ],
+    "images": [],
+    "sources": [
+      "https://game8.co/games/GTA-6/archives/640132",
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "vice-city-heathen",
+    "name": "Vice City Heathen",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "assault-rifle · store-exclusive",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": 5150,
+    "value_kind": "price",
+    "location": {
+      "region": "Vice Beach (Ocean Beach)",
+      "area": "Prestige Firearms",
+      "description": "Variante unique vendue uniquement chez Prestige Firearms.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-037"
+    },
+    "prerequisites": [],
+    "steps": [
+      "Acheter l'arme chez Prestige Firearms."
+    ],
+    "rewards": [
+      "Vice City Heathen"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "dazzler-dw-9",
+    "name": "Dazzler DW-9",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "smg · store-exclusive",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": 3680,
+    "value_kind": "price",
+    "location": {
+      "region": "Vice City (Stockyard)",
+      "area": "Iron & Oak",
+      "description": "Variante unique vendue uniquement chez Iron & Oak.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-068"
+    },
+    "prerequisites": [],
+    "steps": [
+      "Acheter l'arme chez Iron & Oak."
+    ],
+    "rewards": [
+      "Dazzler DW-9"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations"
+    ],
+    "confidence": "high",
+    "notes": "detonated l'écrit 'Dazzler DQ-9'."
+  },
+  {
+    "id": "iron-oak-wcr-1",
+    "name": "Iron & Oak WCR-1",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "revolver · store-exclusive",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": 1260,
+    "value_kind": "price",
+    "location": {
+      "region": "Vice City (Stockyard)",
+      "area": "Iron & Oak",
+      "description": "Variante unique vendue uniquement chez Iron & Oak.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-063"
+    },
+    "prerequisites": [],
+    "steps": [
+      "Acheter l'arme chez Iron & Oak."
+    ],
+    "rewards": [
+      "Iron & Oak WCR-1"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "basher-gorse-425",
+    "name": "Basher Gorse 425",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "shotgun · store-exclusive",
+    "character": "both",
+    "chapter_from": 1,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": 1790,
+    "value_kind": "price",
+    "location": {
+      "region": "Port Gellhorn",
+      "area": "Pawn & Gun (est du Cocaine Flamingo)",
+      "description": "Variante unique vendue uniquement chez Pawn & Gun - Port Gellhorn.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-001"
+    },
+    "prerequisites": [],
+    "steps": [
+      "Acheter l'arme chez Pawn & Gun - Port Gellhorn."
+    ],
+    "rewards": [
+      "Basher Gorse 425"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://tracker.gg/gta6/articles/gta-6-guns-prices-stats-where-to-buy",
+      "https://beebom.com/gta-6-legendary-weapons/",
+      "https://game8.co/games/GTA-6/archives/638610"
+    ],
+    "confidence": "high",
+    "notes": "Prix 1 790 $ selon tracker.gg (detonated : prix non listé). game8 le classe au chapitre 1."
+  },
+  {
+    "id": "darknite-drifter",
+    "name": "Darknite Drifter",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "shotgun · store-exclusive",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": 2420,
+    "value_kind": "price",
+    "location": {
+      "region": "Port Gellhorn",
+      "area": "Armurerie à l'entrée / périphérie nord-ouest de Port Gellhorn",
+      "description": "Variante unique vendue uniquement chez Gellhorn Outfitters.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#weapon-spawn-021"
+    },
+    "prerequisites": [],
+    "steps": [
+      "Acheter l'arme chez Gellhorn Outfitters."
+    ],
+    "rewards": [
+      "Darknite Drifter"
+    ],
+    "images": [],
+    "sources": [
+      "https://game8.co/games/GTA-6/archives/640132",
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "watcher-pro-moreland-850",
+    "name": "Watcher Pro Moreland 850",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "shotgun · store-exclusive",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": 1470,
+    "value_kind": "price",
+    "location": {
+      "region": "Belville / Leonard County",
+      "area": "Tactical Outlet Guns",
+      "description": "Variante unique vendue uniquement chez Tactical Outlet Guns.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-059"
+    },
+    "prerequisites": [],
+    "steps": [
+      "Acheter l'arme chez Tactical Outlet Guns."
+    ],
+    "rewards": [
+      "Watcher Pro Moreland 850"
+    ],
+    "images": [],
+    "sources": [
+      "https://game8.co/games/GTA-6/archives/640132",
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "jack-sheepe-hl-38",
+    "name": "Jack Sheepe H&L .38",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "revolver · store-exclusive",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": 2260,
+    "value_kind": "price",
+    "location": {
+      "region": "Ambrosia",
+      "area": "Biff's Gun Supply",
+      "description": "Variante unique vendue uniquement chez Biff's Gun Supply.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-045"
+    },
+    "prerequisites": [],
+    "steps": [
+      "Acheter l'arme chez Biff's Gun Supply."
+    ],
+    "rewards": [
+      "Jack Sheepe H&L .38"
+    ],
+    "images": [],
+    "sources": [
+      "https://game8.co/games/GTA-6/archives/640132",
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations"
+    ],
+    "confidence": "medium",
+    "notes": "detonated : 'Ultimate Edition only' ; game8 et gtabase le listent simplement en vente chez Biff's."
+  },
+  {
+    "id": "nightmare-kz-59",
+    "name": "Nightmare KZ-59",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "assault-rifle · store-exclusive",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Port Gellhorn",
+      "area": "Rodgers Ranch & Shooting Range",
+      "description": "Variante unique vendue uniquement chez Rodgers Ranch & Shooting Range.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-050"
+    },
+    "prerequisites": [],
+    "steps": [
+      "Acheter l'arme chez Rodgers Ranch & Shooting Range."
+    ],
+    "rewards": [
+      "Nightmare KZ-59"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon"
+    ],
+    "confidence": "medium",
+    "notes": "Source unique ; detonated ne l'avait pas localisé. Prix inconnu."
+  },
+  {
+    "id": "firebreak-sm-69",
+    "name": "Firebreak SM-69",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "sniper-rifle · store-exclusive",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": 3890,
+    "value_kind": "price",
+    "location": {
+      "region": "Ambrosia / Lummox County",
+      "area": "Rusty Willis Jr. Hunting Supplies",
+      "description": "Variante unique vendue uniquement chez Rusty Willis Jr. Hunting Supplies.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-052"
+    },
+    "prerequisites": [],
+    "steps": [
+      "Acheter l'arme chez Rusty Willis Jr. Hunting Supplies."
+    ],
+    "rewards": [
+      "Firebreak SM-69"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "kingfishers-akulus",
+    "name": "Kingfishers Akulus",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "revolver · illegal-op",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Mariana County (Cottonmouth Lake)",
+      "area": "Sunrise RV Park, nord de Cottonmouth Lake (dans un trailer)",
+      "description": "Variante unique à récupérer pendant/après l'opération illégale « Sunrise RV Park ».",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#weapon-spawn-073"
+    },
+    "prerequisites": [
+      "Nettoyer l'opération illégale « Sunrise RV Park »"
+    ],
+    "steps": [
+      "Éliminer les gardes de « Sunrise RV Park » et fouiller le site."
+    ],
+    "rewards": [
+      "Kingfishers Akulus"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "kingfishers-w-22",
+    "name": "Kingfishers W-22",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "small-game-rifle · illegal-op",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Wetman Bay",
+      "area": "Cabane de pêche Kingfishers, ouest de Wetman Bay (bâtiment principal relié au ponton)",
+      "description": "Variante unique à récupérer pendant/après l'opération illégale « Fishing Shacks (Wetman Bay) ».",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#weapon-spawn-014"
+    },
+    "prerequisites": [
+      "Nettoyer l'opération illégale « Fishing Shacks (Wetman Bay) »"
+    ],
+    "steps": [
+      "Éliminer les gardes de « Fishing Shacks (Wetman Bay) » et fouiller le site."
+    ],
+    "rewards": [
+      "Kingfishers W-22"
+    ],
+    "images": [
+      {
+        "url": "https://i0.wp.com/detonated.com/wp-content/uploads/2026/11/Rifle-Location.png?ssl=1",
+        "caption": "Emplacement de la cabane de Wetman Bay",
+        "source": "https://detonated.com/gta-6-secret-loot-rooms-early-cash-weapons/"
+      }
+    ],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/",
+      "https://detonated.com/gta-6-secret-loot-rooms-early-cash-weapons/"
+    ],
+    "confidence": "high",
+    "notes": "Aussi environ 2 000 $ sur place (detonated)."
+  },
+  {
+    "id": "kingfishers-laird-350",
+    "name": "Kingfishers Laird 350",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "sniper-rifle · illegal-op",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Hamlet (Gullet Marsh / Pelican Valley)",
+      "area": "Manatee Motel, sud de Hamlet",
+      "description": "Variante unique à récupérer pendant/après l'opération illégale « Manatee Motel ».",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#weapon-spawn-013"
+    },
+    "prerequisites": [
+      "Nettoyer l'opération illégale « Manatee Motel »"
+    ],
+    "steps": [
+      "Éliminer les gardes de « Manatee Motel » et fouiller le site."
+    ],
+    "rewards": [
+      "Kingfishers Laird 350"
+    ],
+    "images": [
+      {
+        "url": "https://static.beebom.com/wp-content/uploads/2026/11/Kingfishers-Laird-350-Sniper-gun-in-Mariana-County.jpg?w=1024",
+        "caption": "Kingfishers Laird 350 au Manatee Motel",
+        "source": "https://beebom.com/gta-6-legendary-weapons/"
+      },
+      {
+        "url": "https://i0.wp.com/detonated.com/wp-content/uploads/2026/11/image-14.png?ssl=1",
+        "caption": "Motel du sud de Hamlet",
+        "source": "https://detonated.com/gta-6-secret-loot-rooms-early-cash-weapons/"
+      }
+    ],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/",
+      "https://detonated.com/gta-6-secret-loot-rooms-early-cash-weapons/"
+    ],
+    "confidence": "high",
+    "notes": "Tuer le tigre échappé puis les renforts ; fusil entièrement amélioré dans la chambre à la porte ouverte (garder le mur à droite), avec ~2 000-3 000 $ et de la cocaïne. Lieu dit 'Pelican Valley' (gtabase) ou 'Gullet Marsh' (detonated, beebom)."
+  },
+  {
+    "id": "marabunta-grande-kz-59",
+    "name": "Marabunta Grande KZ-59",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "assault-rifle · illegal-op",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Hamlet",
+      "area": "Nova Auto Junkyard",
+      "description": "Variante unique à récupérer pendant/après l'opération illégale « Nova Auto Junkyard ».",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-033"
+    },
+    "prerequisites": [
+      "Nettoyer l'opération illégale « Nova Auto Junkyard »"
+    ],
+    "steps": [
+      "Éliminer les gardes de « Nova Auto Junkyard » et fouiller le site."
+    ],
+    "rewards": [
+      "Marabunta Grande KZ-59"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "la-polilla-negra-vf-g1",
+    "name": "La Polilla Negra VF-G1",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "assault-rifle · illegal-op",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Watson Bay",
+      "area": "Planque de La Polilla Negra (manoir clôturé), ouest de Hamlet / Watson Bay",
+      "description": "Variante unique à récupérer pendant/après l'opération illégale « La Polilla Negra Watson Bay Safehouse ».",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-043"
+    },
+    "prerequisites": [
+      "Nettoyer l'opération illégale « La Polilla Negra Watson Bay Safehouse »"
+    ],
+    "steps": [
+      "Éliminer les gardes de « La Polilla Negra Watson Bay Safehouse » et fouiller le site."
+    ],
+    "rewards": [
+      "La Polilla Negra VF-G1"
+    ],
+    "images": [
+      {
+        "url": "https://i0.wp.com/detonated.com/wp-content/uploads/2026/11/ARLocation.png?ssl=1",
+        "caption": "Emplacement du 'Golden VF-G1'",
+        "source": "https://detonated.com/gta-6-secret-loot-rooms-early-cash-weapons/"
+      }
+    ],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://detonated.com/gta-6-secret-loot-rooms-early-cash-weapons/"
+    ],
+    "confidence": "medium",
+    "notes": "Probablement le 'Golden VF-G1' (fusil d'assaut doré, étage d'un manoir clôturé de complexe du cartel, ouest de Watson Bay) du guide des salles de butin de detonated — rapprochement non confirmé."
+  },
+  {
+    "id": "la-polilla-negra-kz-59",
+    "name": "La Polilla Negra KZ-59",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "assault-rifle · illegal-op",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Watson Bay",
+      "area": "Palmer Fishing Warehouse (sur une caisse d'armes près du coffre)",
+      "description": "Variante unique à récupérer pendant/après l'opération illégale « Palmer Fishing Warehouse ».",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#weapon-spawn-063"
+    },
+    "prerequisites": [
+      "Nettoyer l'opération illégale « Palmer Fishing Warehouse »"
+    ],
+    "steps": [
+      "Éliminer les gardes de « Palmer Fishing Warehouse » et fouiller le site."
+    ],
+    "rewards": [
+      "La Polilla Negra KZ-59"
+    ],
+    "images": [
+      {
+        "url": "https://i0.wp.com/detonated.com/wp-content/uploads/2026/11/AKLocation.png?ssl=1",
+        "caption": "Emplacement du 'Golden AK-47'",
+        "source": "https://detonated.com/gta-6-secret-loot-rooms-early-cash-weapons/"
+      }
+    ],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/",
+      "https://detonated.com/gta-6-secret-loot-rooms-early-cash-weapons/"
+    ],
+    "confidence": "medium",
+    "notes": "Finition or ; probablement le 'Golden AK-47' (entrepôt d'un complexe du cartel, ouest de Watson Bay, à l'étage avec un coffre) de detonated — rapprochement non confirmé."
+  },
+  {
+    "id": "hostile-super400",
+    "name": "Hostile Super400",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "shotgun · illegal-op",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Grassrivers",
+      "area": "Mill Station Radar Base, nord de Watson Bay",
+      "description": "Variante unique à récupérer pendant/après l'opération illégale « Mill Station Radar Base ».",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-029"
+    },
+    "prerequisites": [
+      "Nettoyer l'opération illégale « Mill Station Radar Base »"
+    ],
+    "steps": [
+      "Éliminer les gardes de « Mill Station Radar Base » et fouiller le site."
+    ],
+    "rewards": [
+      "Hostile Super400"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "chronic-vatra",
+    "name": "Chronic Vatra",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "smg · illegal-op",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "North Mariana County",
+      "area": "Industrial Weed Grow",
+      "description": "Variante unique à récupérer pendant/après l'opération illégale « Industrial Weed Grow ».",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-025"
+    },
+    "prerequisites": [
+      "Nettoyer l'opération illégale « Industrial Weed Grow »"
+    ],
+    "steps": [
+      "Éliminer les gardes de « Industrial Weed Grow » et fouiller le site."
+    ],
+    "rewards": [
+      "Chronic Vatra"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "eris-fresh-dsg",
+    "name": "Eris Fresh DSG",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "smg · illegal-op",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice City (Southside)",
+      "area": "Illegal Goods Store, sud-est de l'aéroport VCI",
+      "description": "Variante unique à récupérer pendant/après l'opération illégale « Illegal Goods Store ».",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-024"
+    },
+    "prerequisites": [
+      "Nettoyer l'opération illégale « Illegal Goods Store »"
+    ],
+    "steps": [
+      "Éliminer les gardes de « Illegal Goods Store » et fouiller le site."
+    ],
+    "rewards": [
+      "Eris Fresh DSG"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "ptt-youngins-k17",
+    "name": "PTT Youngin$ K17",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "pistol · illegal-op",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice City (Southside)",
+      "area": "Kamar Devon Community Center, sud-est de l'aéroport VCI",
+      "description": "Variante unique à récupérer pendant/après l'opération illégale « Kamar Devon Community Center ».",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-004"
+    },
+    "prerequisites": [
+      "Nettoyer l'opération illégale « Kamar Devon Community Center »"
+    ],
+    "steps": [
+      "Éliminer les gardes de « Kamar Devon Community Center » et fouiller le site."
+    ],
+    "rewards": [
+      "PTT Youngin$ K17"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "the-guardian-es18",
+    "name": "The Guardian ES18",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "pistol · illegal-op",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice City (Little Cuba)",
+      "area": "Saber Shipping Yard",
+      "description": "Variante unique à récupérer pendant/après l'opération illégale « Saber Shipping Yard ».",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-044"
+    },
+    "prerequisites": [
+      "Nettoyer l'opération illégale « Saber Shipping Yard »"
+    ],
+    "steps": [
+      "Éliminer les gardes de « Saber Shipping Yard » et fouiller le site."
+    ],
+    "rewards": [
+      "The Guardian ES18"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "guardia-brothers-fra",
+    "name": "Guardia Brothers FRA",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "assault-rifle · illegal-op",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice City (Little Cuba)",
+      "area": "Casa Guardia",
+      "description": "Variante unique à récupérer pendant/après l'opération illégale « Casa Guardia ».",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-035"
+    },
+    "prerequisites": [
+      "Nettoyer l'opération illégale « Casa Guardia »"
+    ],
+    "steps": [
+      "Éliminer les gardes de « Casa Guardia » et fouiller le site."
+    ],
+    "rewards": [
+      "Guardia Brothers FRA"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "guardia-brothers-vf5",
+    "name": "Guardia Brothers VF5",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "smg · illegal-op",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice City",
+      "area": "Entrepôt, table basse du 2e étage",
+      "description": "Variante unique à récupérer pendant/après l'opération illégale « Casa Guardia (beebom) / Saber Shipping Facility (detonated) ».",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#weapon-spawn-060"
+    },
+    "prerequisites": [
+      "Nettoyer l'opération illégale « Casa Guardia (beebom) / Saber Shipping Facility (detonated) »"
+    ],
+    "steps": [
+      "Éliminer les gardes de « Casa Guardia (beebom) / Saber Shipping Facility (detonated) » et fouiller le site."
+    ],
+    "rewards": [
+      "Guardia Brothers VF5"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "low",
+    "notes": "Opération contradictoire : beebom = Casa Guardia (nord-ouest de Little Cuba) ; detonated = Saber Shipping Facility (Balsero) ; gtabase : 'table basse du 2e étage de l'entrepôt'."
+  },
+  {
+    "id": "san4san-gorse-425",
+    "name": "San4San Gorse 425",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "shotgun · illegal-op",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice City (Rockridge)",
+      "area": "Parlor Apartments",
+      "description": "Variante unique à récupérer pendant/après l'opération illégale « Parlor Apartments ».",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-026"
+    },
+    "prerequisites": [
+      "Nettoyer l'opération illégale « Parlor Apartments »"
+    ],
+    "steps": [
+      "Éliminer les gardes de « Parlor Apartments » et fouiller le site."
+    ],
+    "rewards": [
+      "San4San Gorse 425"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "grx-556",
+    "name": "GRX 556",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "assault-rifle · illegal-op",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice City (Balsero)",
+      "area": "Leonida Carrier Warehouse",
+      "description": "Variante unique à récupérer pendant/après l'opération illégale « Leonida Carrier Warehouse ».",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-032"
+    },
+    "prerequisites": [
+      "Nettoyer l'opération illégale « Leonida Carrier Warehouse »"
+    ],
+    "steps": [
+      "Éliminer les gardes de « Leonida Carrier Warehouse » et fouiller le site."
+    ],
+    "rewards": [
+      "GRX 556"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "san4san-kz-59",
+    "name": "San4San KZ-59",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "assault-rifle · illegal-op",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice City (La Perle)",
+      "area": "Janjak's Garage",
+      "description": "Variante unique à récupérer pendant/après l'opération illégale « Janjak's Garage ».",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-034"
+    },
+    "prerequisites": [
+      "Nettoyer l'opération illégale « Janjak's Garage »"
+    ],
+    "steps": [
+      "Éliminer les gardes de « Janjak's Garage » et fouiller le site."
+    ],
+    "rewards": [
+      "San4San KZ-59"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "quarter-mile-es9",
+    "name": "Quarter Mile ES9",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "pistol · illegal-op",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice City (Waxman Island)",
+      "area": "Chatfield Storage & Logistics",
+      "description": "Variante unique à récupérer pendant/après l'opération illégale « Chatfield Storage & Logistics ».",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-003"
+    },
+    "prerequisites": [
+      "Nettoyer l'opération illégale « Chatfield Storage & Logistics »"
+    ],
+    "steps": [
+      "Éliminer les gardes de « Chatfield Storage & Logistics » et fouiller le site."
+    ],
+    "rewards": [
+      "Quarter Mile ES9"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "san4san-k17",
+    "name": "San4San K17",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "pistol · illegal-op",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice City (Stockyard)",
+      "area": "Sound4Sound Studio",
+      "description": "Variante unique à récupérer pendant/après l'opération illégale « Sound4Sound Studio ».",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-005"
+    },
+    "prerequisites": [
+      "Nettoyer l'opération illégale « Sound4Sound Studio »"
+    ],
+    "steps": [
+      "Éliminer les gardes de « Sound4Sound Studio » et fouiller le site."
+    ],
+    "rewards": [
+      "San4San K17"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "medium",
+    "notes": "beebom l'associe à Janjak's Garage (La Perle) ; gtabase et detonated à Sound4Sound Studio."
+  },
+  {
+    "id": "kingpin-heathen",
+    "name": "Kingpin Heathen",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "assault-rifle · illegal-op",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice City (Vespucci Island)",
+      "area": "Pièce aux deux coffres (arme fixée au mur)",
+      "description": "Variante unique à récupérer pendant/après l'opération illégale « Vespucci Mansion ».",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#weapon-spawn-075"
+    },
+    "prerequisites": [
+      "Nettoyer l'opération illégale « Vespucci Mansion »"
+    ],
+    "steps": [
+      "Éliminer les gardes de « Vespucci Mansion » et fouiller le site."
+    ],
+    "rewards": [
+      "Kingpin Heathen"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "zodiac-nipper-38",
+    "name": "Zodiac Nipper .38",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "pistol · illegal-op",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice Beach (Ocean Beach)",
+      "area": "Garage de l'opportunité de braquage",
+      "description": "Variante unique à récupérer pendant/après l'opération illégale « Ocean Beach Lab ».",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#weapon-spawn-064"
+    },
+    "prerequisites": [
+      "Nettoyer l'opération illégale « Ocean Beach Lab »"
+    ],
+    "steps": [
+      "Éliminer les gardes de « Ocean Beach Lab » et fouiller le site."
+    ],
+    "rewards": [
+      "Zodiac Nipper .38"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "chromium-w-10",
+    "name": "Chromium W-10",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "smg · illegal-op",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice City (La Perle)",
+      "area": "Maison, salle de jeux",
+      "description": "Variante unique à récupérer pendant/après l'opération illégale « La Perle Trap House ».",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#weapon-spawn-057"
+    },
+    "prerequisites": [
+      "Nettoyer l'opération illégale « La Perle Trap House »"
+    ],
+    "steps": [
+      "Éliminer les gardes de « La Perle Trap House » et fouiller le site."
+    ],
+    "rewards": [
+      "Chromium W-10"
+    ],
+    "images": [
+      {
+        "url": "https://static.beebom.com/wp-content/uploads/2026/11/Chromium-W-10-Legendary-Gun-in-Vice-Dale-County-GTA-6.jpg?w=1024",
+        "caption": "Chromium W-10",
+        "source": "https://beebom.com/gta-6-legendary-weapons/"
+      }
+    ],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "gutterball-moreland-850",
+    "name": "Gutterball Moreland 850",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "shotgun · illegal-op",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Port Gellhorn",
+      "area": "Bowling abandonné (table de billard, coin nord-ouest)",
+      "description": "Variante unique à récupérer pendant/après l'opération illégale « Kingpin Bowling ».",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-002"
+    },
+    "prerequisites": [
+      "Nettoyer l'opération illégale « Kingpin Bowling »"
+    ],
+    "steps": [
+      "Éliminer les gardes de « Kingpin Bowling » et fouiller le site."
+    ],
+    "rewards": [
+      "Gutterball Moreland 850"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "kolt-associates-vatra",
+    "name": "Kolt & Associates Vatra",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "smg · illegal-op",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Port Gellhorn",
+      "area": "Tout près de la porte",
+      "description": "Variante unique à récupérer pendant/après l'opération illégale « Stash House / June Warehouse ».",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#weapon-spawn-062"
+    },
+    "prerequisites": [
+      "Nettoyer l'opération illégale « Stash House / June Warehouse »"
+    ],
+    "steps": [
+      "Éliminer les gardes de « Stash House / June Warehouse » et fouiller le site."
+    ],
+    "rewards": [
+      "Kolt & Associates Vatra"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "medium",
+    "notes": "Opération : 'Stash House' (beebom) ou 'June Warehouse' (detonated)."
+  },
+  {
+    "id": "kolt-associates-556",
+    "name": "Kolt & Associates 556",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "assault-rifle · illegal-op",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Port Gellhorn",
+      "area": "Caisse d'armes à côté du coffre, dortoir de droite",
+      "description": "Variante unique à récupérer pendant/après l'opération illégale « Stash House ».",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#weapon-spawn-070"
+    },
+    "prerequisites": [
+      "Nettoyer l'opération illégale « Stash House »"
+    ],
+    "steps": [
+      "Éliminer les gardes de « Stash House » et fouiller le site."
+    ],
+    "rewards": [
+      "Kolt & Associates 556"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "clunker-556",
+    "name": "Clunker 556",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "assault-rifle · illegal-op",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Port Gellhorn",
+      "area": "Caisse d'armes dans le petit bureau (au sud de Brooks Boatworks)",
+      "description": "Variante unique à récupérer pendant/après l'opération illégale « Brooks Boatworks ».",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-031"
+    },
+    "prerequisites": [
+      "Nettoyer l'opération illégale « Brooks Boatworks »"
+    ],
+    "steps": [
+      "Éliminer les gardes de « Brooks Boatworks » et fouiller le site."
+    ],
+    "rewards": [
+      "Clunker 556"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "scrapper-vf5c",
+    "name": "Scrapper VF5C",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "smg · illegal-op",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Port Gellhorn",
+      "area": "Dernier étage, près du coffre",
+      "description": "Variante unique à récupérer pendant/après l'opération illégale « La Cascara Motel ».",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#weapon-spawn-048"
+    },
+    "prerequisites": [
+      "Nettoyer l'opération illégale « La Cascara Motel »"
+    ],
+    "steps": [
+      "Éliminer les gardes de « La Cascara Motel » et fouiller le site."
+    ],
+    "rewards": [
+      "Scrapper VF5C"
+    ],
+    "images": [
+      {
+        "url": "https://static.beebom.com/wp-content/uploads/2026/11/Scrapper-VF5C-legendary-gun-in-Kelly-County.jpg?w=1024",
+        "caption": "Scrapper VF5C",
+        "source": "https://beebom.com/gta-6-legendary-weapons/"
+      }
+    ],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "final-chapter-kvga-12",
+    "name": "Final Chapter KVGA-12",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "shotgun · illegal-op",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Ambrosia",
+      "area": "Irons Building Supply (près du lac Leonida)",
+      "description": "Variante unique à récupérer pendant/après l'opération illégale « Irons Building Supply ».",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-030"
+    },
+    "prerequisites": [
+      "Nettoyer l'opération illégale « Irons Building Supply »"
+    ],
+    "steps": [
+      "Éliminer les gardes de « Irons Building Supply » et fouiller le site."
+    ],
+    "rewards": [
+      "Final Chapter KVGA-12"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "final-chapter-shortstraw",
+    "name": "Final Chapter Shortstraw",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "shotgun · illegal-op",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Ambrosia",
+      "area": "Hog Stars Garage (monter l'échelle, entrer par la trappe du toit)",
+      "description": "Variante unique à récupérer pendant/après l'opération illégale « Hog Stars Garage ».",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-027"
+    },
+    "prerequisites": [
+      "Nettoyer l'opération illégale « Hog Stars Garage »"
+    ],
+    "steps": [
+      "Éliminer les gardes de « Hog Stars Garage » et fouiller le site."
+    ],
+    "rewards": [
+      "Final Chapter Shortstraw"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "ride-free-hl-38",
+    "name": "Ride Free H&L .38",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "revolver · illegal-op",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Leonard County",
+      "area": "Rive sud du lac Leonida",
+      "description": "Variante unique à récupérer pendant/après l'opération illégale « Biker Hideout ».",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-022"
+    },
+    "prerequisites": [
+      "Nettoyer l'opération illégale « Biker Hideout »"
+    ],
+    "steps": [
+      "Éliminer les gardes de « Biker Hideout » et fouiller le site."
+    ],
+    "rewards": [
+      "Ride Free H&L .38"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "throttler-verro",
+    "name": "Throttler Verro",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "shotgun · illegal-op",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Leonard County (Belville)",
+      "area": "Farm Fix Meth Lab (entrer par la trappe du toit)",
+      "description": "Variante unique à récupérer pendant/après l'opération illégale « Farm Fix Meth Lab ».",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-028"
+    },
+    "prerequisites": [
+      "Nettoyer l'opération illégale « Farm Fix Meth Lab »"
+    ],
+    "steps": [
+      "Éliminer les gardes de « Farm Fix Meth Lab » et fouiller le site."
+    ],
+    "rewards": [
+      "Throttler Verro"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "high",
+    "notes": "detonated écrit 'Throttler Vero'."
+  },
+  {
+    "id": "marabunta-grande-type-9",
+    "name": "Marabunta Grande Type 9",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "smg · illegal-op",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Lummox County",
+      "area": "Rive nord-est du lac Tallaloko",
+      "description": "Variante unique à récupérer pendant/après l'opération illégale « Weed Grow (Lake Tallaloko) ».",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-023"
+    },
+    "prerequisites": [
+      "Nettoyer l'opération illégale « Weed Grow (Lake Tallaloko) »"
+    ],
+    "steps": [
+      "Éliminer les gardes de « Weed Grow (Lake Tallaloko) » et fouiller le site."
+    ],
+    "rewards": [
+      "Marabunta Grande Type 9"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations"
+    ],
+    "confidence": "high",
+    "notes": "beebom l'associe par erreur probable au Nova Auto Junkyard."
+  },
+  {
+    "id": "assassin-nipper-38",
+    "name": "Assassin Nipper .38",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "pistol · world-find",
+    "character": "both",
+    "chapter_from": 1,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Leonida Keys (Permit Keys)",
+      "area": "Épave du 'Derelict Spy Vessel', pointe sud de l'île sud-est des Permit Keys (près de Mile Zero Air Station)",
+      "description": "Pistolet silencieux unique dans la trappe du pont de l'épave.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#weapon-spawn-002"
+    },
+    "prerequisites": [],
+    "steps": [
+      "Monter sur l'épave et ouvrir la trappe du pont."
+    ],
+    "rewards": [
+      "Assassin Nipper .38"
+    ],
+    "images": [
+      {
+        "url": "https://i0.wp.com/detonated.com/wp-content/uploads/2026/11/Pistol-Location.png?ssl=1",
+        "caption": "Emplacement de l'épave",
+        "source": "https://detonated.com/gta-6-secret-loot-rooms-early-cash-weapons/"
+      }
+    ],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/",
+      "https://detonated.com/gta-6-secret-loot-rooms-early-cash-weapons/",
+      "https://game8.co/games/GTA-6/archives/638610"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "smuggler-gorse-425",
+    "name": "Smuggler Gorse 425",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "shotgun · world-find",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Leonida Keys (Permit Keys)",
+      "area": "Bateau de contrebandier échoué, île à l'est de Mile Zero Air Station",
+      "description": "Fusil à canon court unique à côté du bateau de contrebandier échoué.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#weapon-spawn-003"
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [
+      "Smuggler Gorse 425"
+    ],
+    "images": [
+      {
+        "url": "https://i0.wp.com/detonated.com/wp-content/uploads/2026/11/Shotgun-Location.png?ssl=1",
+        "caption": "Emplacement du bateau échoué",
+        "source": "https://detonated.com/gta-6-secret-loot-rooms-early-cash-weapons/"
+      }
+    ],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/",
+      "https://detonated.com/gta-6-secret-loot-rooms-early-cash-weapons/"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "drug-mule-kz-59",
+    "name": "Drug Mule KZ-59",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "assault-rifle · world-find",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Leonida Keys (Riquezas Keys)",
+      "area": "Sous un hors-bord coulé au large du nord des Riquezas Keys",
+      "description": "Fusil d'assaut sous le bateau coulé ; repérer les débris/paquets flottants et plonger droit dessous.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#weapon-spawn-039"
+    },
+    "prerequisites": [
+      "Équipement de plongée recommandé (beebom)"
+    ],
+    "steps": [],
+    "rewards": [
+      "Drug Mule KZ-59"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "gun-nut-sms-01",
+    "name": "Gun Nut SMS-01",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "sniper-rifle · world-find",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Key Lento",
+      "area": "Maison de plage 'Gun Nut', sud-est de Key Lento, près de The Wonder Whale / en face d'un bar de piscine",
+      "description": "Fusil de précision avancé (drapeau, flammes, 'America') dans une mallette sur le comptoir de la cuisine.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-038"
+    },
+    "prerequisites": [],
+    "steps": [
+      "Monter l'escalier extérieur et enfoncer la porte.",
+      "Neutraliser l'homme armé (detonated).",
+      "Prendre le fusil dans la mallette."
+    ],
+    "rewards": [
+      "Gun Nut SMS-01"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "high",
+    "notes": "gtabase a deux marqueurs (cuisine : unique-weapon-038 ; mallette à l'entrée : unique-weapon-069). beebom cite aussi une 'Gun Nut House' au sud de la 'spaceship house' d'Ambrosia (probable confusion)."
+  },
+  {
+    "id": "unpacked-comshot-12",
+    "name": "Unpacked Comshot 12",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "shotgun · world-find",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Key Lento",
+      "area": "Maison sur la côte nord-ouest de Key Lento",
+      "description": "Fusil de combat noir mat derrière la porte de la salle de bain attenante à la chambre du fond, au 1er étage.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#weapon-spawn-012"
+    },
+    "prerequisites": [],
+    "steps": [
+      "Monter l'escalier extérieur et entrer par effraction au 2e niveau.",
+      "Chambre du fond, derrière la porte de la salle de bain."
+    ],
+    "rewards": [
+      "Unpacked Comshot 12"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "low-point-nipper-38",
+    "name": "Low Point Nipper .38",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "pistol · world-find",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice City (Little Cuba)",
+      "area": "Toit en face de la boutique Payday Loans",
+      "description": "Le pistolet de Lucia du prologue, caché dans une gaine de ventilation sur un toit.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-083"
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [
+      "Low Point Nipper .38"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon"
+    ],
+    "confidence": "medium",
+    "notes": "Source unique ; detonated ne l'avait pas localisé."
+  },
+  {
+    "id": "marabunta-grande-hobo",
+    "name": "Marabunta Grande Hobo",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "shotgun · world-find",
+    "character": "both",
+    "chapter_from": 1,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Hamlet",
+      "area": "Hamlet Storage, entrée arrière près de Hamlet Pawn (entrepôt derrière le prêteur sur gages)",
+      "description": "Fusil scié unique dans une mallette ouverte.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#weapon-spawn-006"
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [
+      "Marabunta Grande Hobo"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "candy-suxxx-bat",
+    "name": "Candy Suxxx Bat",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "melee · world-find",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Hamlet",
+      "area": "Garage (derrière la voiture)",
+      "description": "Batte unique dans un garage, derrière la voiture.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-082"
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [
+      "Candy Suxxx Bat"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon"
+    ],
+    "confidence": "medium",
+    "notes": "Source unique ; lieu précis non nommé."
+  },
+  {
+    "id": "cruel-huntsmans-sm-69",
+    "name": "Cruel Huntsman's SM-69",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "sniper-rifle · world-find",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Pelican Valley",
+      "area": "Cabane de chasseur dans le marais au sud-ouest de Hamlet",
+      "description": "Fusil sur le ponton entre les deux bâtiments, à côté de carcasses d'alligators.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-036"
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [
+      "Cruel Huntsman's SM-69"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "swamp-bait-akulus",
+    "name": "Swamp Bait Akulus",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "revolver · world-find",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Pelican Valley",
+      "area": "Cabane en ruine au milieu du marais (cabane du Skunk Ape)",
+      "description": "Revolver au sol d'une cabane en ruine au milieu du marais.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#weapon-spawn-025"
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [
+      "Swamp Bait Akulus"
+    ],
+    "images": [
+      {
+        "url": "https://i0.wp.com/detonated.com/wp-content/uploads/2026/11/ShackLocation.png?ssl=1",
+        "caption": "Emplacement de la cabane du marais",
+        "source": "https://detonated.com/gta-6-secret-loot-rooms-early-cash-weapons/"
+      }
+    ],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/",
+      "https://detonated.com/gta-6-secret-loot-rooms-early-cash-weapons/"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "donnies-knife",
+    "name": "Donnie's Knife",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "melee · world-find",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Grassrivers",
+      "area": "Au sud-ouest du spot de chasse de Big Pine",
+      "description": "Couteau unique.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-042"
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [
+      "Donnie's Knife"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "medium",
+    "notes": "gtabase sans description ; emplacement d'après beebom."
+  },
+  {
+    "id": "soldiers-combat-knife",
+    "name": "Soldier's Combat Knife",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "melee · world-find",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Mariana County (Bobcat Bight)",
+      "area": "Plage ouest entre Bobcat Bight et Bobcat Key",
+      "description": "Couteau rouillé près/dans la trappe d'un char à moitié immergé.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-021"
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [
+      "Soldier's Combat Knife"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "double-cross-vatra",
+    "name": "Double Cross Vatra",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "smg · world-find",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Golfe de Leonida",
+      "area": "Fond marin à l'ouest de Bobcat Key",
+      "description": "SMG lourd très rouillé sur le fond marin (sous le 'Cocaine Yacht' selon gtabase ; corps flottants comme repère selon detonated).",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#weapon-spawn-069"
+    },
+    "prerequisites": [
+      "Équipement de plongée"
+    ],
+    "steps": [],
+    "rewards": [
+      "Double Cross Vatra"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "cockroach-xtreme-556",
+    "name": "Cockroach Xtreme 556",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "assault-rifle · world-find",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Tequesta",
+      "area": "Garage de la cour du Sunrise Motel",
+      "description": "Carabine derrière la pile de papier toilette au fond du garage.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#weapon-spawn-037"
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [
+      "Cockroach Xtreme 556"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "deever-tech-glr40-unique",
+    "name": "Deever Tech GLR40",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "launcher · world-find",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Tequesta",
+      "area": "Garage de la cour du Sunrise Motel",
+      "description": "Lance-grenades au même endroit que le Cockroach Xtreme 556.",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [
+      "Deever Tech GLR40"
+    ],
+    "images": [],
+    "sources": [
+      "https://detonated.com/gta-6-weapon-variant-locations"
+    ],
+    "confidence": "low",
+    "notes": "Source unique (detonated) ; porte le nom du modèle de base, statut de variante unique incertain."
+  },
+  {
+    "id": "cargo-hl-38",
+    "name": "Cargo H&L .38",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "revolver · world-find",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice City (Port Vice City)",
+      "area": "Conteneur jaune 'Scoop', zone cargo du port",
+      "description": "Revolver dans un conteneur Scoop, avec quelques briques de cocaïne (grimper sur les piles ; sécurité).",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#weapon-spawn-071"
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [
+      "Cargo H&L .38"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "high",
+    "notes": "gtabase zone 'Gloriana Key'."
+  },
+  {
+    "id": "mercenary-lmg-6",
+    "name": "Mercenary LMG 6",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "lmg · world-find",
+    "character": "both",
+    "chapter_from": 3,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice City (Port Vice City)",
+      "area": "Conteneur jaune 'Scoop', pointe nord de l'île cargo",
+      "description": "Mitrailleuse dans un conteneur Scoop (approche par l'eau conseillée).",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-020"
+    },
+    "prerequisites": [
+      "Outil de découpe de conteneurs (obtenu au chapitre 3 de l'histoire)"
+    ],
+    "steps": [],
+    "rewards": [
+      "Mercenary LMG 6"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "copperheads-w-14",
+    "name": "Copperheads W-14",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "tactical-rifle · world-find",
+    "character": "both",
+    "chapter_from": 3,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Millport",
+      "area": "Conteneur jaune rempli d'articles de sport, port de Millport",
+      "description": "Fusil tactique silencieux aux couleurs des Ambrosia Copperheads.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#weapon-spawn-105"
+    },
+    "prerequisites": [
+      "Outil de découpe de conteneurs (chapitre 3)"
+    ],
+    "steps": [],
+    "rewards": [
+      "Copperheads W-14"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "buntosaurus-bat",
+    "name": "Buntosaurus Bat",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "melee · world-find",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Kelly County (Frogswater)",
+      "area": "Cages de batting de Dino Golf, sur la SR-32",
+      "description": "Batte vert métallisé à côté de la cage grillagée rouge.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#weapon-spawn-033"
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [
+      "Buntosaurus Bat"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://beebom.com/gta-6-legendary-weapons/",
+      "https://detonated.com/gta-6-weapon-variant-locations"
+    ],
+    "confidence": "high",
+    "notes": "detonated l'écrit 'Brontasaurus Bat'."
+  },
+  {
+    "id": "explorers-knife",
+    "name": "Explorer's Knife",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "melee · world-find",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Kelly County",
+      "area": "Rivière souterraine Emerald River via Selkie Hole (nord-ouest du spot de pêche Redfin Pickerel)",
+      "description": "Couteau dentelé dans la grotte sous-marine ; l'équipement de plongée se trouve près des escaliers.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#weapon-spawn-077"
+    },
+    "prerequisites": [
+      "Équipement de plongée (disponible aux escaliers)"
+    ],
+    "steps": [],
+    "rewards": [
+      "Explorer's Knife"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "stoner-k17-mcd",
+    "name": "Stoner K17 MCD",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "pistol · world-find",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Ambrosia",
+      "area": "Big Day Motel, chambre 115, US-35 au nord d'Ambrosia",
+      "description": "Pistolet automatique sur la table de nuit à droite du lit (les occupants sont inoffensifs).",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-007"
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [
+      "Stoner K17 MCD"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "midlife-crisis-vf5",
+    "name": "Midlife Crisis VF5",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "smg · world-find",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Ambrosia",
+      "area": "Arrière d'un van de passagers à double porte",
+      "description": "SMG dans une mallette à l'arrière d'un van.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-080"
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [
+      "Midlife Crisis VF5"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon"
+    ],
+    "confidence": "medium",
+    "notes": "Source unique ; detonated ne l'avait pas localisé."
+  },
+  {
+    "id": "redneck-w-22",
+    "name": "Redneck W-22",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "small-game-rifle · world-find",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Lummox County (Moreau)",
+      "area": "Wagon jaune déraillé sur la berge nord de la rivière",
+      "description": "Carabine dans le wagon abandonné.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#weapon-spawn-035"
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [
+      "Redneck W-22"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "marthas-1922",
+    "name": "Martha's 1922",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "pistol · world-find",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Lummox County (Moreau)",
+      "area": "Cabane abandonnée (Outlaw's Cabin)",
+      "description": "Pistolet rouillé gravé 'M&L' caché dans la cabane.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#weapon-spawn-067"
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [
+      "Martha's 1922"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "medium",
+    "notes": "Cachette contradictoire : four (gtabase) vs cheminée (detonated, beebom). detonated écrit 'Martha's 1992'."
+  },
+  {
+    "id": "lyles-hl-38",
+    "name": "Lyle's H&L .38",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "revolver · world-find",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Lummox County (Bonanza)",
+      "area": "Vieille grange au bout d'une route sans issue",
+      "description": "Revolver rouillé dans le coffre de la voiture de la grange (entrer par la porte latérale).",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-009"
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [
+      "Lyle's H&L .38"
+    ],
+    "images": [
+      {
+        "url": "https://static.beebom.com/wp-content/uploads/2026/11/Lyles-HL-.38-Legendary-Gun-in-GTA-6-Lummox-County.jpg?w=1024",
+        "caption": "Lyle's H&L .38 dans la grange",
+        "source": "https://beebom.com/gta-6-legendary-weapons/"
+      }
+    ],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "dirty-drifter",
+    "name": "Dirty Drifter",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "shotgun · world-find",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Lummox County (Bonanza)",
+      "area": "Coulée de boue près de la route côtière",
+      "description": "Fusil double canon dans le coffre d'une voiture bleue prise dans une coulée de boue (escalader le talus).",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-010"
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [
+      "Dirty Drifter"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "the-patriarch-drx",
+    "name": "The Patriarch DRX",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "pistol · world-find",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Lummox County (Kalaga Reservoir)",
+      "area": "Sud-ouest du réservoir de Kalaga",
+      "description": "Pistolet tactique sous l'eau à côté d'une voiture coulée ; repérer bagages et débris sur la berge puis plonger au-delà des algues.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-008"
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [
+      "The Patriarch DRX"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "twins-laird-350",
+    "name": "Twin's Laird 350",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "sniper-rifle · world-find",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Lummox County",
+      "area": "Bois à l'est du réservoir de Kalaga",
+      "description": "Fusil au sol sous une petite plateforme de chasse, sur une scène d'accident de chasse.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-013"
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [
+      "Twin's Laird 350"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "tallaloko-knife",
+    "name": "Tallaloko Knife",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "melee · world-find",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Lummox County (Lake Tallaloko)",
+      "area": "Cabane 'Evergreen', étage, derrière une porte verrouillée",
+      "description": "Couteau au manche filigrané d'or et lame gravée de runes.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-018"
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [
+      "Tallaloko Knife"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "high",
+    "notes": "Rive ouest (gtabase, detonated) ou est (beebom) du lac Tallaloko."
+  },
+  {
+    "id": "money-bag-1922",
+    "name": "Money Bag 1922",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "pistol · world-find",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Lummox County (East)",
+      "area": "Mobil-home sur la rive sud de la rivière Moreau",
+      "description": "Pistolet sur le canapé (le Deadringer 1922 est dans le même mobil-home).",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#weapon-spawn-066"
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [
+      "Money Bag 1922"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "high",
+    "notes": "detonated écrit 'Money Bag 1992'."
+  },
+  {
+    "id": "deadringer-1922",
+    "name": "Deadringer 1922",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "pistol · world-find",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Lummox County (East)",
+      "area": "Mobil-home sur la rive sud de la rivière Moreau",
+      "description": "Pistolet argenté au sol (même mobil-home que le Money Bag 1922).",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-077"
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [
+      "Deadringer 1922"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "high",
+    "notes": "detonated écrit 'Deadringer 1992'."
+  },
+  {
+    "id": "shark-knife",
+    "name": "Shark Knife",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "melee · world-find",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Saint Attaway Islands",
+      "area": "Ravin sous-marin au nord des Saint Attaway Islands",
+      "description": "Couteau planté dans le fond marin à côté d'une cage à requins coulée.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-019"
+    },
+    "prerequisites": [
+      "Équipement de plongée"
+    ],
+    "steps": [],
+    "rewards": [
+      "Shark Knife"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "iaa-sms-01",
+    "name": "IAA SMS-01",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "sniper-rifle · world-find",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice Beach (Washington Beach)",
+      "area": "Sommet du toit des Aichi Condominiums, Northside Ave",
+      "description": "Fusil de précision avancé sur le toit ; n'apparaît qu'après une mission liée.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-014"
+    },
+    "prerequisites": [
+      "Terminer une mission liée (non nommée par les sources)"
+    ],
+    "steps": [],
+    "rewards": [
+      "IAA SMS-01"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "internal-affairs-ff-sr",
+    "name": "Internal Affairs FF-SR",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "sniper-rifle · world-find",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice Beach (Washington Beach)",
+      "area": "Bord nord-ouest du toit du gratte-ciel à héliport, Northside Ave",
+      "description": "Fusil de précision de combat ; n'apparaît qu'après une mission liée.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-015"
+    },
+    "prerequisites": [
+      "Terminer une mission liée (non nommée par les sources)"
+    ],
+    "steps": [],
+    "rewards": [
+      "Internal Affairs FF-SR"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "fib-sm-69",
+    "name": "FIB SM-69",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "sniper-rifle · world-find",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice Beach (Washington Beach)",
+      "area": "Toit d'un gratte-ciel entre deux hôpitaux",
+      "description": "Fusil de chasse noir mat ; n'apparaît qu'après une mission liée.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-016"
+    },
+    "prerequisites": [
+      "Terminer une mission liée (non nommée par les sources)"
+    ],
+    "steps": [],
+    "rewards": [
+      "FIB SM-69"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "https://detonated.com/gta-6-weapon-variant-locations",
+      "https://beebom.com/gta-6-legendary-weapons/"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "duval-signature-es9",
+    "name": "Duval Signature ES9",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "pistol · ultimate-edition",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Partout",
+      "area": "Casier d'armes Ammu-Nation",
+      "description": "Variante unique réservée à l'Ultimate Edition.",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [
+      "Posséder l'Ultimate Edition"
+    ],
+    "steps": [],
+    "rewards": [
+      "Duval Signature ES9"
+    ],
+    "images": [],
+    "sources": [
+      "https://detonated.com/gta-6-weapon-variant-locations"
+    ],
+    "confidence": "medium",
+    "notes": "Source unique."
+  },
+  {
+    "id": "caminos-signature-k17",
+    "name": "Caminos Signature K17",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "pistol · ultimate-edition",
+    "character": "Lucia",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Partout",
+      "area": "Casier d'armes de n'importe quel Ammu-Nation (en tant que Lucia)",
+      "description": "K17 personnalisé de Lucia, réservé à l'Ultimate Edition.",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [
+      "Posséder l'Ultimate Edition"
+    ],
+    "steps": [],
+    "rewards": [
+      "Caminos Signature K17"
+    ],
+    "images": [],
+    "sources": [
+      "https://detonated.com/gta-6-weapon-variant-locations"
+    ],
+    "confidence": "medium",
+    "notes": "Source unique."
+  },
+  {
+    "id": "hauners-h-at",
+    "name": "Hauners H-AT",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "launcher · standard-notable",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": 16000,
+    "value_kind": "price",
+    "location": {
+      "region": "Leonida",
+      "area": "Ammu-Nation à inventaire 'Expanded'",
+      "description": "Arme standard (non unique) parmi les plus chères en armurerie. Disponible : Ammu-Nation à inventaire 'Expanded'.",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [],
+    "steps": [
+      "Acheter en armurerie (Ammu-Nation à inventaire 'Expanded')."
+    ],
+    "rewards": [
+      "Hauners H-AT"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.g2a.com/news/gta-6-news/gta-6-full-weapons-guide/",
+      "https://neonatlasguide.com/gameplay/gta-6-ammu-nation-weapons/"
+    ],
+    "confidence": "medium",
+    "notes": "Prix ~16 000 $ cité par g2a (d'après PowerPyx) et Neon Atlas ('players report') — extraits de résultats de recherche, pages non scrapées en entier. Le plus cher des armes connues."
+  },
+  {
+    "id": "hillinger-boomer",
+    "name": "Hillinger Boomer",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "launcher · standard-notable",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": 12000,
+    "value_kind": "price",
+    "location": {
+      "region": "Leonida",
+      "area": "Big Shots et Jackson Firearms uniquement",
+      "description": "Arme standard (non unique) parmi les plus chères en armurerie. Disponible : Big Shots et Jackson Firearms uniquement.",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [],
+    "steps": [
+      "Acheter en armurerie (Big Shots et Jackson Firearms uniquement)."
+    ],
+    "rewards": [
+      "Hillinger Boomer"
+    ],
+    "images": [],
+    "sources": [
+      "https://tracker.gg/gta6/articles/gta-6-guns-prices-stats-where-to-buy",
+      "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-weapons-list"
+    ],
+    "confidence": "high",
+    "notes": "Lance-grenades 40 mm à un coup."
+  },
+  {
+    "id": "adb-m350",
+    "name": "ADB M350",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "lmg · standard-notable",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": 10000,
+    "value_kind": "price",
+    "location": {
+      "region": "Leonida",
+      "area": "Big Shots et Jackson Firearms uniquement",
+      "description": "Arme standard (non unique) parmi les plus chères en armurerie. Disponible : Big Shots et Jackson Firearms uniquement.",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [],
+    "steps": [
+      "Acheter en armurerie (Big Shots et Jackson Firearms uniquement)."
+    ],
+    "rewards": [
+      "ADB M350"
+    ],
+    "images": [],
+    "sources": [
+      "https://tracker.gg/gta6/articles/gta-6-guns-prices-stats-where-to-buy",
+      "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-weapons-list"
+    ],
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "fairview-ff-50",
+    "name": "Fairview FF-50",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "sniper-rifle · standard-notable",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": 3975,
+    "value_kind": "price",
+    "location": {
+      "region": "Leonida",
+      "area": "Big Shots uniquement",
+      "description": "Arme standard (non unique) parmi les plus chères en armurerie. Disponible : Big Shots uniquement.",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [],
+    "steps": [
+      "Acheter en armurerie (Big Shots uniquement)."
+    ],
+    "rewards": [
+      "Fairview FF-50"
+    ],
+    "images": [],
+    "sources": [
+      "https://tracker.gg/gta6/articles/gta-6-guns-prices-stats-where-to-buy",
+      "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-weapons-list"
+    ],
+    "confidence": "high",
+    "notes": "Sniper le plus puissant (dégâts 8,5)."
+  },
+  {
+    "id": "goodwin-comshot-12",
+    "name": "Goodwin Comshot 12",
+    "name_fr": null,
+    "category": "weapon",
+    "subcategory": "shotgun · standard-notable",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": 3825,
+    "value_kind": "price",
+    "location": {
+      "region": "Leonida",
+      "area": "Big Shots / Jackson Firearms",
+      "description": "Arme standard (non unique) parmi les plus chères en armurerie. Disponible : Big Shots / Jackson Firearms.",
+      "coords": null,
+      "map_url": null
+    },
+    "prerequisites": [],
+    "steps": [
+      "Acheter en armurerie (Big Shots / Jackson Firearms)."
+    ],
+    "rewards": [
+      "Goodwin Comshot 12"
+    ],
+    "images": [],
+    "sources": [
+      "https://tracker.gg/gta6/articles/gta-6-guns-prices-stats-where-to-buy",
+      "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-weapons-list"
+    ],
+    "confidence": "high",
+    "notes": "Fusil à pompe le plus cher (semi-auto, 7 coups)."
+  },
+  {
+    "id": "store-barrage-gun-supply",
+    "name": "Barrage Gun Supply",
+    "name_fr": "Armurerie",
+    "category": "other",
+    "subcategory": "weapon-store",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Mariana County",
+      "area": "Watson Bay (zone de carte gtabase)",
+      "description": "Armurerie Ammu-Nation (armes, munitions, gilets pare-balles, parachutes, casier d'armes uniques). Arme unique exclusive : Mossy Mediator (gtabase, tracker.gg) ; game8 indique Shack Attack W-14.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation#ammu-nation-005"
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [
+      "Arme unique exclusive : Mossy Mediator (gtabase, tracker.gg) ; game8 indique Shack Attack W-14"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+      "https://game8.co/games/GTA-6/archives/640132",
+      "https://www.g2a.com/news/gta-6-news/gta-6-full-weapons-guide/"
+    ],
+    "confidence": "high",
+    "notes": "Inventaire : Standard (gtabase ; types Limited/Standard/Hunting/Expanded). Comté selon g2a : Mariana County."
+  },
+  {
+    "id": "store-chucks-tackle-shot",
+    "name": "Chuck’s Tackle & Shot",
+    "name_fr": "Armurerie",
+    "category": "other",
+    "subcategory": "weapon-store",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Mariana County",
+      "area": "Key Lento (zone de carte gtabase)",
+      "description": "Armurerie Ammu-Nation (armes, munitions, gilets pare-balles, parachutes, casier d'armes uniques). Arme unique exclusive : Mahi Nipper .38.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation#ammu-nation-006"
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [
+      "Arme unique exclusive : Mahi Nipper .38"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+      "https://game8.co/games/GTA-6/archives/640132",
+      "https://www.g2a.com/news/gta-6-news/gta-6-full-weapons-guide/"
+    ],
+    "confidence": "high",
+    "notes": "Inventaire : Limited (gtabase ; types Limited/Standard/Hunting/Expanded). Comté selon g2a : Mariana County."
+  },
+  {
+    "id": "store-big-shots",
+    "name": "Big Shots",
+    "name_fr": "Armurerie",
+    "category": "other",
+    "subcategory": "weapon-store",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Hamlet / Vice-Dale County",
+      "area": "Hamlet (zone de carte gtabase)",
+      "description": "Armurerie Ammu-Nation (armes, munitions, gilets pare-balles, parachutes, casier d'armes uniques). Arme unique exclusive : Sand Storm ES9, The Silver 1922.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation#ammu-nation-010"
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [
+      "Arme unique exclusive : Sand Storm ES9, The Silver 1922"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+      "https://game8.co/games/GTA-6/archives/640132",
+      "https://www.g2a.com/news/gta-6-news/gta-6-full-weapons-guide/"
+    ],
+    "confidence": "high",
+    "notes": "Inventaire : Expanded (gtabase ; types Limited/Standard/Hunting/Expanded). Comté selon g2a : Hamlet / Vice-Dale County. Selon tracker.gg, Big Shots (38 armes) et Jackson (36) couvrent presque tout le catalogue ; seuls magasins à vendre le Hillinger Boomer et l'ADB M350."
+  },
+  {
+    "id": "store-hamlet-traders",
+    "name": "Hamlet Traders",
+    "name_fr": "Armurerie",
+    "category": "other",
+    "subcategory": "weapon-store",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Hamlet / Vice-Dale County",
+      "area": "Hamlet (zone de carte gtabase)",
+      "description": "Armurerie Ammu-Nation (armes, munitions, gilets pare-balles, parachutes, casier d'armes uniques). Arme unique exclusive : aucune connue.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation#ammu-nation-011"
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [
+      "Hamlet Traders"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+      "https://game8.co/games/GTA-6/archives/640132",
+      "https://www.g2a.com/news/gta-6-news/gta-6-full-weapons-guide/"
+    ],
+    "confidence": "high",
+    "notes": "Inventaire : Standard (gtabase ; types Limited/Standard/Hunting/Expanded). Comté selon g2a : Hamlet / Vice-Dale County."
+  },
+  {
+    "id": "store-phils-ammu-nation",
+    "name": "Phil's Ammu-Nation",
+    "name_fr": "Armurerie",
+    "category": "other",
+    "subcategory": "weapon-store",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice-Dale County",
+      "area": "Hamlet (zone de carte gtabase)",
+      "description": "Armurerie Ammu-Nation (armes, munitions, gilets pare-balles, parachutes, casier d'armes uniques). Arme unique exclusive : Star Spangled 556, Honky Tonk Mustang .357.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation#ammu-nation-001"
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [
+      "Arme unique exclusive : Star Spangled 556, Honky Tonk Mustang .357"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+      "https://game8.co/games/GTA-6/archives/640132",
+      "https://www.g2a.com/news/gta-6-news/gta-6-full-weapons-guide/"
+    ],
+    "confidence": "high",
+    "notes": "Inventaire : Expanded (gtabase ; types Limited/Standard/Hunting/Expanded). Comté selon g2a : Vice-Dale County. Inventaire 'Expanded' selon g2a (gtabase ne le précise pas)."
+  },
+  {
+    "id": "store-guns-aplenty",
+    "name": "Guns Aplenty!",
+    "name_fr": "Armurerie",
+    "category": "other",
+    "subcategory": "weapon-store",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Mariana County",
+      "area": "Watson Bay (zone de carte gtabase)",
+      "description": "Armurerie Ammu-Nation (armes, munitions, gilets pare-balles, parachutes, casier d'armes uniques). Arme unique exclusive : Fincredible Laird 350.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation#ammu-nation-007"
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [
+      "Arme unique exclusive : Fincredible Laird 350"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+      "https://game8.co/games/GTA-6/archives/640132",
+      "https://www.g2a.com/news/gta-6-news/gta-6-full-weapons-guide/"
+    ],
+    "confidence": "high",
+    "notes": "Inventaire : Hunting (gtabase ; types Limited/Standard/Hunting/Expanded). Comté selon g2a : Mariana County."
+  },
+  {
+    "id": "store-richardson-hunting-supplies",
+    "name": "Richardson Hunting Supplies",
+    "name_fr": "Armurerie",
+    "category": "other",
+    "subcategory": "weapon-store",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Mariana County",
+      "area": "Watson Bay (zone de carte gtabase)",
+      "description": "Armurerie Ammu-Nation (armes, munitions, gilets pare-balles, parachutes, casier d'armes uniques). Arme unique exclusive : Shack Attack W-14 (gtabase) ; game8 indique aucune.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation#ammu-nation-008"
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [
+      "Arme unique exclusive : Shack Attack W-14 (gtabase) ; game8 indique aucune"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+      "https://game8.co/games/GTA-6/archives/640132",
+      "https://www.g2a.com/news/gta-6-news/gta-6-full-weapons-guide/"
+    ],
+    "confidence": "high",
+    "notes": "Inventaire : Standard (gtabase ; types Limited/Standard/Hunting/Expanded). Comté selon g2a : Mariana County."
+  },
+  {
+    "id": "store-woodhatch",
+    "name": "Woodhatch",
+    "name_fr": "Armurerie",
+    "category": "other",
+    "subcategory": "weapon-store",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Capri / Mariana County",
+      "area": "Capri (zone de carte gtabase)",
+      "description": "Armurerie Ammu-Nation (armes, munitions, gilets pare-balles, parachutes, casier d'armes uniques). Arme unique exclusive : Woodhatch Longshot.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation#ammu-nation-009"
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [
+      "Arme unique exclusive : Woodhatch Longshot"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+      "https://game8.co/games/GTA-6/archives/640132",
+      "https://www.g2a.com/news/gta-6-news/gta-6-full-weapons-guide/"
+    ],
+    "confidence": "high",
+    "notes": "Inventaire : Expanded (gtabase ; types Limited/Standard/Hunting/Expanded). Comté selon g2a : Capri / Mariana County."
+  },
+  {
+    "id": "store-jackson-firearms",
+    "name": "Jackson Firearms",
+    "name_fr": "Armurerie",
+    "category": "other",
+    "subcategory": "weapon-store",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice City",
+      "area": "Vice City (zone de carte gtabase)",
+      "description": "Armurerie Ammu-Nation (armes, munitions, gilets pare-balles, parachutes, casier d'armes uniques). Arme unique exclusive : Spangled Vatra.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation#ammu-nation-015"
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [
+      "Arme unique exclusive : Spangled Vatra"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+      "https://game8.co/games/GTA-6/archives/640132",
+      "https://www.g2a.com/news/gta-6-news/gta-6-full-weapons-guide/"
+    ],
+    "confidence": "high",
+    "notes": "Inventaire : Standard (gtabase ; types Limited/Standard/Hunting/Expanded). Comté selon g2a : Vice City. Selon tracker.gg, Big Shots (38 armes) et Jackson (36) couvrent presque tout le catalogue ; seuls magasins à vendre le Hillinger Boomer et l'ADB M350."
+  },
+  {
+    "id": "store-vice-city-gun-pawn",
+    "name": "Vice City Gun & Pawn",
+    "name_fr": "Armurerie",
+    "category": "other",
+    "subcategory": "weapon-store",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice City",
+      "area": "Vice City (zone de carte gtabase)",
+      "description": "Armurerie Ammu-Nation (armes, munitions, gilets pare-balles, parachutes, casier d'armes uniques). Arme unique exclusive : Bruiser Super400.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation#ammu-nation-003"
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [
+      "Arme unique exclusive : Bruiser Super400"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+      "https://game8.co/games/GTA-6/archives/640132",
+      "https://www.g2a.com/news/gta-6-news/gta-6-full-weapons-guide/"
+    ],
+    "confidence": "high",
+    "notes": "Inventaire : Standard (gtabase ; types Limited/Standard/Hunting/Expanded). Comté selon g2a : Vice City."
+  },
+  {
+    "id": "store-pawn-gun-crosstown",
+    "name": "Pawn & Gun - Crosstown",
+    "name_fr": "Armurerie",
+    "category": "other",
+    "subcategory": "weapon-store",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice City",
+      "area": "Vice City (zone de carte gtabase)",
+      "description": "Armurerie Ammu-Nation (armes, munitions, gilets pare-balles, parachutes, casier d'armes uniques). Arme unique exclusive : aucune connue.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation#ammu-nation-016"
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [
+      "Pawn & Gun - Crosstown"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+      "https://game8.co/games/GTA-6/archives/640132",
+      "https://www.g2a.com/news/gta-6-news/gta-6-full-weapons-guide/"
+    ],
+    "confidence": "high",
+    "notes": "Inventaire : Standard (gtabase ; types Limited/Standard/Hunting/Expanded). Comté selon g2a : Vice City."
+  },
+  {
+    "id": "store-quickscope",
+    "name": "Quickscope",
+    "name_fr": "Armurerie",
+    "category": "other",
+    "subcategory": "weapon-store",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice City",
+      "area": "Vice City (zone de carte gtabase)",
+      "description": "Armurerie Ammu-Nation (armes, munitions, gilets pare-balles, parachutes, casier d'armes uniques). Arme unique exclusive : Rogue Alpha DRX.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation#ammu-nation-017"
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [
+      "Arme unique exclusive : Rogue Alpha DRX"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+      "https://game8.co/games/GTA-6/archives/640132",
+      "https://www.g2a.com/news/gta-6-news/gta-6-full-weapons-guide/"
+    ],
+    "confidence": "high",
+    "notes": "Inventaire : Standard (gtabase ; types Limited/Standard/Hunting/Expanded). Comté selon g2a : Vice City."
+  },
+  {
+    "id": "store-martez-empenos",
+    "name": "Martez Empenos",
+    "name_fr": "Armurerie",
+    "category": "other",
+    "subcategory": "weapon-store",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice City",
+      "area": "Vice City (zone de carte gtabase)",
+      "description": "Armurerie Ammu-Nation (armes, munitions, gilets pare-balles, parachutes, casier d'armes uniques). Arme unique exclusive : Little Cuba Hind.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation#ammu-nation-014"
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [
+      "Arme unique exclusive : Little Cuba Hind"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+      "https://game8.co/games/GTA-6/archives/640132",
+      "https://www.g2a.com/news/gta-6-news/gta-6-full-weapons-guide/"
+    ],
+    "confidence": "high",
+    "notes": "Inventaire : Standard (gtabase ; types Limited/Standard/Hunting/Expanded). Comté selon g2a : Vice City."
+  },
+  {
+    "id": "store-vice-city-firearms",
+    "name": "Vice City Firearms",
+    "name_fr": "Armurerie",
+    "category": "other",
+    "subcategory": "weapon-store",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice City",
+      "area": "Vice City (zone de carte gtabase)",
+      "description": "Armurerie Ammu-Nation (armes, munitions, gilets pare-balles, parachutes, casier d'armes uniques). Arme unique exclusive : Neon Sunset Type 9 (+ Sand Storm ES9 selon game8).",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation#ammu-nation-013"
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [
+      "Arme unique exclusive : Neon Sunset Type 9 (+ Sand Storm ES9 selon game8)"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+      "https://game8.co/games/GTA-6/archives/640132",
+      "https://www.g2a.com/news/gta-6-news/gta-6-full-weapons-guide/"
+    ],
+    "confidence": "high",
+    "notes": "Inventaire : Standard (gtabase ; types Limited/Standard/Hunting/Expanded). Comté selon g2a : Vice City."
+  },
+  {
+    "id": "store-tequesta-guns-ammo",
+    "name": "Tequesta Guns & Ammo",
+    "name_fr": "Armurerie",
+    "category": "other",
+    "subcategory": "weapon-store",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice-Dale County",
+      "area": "Gloriana Key (zone de carte gtabase)",
+      "description": "Armurerie Ammu-Nation (armes, munitions, gilets pare-balles, parachutes, casier d'armes uniques). Arme unique exclusive : Moneymaker W-10.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation#ammu-nation-012"
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [
+      "Arme unique exclusive : Moneymaker W-10"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+      "https://game8.co/games/GTA-6/archives/640132",
+      "https://www.g2a.com/news/gta-6-news/gta-6-full-weapons-guide/"
+    ],
+    "confidence": "high",
+    "notes": "Inventaire : Standard (gtabase ; types Limited/Standard/Hunting/Expanded). Comté selon g2a : Vice-Dale County."
+  },
+  {
+    "id": "store-zenons-pawn-shop",
+    "name": "Zenon’s Pawn Shop",
+    "name_fr": "Armurerie",
+    "category": "other",
+    "subcategory": "weapon-store",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice City",
+      "area": "Vice City (zone de carte gtabase)",
+      "description": "Armurerie Ammu-Nation (armes, munitions, gilets pare-balles, parachutes, casier d'armes uniques). Arme unique exclusive : Backdoor Hobo.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation#ammu-nation-019"
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [
+      "Arme unique exclusive : Backdoor Hobo"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+      "https://game8.co/games/GTA-6/archives/640132",
+      "https://www.g2a.com/news/gta-6-news/gta-6-full-weapons-guide/"
+    ],
+    "confidence": "high",
+    "notes": "Inventaire : Standard (gtabase ; types Limited/Standard/Hunting/Expanded). Comté selon g2a : Vice City."
+  },
+  {
+    "id": "store-iron-oak",
+    "name": "Iron & Oak",
+    "name_fr": "Armurerie",
+    "category": "other",
+    "subcategory": "weapon-store",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice City",
+      "area": "Vice City (zone de carte gtabase)",
+      "description": "Armurerie Ammu-Nation (armes, munitions, gilets pare-balles, parachutes, casier d'armes uniques). Arme unique exclusive : Iron & Oak WCR-1, Dazzler DW-9.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation#ammu-nation-004"
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [
+      "Arme unique exclusive : Iron & Oak WCR-1, Dazzler DW-9"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+      "https://game8.co/games/GTA-6/archives/640132",
+      "https://www.g2a.com/news/gta-6-news/gta-6-full-weapons-guide/"
+    ],
+    "confidence": "high",
+    "notes": "Inventaire : Expanded (gtabase ; types Limited/Standard/Hunting/Expanded). Comté selon g2a : Vice City."
+  },
+  {
+    "id": "store-prestige-firearms",
+    "name": "Prestige Firearms",
+    "name_fr": "Armurerie",
+    "category": "other",
+    "subcategory": "weapon-store",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Ocean Beach",
+      "area": "Vice Beach (zone de carte gtabase)",
+      "description": "Armurerie Ammu-Nation (armes, munitions, gilets pare-balles, parachutes, casier d'armes uniques). Arme unique exclusive : Vice City Heathen.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation#ammu-nation-021"
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [
+      "Arme unique exclusive : Vice City Heathen"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+      "https://game8.co/games/GTA-6/archives/640132",
+      "https://www.g2a.com/news/gta-6-news/gta-6-full-weapons-guide/"
+    ],
+    "confidence": "high",
+    "notes": "Inventaire : Expanded (gtabase ; types Limited/Standard/Hunting/Expanded). Comté selon g2a : Ocean Beach."
+  },
+  {
+    "id": "store-tactical-outlet-guns",
+    "name": "Tactical Outlet Guns",
+    "name_fr": "Armurerie",
+    "category": "other",
+    "subcategory": "weapon-store",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Leonard County",
+      "area": "Belville (zone de carte gtabase)",
+      "description": "Armurerie Ammu-Nation (armes, munitions, gilets pare-balles, parachutes, casier d'armes uniques). Arme unique exclusive : Watcher Pro Moreland 850.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation#ammu-nation-022"
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [
+      "Arme unique exclusive : Watcher Pro Moreland 850"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+      "https://game8.co/games/GTA-6/archives/640132",
+      "https://www.g2a.com/news/gta-6-news/gta-6-full-weapons-guide/"
+    ],
+    "confidence": "high",
+    "notes": "Inventaire : Standard (gtabase ; types Limited/Standard/Hunting/Expanded). Comté selon g2a : Leonard County."
+  },
+  {
+    "id": "store-black-eagle",
+    "name": "Black Eagle",
+    "name_fr": "Armurerie",
+    "category": "other",
+    "subcategory": "weapon-store",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Vice-Dale County",
+      "area": "Belville (zone de carte gtabase)",
+      "description": "Armurerie Ammu-Nation (armes, munitions, gilets pare-balles, parachutes, casier d'armes uniques). Arme unique exclusive : Nite Raptor K17, Nitepower AZ1200.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation#ammu-nation-018"
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [
+      "Arme unique exclusive : Nite Raptor K17, Nitepower AZ1200"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+      "https://game8.co/games/GTA-6/archives/640132",
+      "https://www.g2a.com/news/gta-6-news/gta-6-full-weapons-guide/"
+    ],
+    "confidence": "high",
+    "notes": "Inventaire : Expanded (gtabase ; types Limited/Standard/Hunting/Expanded). Comté selon g2a : Vice-Dale County."
+  },
+  {
+    "id": "store-biffs-gun-supply",
+    "name": "Biff’s Gun Supply",
+    "name_fr": "Armurerie",
+    "category": "other",
+    "subcategory": "weapon-store",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Kelly County",
+      "area": "Ambrosia (zone de carte gtabase)",
+      "description": "Armurerie Ammu-Nation (armes, munitions, gilets pare-balles, parachutes, casier d'armes uniques). Arme unique exclusive : Jack Sheepe H&L .38.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation#ammu-nation-024"
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [
+      "Arme unique exclusive : Jack Sheepe H&L .38"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+      "https://game8.co/games/GTA-6/archives/640132",
+      "https://www.g2a.com/news/gta-6-news/gta-6-full-weapons-guide/"
+    ],
+    "confidence": "high",
+    "notes": "Inventaire : Standard (gtabase ; types Limited/Standard/Hunting/Expanded). Comté selon g2a : Kelly County."
+  },
+  {
+    "id": "store-pawn-gun-port-gellhorn",
+    "name": "Pawn & Gun - Port Gellhorn",
+    "name_fr": "Armurerie",
+    "category": "other",
+    "subcategory": "weapon-store",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Kelly County",
+      "area": "Port Gellhorn (zone de carte gtabase)",
+      "description": "Armurerie Ammu-Nation (armes, munitions, gilets pare-balles, parachutes, casier d'armes uniques). Arme unique exclusive : Basher Gorse 425.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation#ammu-nation-002"
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [
+      "Arme unique exclusive : Basher Gorse 425"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+      "https://game8.co/games/GTA-6/archives/640132",
+      "https://www.g2a.com/news/gta-6-news/gta-6-full-weapons-guide/"
+    ],
+    "confidence": "high",
+    "notes": "Inventaire : Standard (gtabase ; types Limited/Standard/Hunting/Expanded). Comté selon g2a : Kelly County."
+  },
+  {
+    "id": "store-gellhorn-outfitters",
+    "name": "Gellhorn Outfitters",
+    "name_fr": "Armurerie",
+    "category": "other",
+    "subcategory": "weapon-store",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Kelly County",
+      "area": "Port Gellhorn (zone de carte gtabase)",
+      "description": "Armurerie Ammu-Nation (armes, munitions, gilets pare-balles, parachutes, casier d'armes uniques). Arme unique exclusive : Darknite Drifter.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation#ammu-nation-023"
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [
+      "Arme unique exclusive : Darknite Drifter"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+      "https://game8.co/games/GTA-6/archives/640132",
+      "https://www.g2a.com/news/gta-6-news/gta-6-full-weapons-guide/"
+    ],
+    "confidence": "high",
+    "notes": "Inventaire : Standard (gtabase ; types Limited/Standard/Hunting/Expanded). Comté selon g2a : Kelly County. tracker.gg n'y recensait encore aucune arme au 21/11."
+  },
+  {
+    "id": "store-rusty-willis-jr-hunting-supplies",
+    "name": "Rusty Willis Jr. Hunting Supplies",
+    "name_fr": "Armurerie",
+    "category": "other",
+    "subcategory": "weapon-store",
+    "character": "both",
+    "chapter_from": null,
+    "missable": false,
+    "missable_after": null,
+    "missable_chapter": null,
+    "value_usd": null,
+    "value_kind": null,
+    "location": {
+      "region": "Lummox County",
+      "area": "Ambrosia (zone de carte gtabase)",
+      "description": "Armurerie Ammu-Nation (armes, munitions, gilets pare-balles, parachutes, casier d'armes uniques). Arme unique exclusive : Firebreak SM-69.",
+      "coords": null,
+      "map_url": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation#ammu-nation-025"
+    },
+    "prerequisites": [],
+    "steps": [],
+    "rewards": [
+      "Arme unique exclusive : Firebreak SM-69"
+    ],
+    "images": [],
+    "sources": [
+      "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+      "https://game8.co/games/GTA-6/archives/640132",
+      "https://www.g2a.com/news/gta-6-news/gta-6-full-weapons-guide/"
+    ],
+    "confidence": "high",
+    "notes": "Inventaire : Hunting (gtabase ; types Limited/Standard/Hunting/Expanded). Comté selon g2a : Lummox County."
+  }
+]

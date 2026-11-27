@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dernière Sortie — répertoire de Leonida pour GTA VI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Overpass:ital,wght@0,400;0,600;0,800;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#/repertoire">
+      <span class="brand-mark">Dernière Sortie</span>
+      <span class="brand-sub">Répertoire de Leonida · GTA VI</span>
+    </a>
+    <nav class="tabs" aria-label="Vues">
+      <a href="#/repertoire" data-view="repertoire">Répertoire</a>
+      <a href="#/carte" data-view="carte">Carte</a>
+      <a href="#/chronologie" data-view="chronologie">Chronologie</a>
+    </nav>
+    <label class="progress-pick">
+      <span>Je suis au</span>
+      <select id="current-chapter">
+        <option value="1">chapitre 1</option>
+        <option value="2">chapitre 2</option>
+        <option value="3">chapitre 3</option>
+        <option value="4">chapitre 4</option>
+        <option value="5">chapitre 5</option>
+      </select>
+    </label>
+  </header>
+
+  <main>
+    <section id="view-repertoire" class="view" hidden>
+      <div class="dir-head">
+        <h1 class="dir-title">Qu'est-ce que tu cherches ?</h1>
+        <input id="q" type="search" placeholder="Arme, véhicule, lieu, récompense…" autocomplete="off" aria-label="Rechercher">
+        <div id="cat-tiles" class="cat-tiles" role="group" aria-label="Types"></div>
+      </div>
+      <div class="dir-body">
+        <button type="button" id="filters-toggle" class="filters-toggle" aria-expanded="false" aria-controls="filters">Filtres <span class="badge" id="filters-count" hidden></span></button>
+        <aside class="filters" id="filters" aria-label="Filtres">
+          <fieldset>
+            <legend>Ce que ça rapporte</legend>
+            <div id="reward-chips" class="chips"></div>
+          </fieldset>
+          <fieldset>
+            <legend>Afficher</legend>
+            <label class="check"><input type="checkbox" id="f-available"> Faisable à mon chapitre</label>
+            <label class="check"><input type="checkbox" id="f-steps"> Quêtes à étapes (4+)</label>
+            <label class="check"><input type="checkbox" id="f-value"> Avec un montant</label>
+            <label class="check"><input type="checkbox" id="f-images"> Avec captures</label>
+            <label class="check"><input type="checkbox" id="f-missable"> Limité dans le temps</label>
+            <label class="check"><input type="checkbox" id="f-hide-done"> Masquer ce que j'ai fait</label>
+          </fieldset>
+          <fieldset>
+            <legend>Personnage</legend>
+            <select id="f-char">
+              <option value="">Tous</option>
+              <option value="Jason">Jason</option>
+              <option value="Lucia">Lucia</option>
+            </select>
+          </fieldset>
+          <button type="button" id="reset-filters" class="link-btn">Réinitialiser les filtres</button>
+        </aside>
+        <div class="results">
+          <div class="results-bar">
+            <p id="count" aria-live="polite"></p>
+            <label>Trier par
+              <select id="sort">
+                <option value="value-desc">Montant décroissant</option>
+                <option value="value-asc">Montant croissant</option>
+                <option value="images">Nombre de captures</option>
+                <option value="steps">Nombre d'étapes</option>
+                <option value="chapter">Chapitre</option>
+                <option value="name">Nom</option>
+              </select>
+            </label>
+          </div>
+          <ul id="grid" class="grid"></ul>
+          <button type="button" id="more" class="more" hidden>Afficher plus</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-carte" class="view" hidden>
+      <aside class="map-layers" aria-label="Calques de la carte">
+        <details class="layers-box" id="layers-box" open>
+          <summary><h2>Calques</h2></summary>
+          <div id="layer-list"></div>
+          <p class="fine">Fond de carte et points : Game8. Les easter eggs n'ont pas de coordonnées publiques.</p>
+        </details>
+      </aside>
+      <div id="map" role="application" aria-label="Carte de Leonida"></div>
+    </section>
+
+    <section id="view-chronologie" class="view" hidden></section>
+  </main>
+
+  <div id="drawer" class="drawer" hidden>
+    <div class="drawer-scrim" data-close></div>
+    <article class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="d-title" tabindex="-1"></article>
+  </div>
+
+  <footer class="foot">
+    Guide de fan non officiel, sans lien avec Rockstar Games. Données compilées le 27/11/2026 depuis Game8, GTABase, PowerPyx, GameSpot, VGC, Push Square et d'autres : chaque fiche cite ses sources. Usage personnel.
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="app.js" type="module"></script>
+</body>
+</html>
